@@ -1,0 +1,175 @@
+{
+ "title": "SynqTag — Sửa thông tin bài hát, ghi thẳng vào file",
+ "desc": "SynqTag sửa tên bài, nghệ sĩ, album, ảnh bìa và lời — ghi thẳng vào file nhạc gốc của bạn. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy hoàn toàn trên máy. iOS &amp; Android.",
+ "h1": {
+  "vi": "Sửa thông tin bài hát, ghi thẳng vào file",
+  "en": "Edit your song details, straight into the file"
+ },
+ "sub": {},
+ "features": [
+  {
+   "h": {
+    "vi": "Ghi vào chính file",
+    "en": "Written into the file"
+   },
+   "p": {
+    "vi": "Tên bài, nghệ sĩ, album, album artist, thể loại, năm, số track và đĩa, lời, ảnh bìa nhúng — sửa xong là nằm trong file.",
+    "en": "Title, artist, album, album artist, genre, year, track and disc numbers, lyrics and embedded cover art — saved inside the file itself."
+   }
+  },
+  {
+   "h": {
+    "vi": "Sửa hàng loạt",
+    "en": "Batch editing"
+   },
+   "p": {
+    "vi": "Chọn nhiều bài rồi đặt album, nghệ sĩ hay thể loại cho cả nhóm trong một lần.",
+    "en": "Select several songs and set the album, artist or genre for the whole group at once."
+   }
+  },
+  {
+   "h": {
+    "vi": "Tra ảnh bìa &amp; lời",
+    "en": "Cover art &amp; lyrics"
+   },
+   "p": {
+    "vi": "Tìm ảnh bìa và lời bài hát trên mạng rồi gắn thẳng vào file, ngay trong màn hình sửa.",
+    "en": "Look up artwork and lyrics online and attach them to the file, right from the editing screen."
+   }
+  },
+  {
+   "h": {
+    "vi": "An toàn cho file của bạn",
+    "en": "Safe with your files"
+   },
+   "p": {
+    "vi": "Không bao giờ ghi thẳng vào bản gốc: ghi ra bản tạm, đọc lại kiểm chứng, rồi mới thay thế. Hỏng ở bất kỳ bước nào thì file còn nguyên từng byte.",
+    "en": "Never writes into the original directly: it stages a copy, reads it back to verify, and only then replaces the file. If anything fails, your file is untouched, byte for byte."
+   }
+  },
+  {
+   "h": {
+    "vi": "Nhiều định dạng",
+    "en": "Many formats"
+   },
+   "p": {
+    "vi": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. App báo trước trường nào định dạng đó không giữ được.",
+    "en": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. The app warns up front about any field a given format can't keep."
+   }
+  },
+  {
+   "h": {
+    "vi": "Riêng tư, bạn kiểm soát",
+    "en": "Private, you're in control"
+   },
+   "p": {
+    "vi": "App không quét máy bạn. Bạn tự chọn đúng file muốn sửa; app chỉ đụng vào những file đó. Mọi thao tác chạy trên máy.",
+    "en": "The app never scans your device. You pick exactly the files to edit; it touches only those. Everything runs on-device."
+   }
+  }
+ ],
+ "dl": {
+  "vi": "Tải SynqTag:",
+  "en": "Get SynqTag:"
+ },
+ "price_h": {
+  "vi": "Miễn phí để thử, Pro khi cần làm nhiều",
+  "en": "Free to try, Pro when you do more"
+ },
+ "tiers": [
+  {
+   "name": {
+    "vi": "Miễn phí",
+    "en": "Free"
+   },
+   "items": {
+    "vi": [
+     "Sửa 1 file mỗi lần",
+     "5 lượt tra ảnh bìa &amp; lời online",
+     "Gõ lời tay &amp; chọn ảnh từ máy: không giới hạn"
+    ],
+    "en": [
+     "Edit one file at a time",
+     "5 online cover-art &amp; lyrics lookups",
+     "Typing lyrics &amp; picking local art: unlimited"
+    ]
+   },
+   "pro": false
+  },
+  {
+   "name": {
+    "vi": "SynqTag Pro — mua 1 lần, dùng mãi",
+    "en": "SynqTag Pro — one-time, yours forever"
+   },
+   "items": {
+    "vi": [
+     "Sửa hàng loạt không giới hạn số file",
+     "Tra ảnh bìa &amp; lời online không giới hạn",
+     "Gỡ toàn bộ quảng cáo"
+    ],
+    "en": [
+     "Batch editing with no file limit",
+     "Unlimited online cover-art &amp; lyrics lookups",
+     "Removes every advert"
+    ]
+   },
+   "pro": true
+  }
+ ],
+ "support_h": {
+  "vi": "Hỗ trợ",
+  "en": "Support"
+ },
+ "faqs": [
+  {
+   "q": {
+    "vi": "SynqTag có làm hỏng file nhạc của tôi không?",
+    "en": "Can SynqTag damage my music files?"
+   },
+   "a": {
+    "vi": "App không ghi thẳng vào file gốc. Nó chép ra một bản tạm, ghi tag vào bản đó, <em>đọc lại để kiểm chứng</em> tag có thật sự nằm trong file không, rồi bản tạm mới thay thế bản gốc. Hỏng ở bất kỳ bước nào thì file của bạn còn nguyên. App cũng báo trước khi lưu nếu định dạng file không chứa được một trường nào đó.",
+    "en": "The app never writes into your original. It stages a copy, writes the tags there, <em>reads it back to verify</em> they really landed, and only then does the copy replace the original. If anything fails at any step your file is untouched. It also warns you before saving when a file format cannot hold one of the fields."
+   }
+  },
+  {
+   "q": {
+    "vi": "Hỗ trợ định dạng nào?",
+    "en": "Which formats are supported?"
+   },
+   "a": {
+    "vi": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. Mỗi định dạng chứa được những trường khác nhau — app nói trước cho bạn biết trường nào định dạng đó không giữ được.",
+    "en": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. Each container holds a different set of fields, and the app tells you up front which ones a given format cannot keep."
+   }
+  },
+  {
+   "q": {
+    "vi": "Tôi không thấy bài hát nào trong app",
+    "en": "I don't see any songs in the app"
+   },
+   "a": {
+    "vi": "Đúng như thiết kế: SynqTag không tự quét máy bạn. Bạn bấm <strong>Thêm file</strong> và tự chọn đúng những file muốn sửa. App chỉ có quyền đụng vào đúng những file đó, không có quyền nào với phần còn lại của máy.",
+    "en": "That is by design: SynqTag does not scan your device. You tap <strong>Add files</strong> and pick exactly the files you want to edit. The app is granted access to those files only, and holds no permission over the rest of your storage."
+   }
+  },
+  {
+   "q": {
+    "vi": "Tôi đã mua Pro nhưng app vẫn hiện quảng cáo",
+    "en": "I bought Pro but still see adverts"
+   },
+   "a": {
+    "vi": "Vào <strong>Cài đặt → Khôi phục giao dịch</strong>. Giao dịch gắn với tài khoản App Store hoặc Google của bạn, nên máy mới hay cài lại chỉ cần khôi phục là được, không phải mua lại.",
+    "en": "Go to <strong>Settings → Restore purchases</strong>. The purchase is tied to your App Store or Google account, so a new device or a reinstall only needs a restore — never a second payment."
+   }
+  },
+  {
+   "q": {
+    "vi": "Còn vướng gì khác?",
+    "en": "Still stuck?"
+   },
+   "a": {
+    "vi": "Gửi email cho chúng tôi ở <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a>. Nói rõ định dạng file và máy bạn đang dùng thì chúng tôi trả lời nhanh hơn nhiều. Chính sách riêng tư của SynqTag ở <a href=\"/synqtag-privacy\">đây</a>.",
+    "en": "Email us at <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a>. Telling us the file format and the device you are on gets you a much faster answer. SynqTag's privacy policy is <a href=\"/synqtag-privacy\">here</a>."
+   }
+  }
+ ]
+}

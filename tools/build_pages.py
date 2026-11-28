@@ -62,14 +62,6 @@ def read_guides():
                         h_vi=g('h2', 'vi'), h_en=g('h2', 'en'), p_vi=g('p', 'vi'), p_en=g('p', 'en')))
     return out
 
-def gcard(x):
-    return f'''<a class="gcard" href="{x['href']}" data-r>
-        {t(x['tag_vi'], x['tag_en'], 'span', 'tg')}
-        {t(x['h_vi'], x['h_en'], 'h3')}
-        {t(x['p_vi'], x['p_en'], 'p')}
-        <span class="go">{t('Đọc bài →', 'Read article →')}</span>
-      </a>'''
-
 # ------------------------------------------------------------ HOME
 def home():
     def cell(shape, tag, name, line, href, btn, extra=''):
@@ -215,77 +207,6 @@ def help_page():
     return head('Help - SYNQ Studio', 'Support, privacy, terms and account deletion for Kagezan, Synq, SynqTag and Music Check, plus how to reach SYNQ Studio.', '/help', 'studio') + body + TAIL
 
 # ------------------------------------------------------------ SYNQ HUB
-def hub(gs):
-    def row(flip, h, p, lis, img, alt):
-        li = ''.join(f'<li>{x}</li>' for x in lis)
-        return f"""<section class="sh-row wrap{' flip' if flip else ''}">
-      <div data-r>{h}{p}<ul>{li}</ul></div>
-      <div class="sh-media" data-r style="--d:.1s"><img src="/img/{img}" width="520" height="1128" alt="{alt}" loading="lazy" decoding="async" /></div>
-    </section>"""
-    rows = ''.join([
-      row(False, t('Chỉnh theo tai nghe của bạn', 'Tuned to your headphones', 'h2', 'display'),
-          t('AutoEQ có sẵn đường chỉnh cho hơn 6.000 mẫu tai nghe và IEM. Chọn đúng mẫu của bạn là xong.', 'AutoEQ ships with correction curves for 6,000+ headphones and IEMs. Pick yours and you are done.', 'p'),
-          [t('6.000+ profile tai nghe &amp; IEM', '6,000+ headphone &amp; IEM profiles'), t('EQ tham số, có preset tự lưu', 'Parametric EQ with your own presets'), t('Xem tần số theo thời gian thực', 'Live frequency view')], 'synq-phone-2.webp', 'Synq AutoEQ screen'),
-      row(True, t('Cả thư viện, lossless', 'Your whole library, lossless', 'h2', 'display'),
-          t('Duyệt theo bài, nghệ sĩ, album hay thể loại. Mọi thứ chạy offline.', 'Browse by song, artist, album or genre. It all works offline.', 'p'),
-          [t('FLAC, ALAC, WAV, MP3, AAC', 'FLAC, ALAC, WAV, MP3, AAC'), t('Offline 100%, không cần mạng', 'Fully offline, no internet needed')], 'synq-phone-3.webp', 'Synq library screen'),
-      row(False, t('Hợp với cách bạn nghe', 'Fits how you listen', 'h2', 'display'),
-          t('Mix mỗi ngày từ chính nhạc của bạn, kèm thống kê xem bạn hay nghe gì.', 'Daily mixes from your own music, plus stats on what you play most.', 'p'),
-          [t('Mix hằng ngày từ thư viện của bạn', 'Daily mixes from your own library'), t('Thời gian nghe, lượt phát, thống kê bài', 'Listening time, plays and track stats'), t('Xem theo ngày, tuần, tháng, năm', 'Day, week, month and year views')], 'synq-phone-4.webp', 'Synq stats screen'),
-    ])
-    stores = f'<a class="btn" href="{APPSTORE}" target="_blank" rel="noopener">App Store</a><a class="btn ghost" href="{PLAY}" target="_blank" rel="noopener">Google Play</a>'
-    body = f"""{header('dark')}
-<main id="main-content">
-  <section class="sh-hero wrap" aria-label="Synq">
-    <div>
-      <span class="crumb"><a href="/">SYNQ Studio</a> / Synq</span>
-      <h1 class="display" data-lang-block="vi">Synq: nhạc lossless, chỉnh theo tai bạn.</h1>
-      <h1 class="display" data-lang-block="en">Synq: lossless music, tuned to you.</h1>
-      {t('Synq là app nghe nhạc phát lossless đúng như file gốc. Có AutoEQ cho hơn 6.000 tai nghe, lời đồng bộ theo bài và thư viện gọn gàng.', 'Synq is a music player that plays lossless exactly as the file is. It has AutoEQ for 6,000+ headphones, synced lyrics and a tidy library.', 'p', 'lede')}
-      <div class="hero-cta">{stores}</div>
-    </div>
-    <div class="sh-phones" aria-hidden="true">
-      <img src="/img/synq-phone-1.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" />
-      <img src="/img/synq-phone-3.webp" width="520" height="1128" alt="" decoding="async" />
-    </div>
-  </section>
-  {rows}
-  <section class="sh-section" id="guides" aria-labelledby="g-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2 id="g-h" class="display" data-r>{t('Bài viết &amp; hướng dẫn', 'Articles &amp; guides')}</h2>
-        {t('Chuyện nghe nhạc lossless: định dạng, DAC, NAS, cách kiểm tra file. Có bài mới thì thêm vào.', 'Notes on listening to lossless: formats, DACs, NAS, how to check a file. New ones get added.', 'p', 'sec-sub')}</div>
-        <a class="btn ghost" href="/synq/guides">{t('Tất cả bài viết', 'All articles')}{ARROW}</a>
-      </div>
-      <div class="gcards">{''.join(gcard(x) for x in gs[:6])}</div>
-    </div>
-  </section>
-  <section class="sh-section" aria-labelledby="m-h">
-    <div class="wrap">
-      <div class="sec-head"><h2 id="m-h" class="display" data-r>{t('Thêm từ Synq', 'More from Synq')}</h2></div>
-      <div class="mini">
-        <a href="/changelog" data-r><img src="/logo-mark.svg" width="64" height="64" alt="" loading="lazy" /><div><b>{t('Có gì mới', 'What is new')}</b>{t('Nhật ký cập nhật của Synq.', 'Release notes for Synq.', 'span')}</div></a>
-        <a href="/synqtag" data-r style="--d:.08s"><img src="/store/synqtag_icon.png" width="64" height="64" alt="" loading="lazy" /><div><b>SynqTag</b>{t('Sửa thẻ nhạc ngay trong file.', 'Edit song tags inside the file.', 'span')}</div></a>
-        <a href="/music-check" data-r style="--d:.16s"><img src="/img/icon-musiccheck.webp" width="64" height="64" alt="" loading="lazy" /><div><b>Music Check</b>{t('Xem file có phải lossless thật.', 'Check if a file is real lossless.', 'span')}</div></a>
-      </div>
-    </div>
-  </section>
-  <section class="sh-cta" aria-labelledby="c-h">
-    <div class="wrap">
-      <h2 class="display" data-lang-block="vi">Thử nghe xem.</h2>
-      <h2 class="display" data-lang-block="en">Give it a listen.</h2>
-      <div><div class="stores">{stores}</div>{t('Tải miễn phí. Nghe nhạc có sẵn trong máy thì không cần tài khoản.', 'Free to download. Playing your own files needs no account.', 'p', 'sec-sub')}
-      <p class="sec-sub"><a href="/support" style="color:inherit">{t('Hỗ trợ', 'Support')}</a> · <a href="/privacy" style="color:inherit">{t('Quyền riêng tư', 'Privacy')}</a></p></div>
-    </div>
-  </section>
-</main>
-
-{footer('dark')}
-"""
-    return head('Synq - Lossless music player, tuned to your headphones',
-                'Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android. Plus articles and guides on lossless music.',
-                '/synq', 'world-synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg') + body + TAIL
-
 def guides_index(gs):
     rows = ''.join("""<li data-r><a href="%s"><span class="news-date">%s</span><h2>%s</h2>%s%s</a></li>""" % (
         x['href'], t(x['tag_vi'], x['tag_en']), t(x['h_vi'], x['h_en'], 'span'), t(x['p_vi'], x['p_en'], 'p'), ARROW) for x in gs)
@@ -315,7 +236,9 @@ if __name__ == '__main__':
     open(os.path.join(PUB, 'get.html'), 'w', encoding='utf-8').write(pages.get_page())
     open(os.path.join(PUB, 'changelog.html'), 'w', encoding='utf-8').write(pages.changelog_page())
     os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
-    open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(hub(gs))
+    open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(pages.synq_hub(gs))
+    open(os.path.join(PUB, 'synqtag.html'), 'w', encoding='utf-8').write(pages.synqtag_page())
+    open(os.path.join(PUB, 'music-check.html'), 'w', encoding='utf-8').write(pages.music_check_page())
     open(os.path.join(PUB, 'synq/guides.html'), 'w', encoding='utf-8').write(guides_index(gs))
     import synq_pages
     synq_pages.build(PUB)

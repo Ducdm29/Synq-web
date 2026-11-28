@@ -36,7 +36,9 @@
   window.addEventListener('hashchange', openHash); openHash();
 
   /* search */
-  var input = document.getElementById('fq-q'), empty = document.querySelector('.fq-empty'), groups = Array.prototype.slice.call(document.querySelectorAll('.fq-group'));
+  var input = document.getElementById('fq-q');
+  if (!input) return;
+  var empty = document.querySelector('.fq-empty'), groups = Array.prototype.slice.call(document.querySelectorAll('.fq-group'));
   function placeholder() { input.placeholder = document.documentElement.lang === 'vi' ? input.getAttribute('data-ph-vi') : input.getAttribute('data-ph-en'); }
   placeholder(); new MutationObserver(placeholder).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   function filter() {

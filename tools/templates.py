@@ -241,9 +241,26 @@ def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary
 
 
 # ---------------------------------------------------------------- product landing
-def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows, extra='', cta=None, og=None):
-    """h1, lede: (vi, en).  buttons: html.  hero_media: html (phones).  rows: [(flip, h2(vi,en), p(vi,en), bullets[(vi,en)], img, alt)].
-    extra: html for sections between the rows and the call to action.  cta: dict(h2=(vi,en), sub=(vi,en), buttons=html, links=html)."""
+def plans_block(h, tiers):
+    """h: (vi, en).  tiers: [dict(name=(vi,en), items=[(vi,en)], pro=bool)]"""
+    cols = ''
+    for tr in tiers:
+        li = ''.join('<li>%s</li>' % t(v, e) for v, e in tr['items'])
+        cols += '<div class="plan%s"><h3>%s</h3><ul>%s</ul></div>' % (' pro' if tr.get('pro') else '', t(*tr['name']), li)
+    return '<section class="wrap pf-sec" aria-label="%s"><h2 class="display h2" data-lang-block="vi">%s</h2><h2 class="display h2" data-lang-block="en">%s</h2><div class="plans">%s</div></section>' % (h[1], h[0], h[1], cols)
+
+
+def faq_block(h, items):
+    """Accordion list inside a product page. items: [(id, q(vi,en), a(vi_html,en_html))]"""
+    rows = ''.join(('<details class="fq-item" id="%s"><summary><span class="fq-q"><span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></span>'
+                    '<a class="lg-anchor" href="#%s" aria-label="%s">#</a><i class="fq-chev" aria-hidden="true"></i></summary>'
+                    '<div class="fq-a"><div class="fq-a-in">%s%s</div></div></details>') % (i, q[0], q[1], i, ANCHOR_QUESTION, _ans('vi', a[0]), _ans('en', a[1])) for i, q, a in items)
+    return '<section class="wrap pf-sec" aria-label="%s"><h2 class="display h2" data-lang-block="vi">%s</h2><h2 class="display h2" data-lang-block="en">%s</h2><div class="lg-body pf-faq">%s</div></section>' % (h[1], h[0], h[1], rows)
+
+
+def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows=(), features=None, sections='', cta=None, og=None, scripts=('site.js',), hero_note=''):
+    """h1, lede: (vi, en).  buttons: html.  hero_media: html (phones or icon).  rows: [(flip, h2(vi,en), p(vi,en), bullets[(vi,en)], img, alt)].
+    features: [(h(vi,en), p(vi,en))] shown as a three-column grid.  sections: raw html (plans, FAQ, guides, more).  cta: dict(h2, sub, buttons, links)."""
     B = BRANDS[brand]
     def row(flip, h, p, lis, img, alt):
         li = ''.join('<li>%s</li>' % t(v, e) for v, e in lis)
@@ -251,6 +268,10 @@ def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_
                 '<p data-lang-block="vi">%s</p><p data-lang-block="en">%s</p><ul>%s</ul></div>'
                 '<div class="sh-media" data-r style="--d:.1s"><img src="/img/%s" width="520" height="1128" alt="%s" loading="lazy" decoding="async" /></div></section>') % (' flip' if flip else '', h[0], h[1], p[0], p[1], li, img, alt)
     rowshtml = ''.join(row(*r) for r in rows)
+    feat = ''
+    if features:
+        cells = ''.join('<div class="pillar" data-r style="--d:%.2fs"><h2>%s</h2>%s</div>' % ((i % 3) * .08, t(*h), t(*p, tag='p')) for i, (h, p) in enumerate(features))
+        feat = '<section class="wrap pf-sec"><div class="pillars">%s</div></section>' % cells
     ctahtml = ''
     if cta:
         ctahtml = ("""<section class="sh-cta"><div class="wrap"><h2 class="display" data-lang-block="vi">%s</h2><h2 class="display" data-lang-block="en">%s</h2>
@@ -264,12 +285,14 @@ def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_
       <h1 class="display" data-lang-block="en">%(h1e)s</h1>
       <p class="lede" data-lang-block="vi">%(lv)s</p><p class="lede" data-lang-block="en">%(le)s</p>
       <div class="hero-cta">%(buttons)s</div>
+      %(note)s
     </div>
     <div class="sh-phones" aria-hidden="true">%(media)s</div>
   </section>
   %(rows)s
-  %(extra)s
+  %(feat)s
+  %(sections)s
   %(cta)s
-</main>""" % dict(name=B['name'], crumb=crumb, h1v=h1[0], h1e=h1[1], lv=lede[0], le=lede[1], buttons=buttons, media=hero_media, rows=rowshtml, extra=extra, cta=ctahtml)
-    page = head(title_en, desc_en, '/' + slug, 'studio product', og=og or B['og'], icon=B['icon'], scripts=('site.js',))
+</main>""" % dict(name=B['name'], crumb=crumb, h1v=h1[0], h1e=h1[1], lv=lede[0], le=lede[1], buttons=buttons, note=hero_note, media=hero_media, rows=rowshtml, feat=feat, sections=sections, cta=ctahtml)
+    page = head(title_en, desc_en, '/' + slug, 'studio product', og=og or B['og'], icon=B['icon'], scripts=scripts)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL

@@ -1,0 +1,41 @@
+{
+ "title": "Music Check — Thẩm định nhạc lossless",
+ "desc": "Music Check phân tích file nhạc của bạn — codec, tần số lấy mẫu, phổ tần, tần số cắt — và nói thật đó là lossless xịn hay MP3 đội lốt FLAC. Kèm player nghe nhạc local. Tải cho iOS & Android.",
+ "h1": {
+  "vi": "File nhạc của bạn có thật là lossless?",
+  "en": "Is your music really lossless?"
+ },
+ "sub": {},
+ "features": [
+  {
+   "h": {
+    "vi": "Phổ tần &amp; tần số cắt",
+    "en": "Spectrum &amp; cutoff"
+   },
+   "p": {
+    "vi": "Giải mã PCM, phân tích FFT và tìm \"bức tường\" tần số — dấu hiệu kinh điển của MP3 đội lốt FLAC.",
+    "en": "Decodes PCM, runs an FFT and finds the frequency \"wall\" — the classic sign of an MP3 dressed up as FLAC."
+   }
+  },
+  {
+   "h": {
+    "vi": "Verdict trung thực",
+    "en": "An honest verdict"
+   },
+   "p": {
+    "vi": "Kết hợp codec, sample rate, bit-depth và LSB để đưa ra kết luận thẳng thắn — không tô vẽ.",
+    "en": "Combines codec, sample rate, bit-depth and LSB analysis into a straight, no-spin verdict."
+   }
+  },
+  {
+   "h": {
+    "vi": "Riêng tư, offline",
+    "en": "Private, offline"
+   },
+   "p": {
+    "vi": "Chạy hoàn toàn trên máy — không tài khoản, không tải file lên đâu cả.",
+    "en": "Runs entirely on-device — no account, nothing uploaded anywhere."
+   }
+  }
+ ]
+}
