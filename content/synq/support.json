@@ -1,0 +1,122 @@
+{
+ "title": "Support — Synq Music Player",
+ "desc": "Get help with Synq, the premium music player app. Find answers to common questions or reach our support team.",
+ "eyebrow": {
+  "vi": "Trung tâm hỗ trợ",
+  "en": "Help Center"
+ },
+ "h1": {
+  "vi": "Chúng tôi có thể giúp gì?",
+  "en": "How can we help you?"
+ },
+ "sub": {
+  "vi": "Tìm câu trả lời cho các câu hỏi thường gặp về Synq, hoặc liên hệ trực tiếp với đội ngũ hỗ trợ. Chúng tôi luôn sẵn sàng giúp bạn có trải nghiệm nghe nhạc tốt nhất.",
+  "en": "Find answers to common questions about Synq, or contact our support team directly. We're here to make your listening experience seamless."
+ },
+ "started": {
+  "title": {
+   "vi": "Bắt đầu",
+   "en": "Getting Started"
+  },
+  "body": {
+   "vi": "<p><strong>Chào mừng đến với Synq</strong> — ứng dụng nghe nhạc cao cấp dành cho những người yêu chất lượng âm thanh. Dưới đây là mọi thứ bạn cần để bắt đầu.</p><p>Tải Synq từ App Store hoặc Google Play, tạo tài khoản miễn phí, và import thư viện nhạc của bạn. Synq hỗ trợ tất cả các định dạng âm thanh phổ biến bao gồm FLAC, AAC, MP3 và Hi-Res LPCM.</p><p>Sau khi thiết lập thư viện, khám phá playlist cá nhân hóa, hàng đợi thông minh, và EQ chính xác — tất cả được thiết kế xoay quanh thói quen nghe của bạn.</p>",
+   "en": "<p><strong>Welcome to Synq</strong> — a premium music player built for listeners who care about sound quality. Here's everything you need to get started.</p><p>Download Synq from the App Store or Google Play, create a free account, and import your music library. Synq supports all major audio formats including FLAC, AAC, MP3, and Hi-Res LPCM. Your library syncs seamlessly across all your devices.</p><p>Once your library is set up, explore personalized playlists, smart queues, and our precision EQ — all designed around your listening habits.</p>"
+  }
+ },
+ "faqs": [
+  {
+   "q": {
+    "vi": "Synq hỗ trợ những định dạng âm thanh nào?",
+    "en": "What audio formats does Synq support?"
+   },
+   "a": {
+    "vi": "Synq hỗ trợ nhiều định dạng âm thanh: <strong>FLAC, ALAC, WAV, AIFF</strong> (lossless), <strong>MP3, AAC, OGG Vorbis, Opus</strong> (lossy), và định dạng Hi-Res lên đến 32-bit / 384kHz. Phát MQA và DSD có sẵn trên phần cứng hỗ trợ.",
+    "en": "Synq supports a wide range of audio formats: <strong>FLAC, ALAC, WAV, AIFF</strong> (lossless), <strong>MP3, AAC, OGG Vorbis, Opus</strong> (lossy), and Hi-Res formats up to 32-bit / 384kHz. MQA and DSD playback is available on supported hardware."
+   }
+  },
+  {
+   "q": {
+    "vi": "Tôi có thể dùng Synq offline không?",
+    "en": "Can I use Synq offline?"
+   },
+   "a": {
+    "vi": "Có. Synq là ứng dụng nghe nhạc ưu tiên local. Tất cả nhạc trên thiết bị luôn có sẵn offline. Nếu bạn đã đồng bộ từ cloud, bạn cũng có thể đánh dấu playlist hoặc album để nghe offline.",
+    "en": "Yes. Synq is a local-first music player. All music stored on your device is always available offline. If you've synced tracks from the cloud, you can also mark playlists or albums for offline listening before going offline."
+   }
+  },
+  {
+   "q": {
+    "vi": "Làm thế nào để import nhạc vào Synq?",
+    "en": "How do I import music into Synq?"
+   },
+   "a": {
+    "vi": "Trên iOS: dùng ứng dụng Files để đặt file nhạc vào thư mục Synq, hoặc dùng Share Sheet từ bất kỳ ứng dụng nào. Trên Android: Synq tự động quét bộ nhớ thiết bị. Bạn cũng có thể import từ cloud (Google Drive, Dropbox) qua Cài đặt → Cloud Sources.",
+    "en": "On iOS: use the Files app to place your audio files in the Synq folder, or use the Share Sheet from any supported app. On Android: Synq automatically scans your device storage for music files. You can also import from cloud storage (Google Drive, Dropbox) via Settings → Cloud Sources."
+   }
+  },
+  {
+   "q": {
+    "vi": "EQ và cải thiện âm thanh hoạt động thế nào?",
+    "en": "How does the EQ and audio enhancement work?"
+   },
+   "a": {
+    "vi": "Synq có <strong>EQ tham số 10 dải</strong> với preset cho các mẫu tai nghe phổ biến. Auto EQ hỗ trợ AI tự động phân tích đáp ứng tần số tai nghe và áp dụng đường cong hiệu chỉnh tối ưu. Bạn cũng có thể tạo và lưu preset riêng.",
+    "en": "Synq features a <strong>10-band parametric EQ</strong> with presets for popular headphone models. The AI-powered Auto EQ automatically analyzes your headphone's frequency response and applies the optimal correction curve. You can also create and save your own presets."
+   }
+  },
+  {
+   "q": {
+    "vi": "Làm thế nào để đồng bộ thư viện giữa các thiết bị?",
+    "en": "How do I sync my library across devices?"
+   },
+   "a": {
+    "vi": "Đăng nhập tài khoản Synq trên tất cả thiết bị. Playlist, lịch sử hàng đợi, preset EQ và thống kê nghe nhạc sẽ tự động đồng bộ. File nhạc có thể đồng bộ qua iCloud (iOS/macOS), Google Drive, hoặc NAS.",
+    "en": "Sign in with your Synq account on all your devices. Your playlists, queue history, EQ presets, and listening stats will sync automatically. Music files themselves can be synced via iCloud (iOS/macOS), Google Drive, or a custom NAS connection."
+   }
+  },
+  {
+   "q": {
+    "vi": "Làm thế nào để hủy hoặc quản lý đăng ký?",
+    "en": "How do I cancel or manage my subscription?"
+   },
+   "a": {
+    "vi": "Đăng ký được quản lý qua App Store (iOS) hoặc Google Play (Android). Vào cài đặt tài khoản → Subscriptions → Synq để sửa hoặc hủy. Bạn vẫn có quyền truy cập đến hết kỳ thanh toán. Để yêu cầu hoàn tiền, liên hệ <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a>.",
+    "en": "Subscriptions are managed through the App Store (iOS) or Google Play (Android). Go to your device's account settings → Subscriptions → Synq to modify or cancel. Your access continues until the end of the current billing period. For refund requests, please contact <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a>."
+   }
+  },
+  {
+   "q": {
+    "vi": "Tại sao âm thanh bị ngắt quãng hoặc giật?",
+    "en": "Why is my audio cutting out or stuttering?"
+   },
+   "a": {
+    "vi": "Giật âm thanh thường do buffer không đủ hoặc giới hạn ứng dụng nền. Vào <strong>Cài đặt → Playback → Buffer Size</strong> và tăng lên \"Large\" hoặc \"Max.\" Trên iOS, đảm bảo Synq có quyền làm mới nền. Nếu vẫn gặp vấn đề, liên hệ chúng tôi kèm thông tin thiết bị.",
+    "en": "Audio stuttering is usually caused by insufficient buffer size or background app limitations. Go to <strong>Settings → Playback → Buffer Size</strong> and increase it to \"Large\" or \"Max.\" On iOS, ensure Synq has background app refresh enabled. If problems persist, please contact us with your device model and OS version."
+   }
+  },
+  {
+   "q": {
+    "vi": "Làm thế nào để xóa tài khoản Synq?",
+    "en": "How do I delete my Synq account?"
+   },
+   "a": {
+    "vi": "Bạn có thể xóa tài khoản từ ứng dụng: <strong>Cài đặt → Tài khoản → Xóa tài khoản</strong>. Điều này xóa vĩnh viễn tất cả dữ liệu từ máy chủ. File trên thiết bị không bị ảnh hưởng. Hoặc email <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a> và chúng tôi sẽ xử lý trong 30 ngày.",
+    "en": "You can delete your account from the app: <strong>Settings → Account → Delete Account</strong>. This permanently removes all your data, playlists, and preferences from our servers. Local files on your device are not affected. Alternatively, email us at <a href=\"mailto:support.synq@gmail.com\">support.synq@gmail.com</a> and we'll process the deletion within 30 days."
+   }
+  }
+ ],
+ "contact": {
+  "label": {
+   "vi": "Vẫn cần hỗ trợ?",
+   "en": "Still need help?"
+  },
+  "heading": {
+   "vi": "Liên hệ hỗ trợ",
+   "en": "Contact Support"
+  },
+  "desc": {
+   "vi": "Không tìm được câu trả lời? Đội ngũ của chúng tôi thường phản hồi trong 24 giờ, từ thứ Hai đến thứ Sáu.",
+   "en": "Can't find what you're looking for? Our team typically responds within 24 hours, Monday through Friday."
+  }
+ }
+}

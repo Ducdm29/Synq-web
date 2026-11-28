@@ -317,6 +317,8 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
     open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(hub(gs))
     open(os.path.join(PUB, 'synq/guides.html'), 'w', encoding='utf-8').write(guides_index(gs))
+    import synq_pages
+    synq_pages.build(PUB)
     import guides
     print('guides', guides.build())
     print('built', len(gs), 'guides')

@@ -15,7 +15,7 @@ from build_pages import head, t, ARROW, TAIL
 BRANDS = {
     'kagezan': dict(name='Kagezan', href='/kagezan', og='/store/shadowblade/feature.jpg', icon='/store/shadowblade/icon.png'),
     'synq': dict(name='Synq', href='/synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg'),
-    'synqtag': dict(name='SynqTag', href='/synqtag', og='/store/Synq_play_feature_1024x500.png', icon='/img/icon-synqtag.webp'),
+    'synqtag': dict(name='SynqTag', href='/synqtag', og='/store/Synq_play_feature_1024x500.png', icon='/store/synqtag_icon.png'),
     'music-check': dict(name='Music Check', href='/music-check', og='/store/Synq_play_feature_1024x500.png', icon='/img/icon-musiccheck.webp'),
 }
 ANCHOR_SECTION = 'Liên kết tới mục này / Link to this section'
@@ -89,7 +89,7 @@ def legal_page(slug, title_en, desc_en, body, brand='kagezan', steps=False, cta=
     contact_html = ''
     if contact:
         contact_html = '<div class="lg-contact">%s</div>' % contact.group(1).replace('class="btn-primary"', 'class="btn"')
-    eb = eyebrow.replace(B['name'], '<a href="%s">%s</a>' % (B['href'], B['name']), 1)
+    eb = eyebrow.replace(B['name'], '<a href="%s">%s</a>' % (B['href'], B['name']))
     main = """<main id="main-content">
   <div class="lg wrap">
     <header class="lg-head">
@@ -181,7 +181,7 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
 </main>""" % dict(eyebrow=eyebrow, h1v=h1[0], h1e=h1[1], iv=intro[0], ie=intro[1], faq=t("Câu hỏi thường gặp", "Frequently asked questions"),
                   toclabel=t("Mục lục", "Contents"), toc=toc, body=body, email=email, mailto=mailto,
                   empty=t('Chưa có câu hỏi nào khớp. Gửi email cho chúng tôi: <a href="%s">%s</a>' % (mailto, email), 'No question matches yet. Email us: <a href="%s">%s</a>' % (mailto, email), 'p'),
-                  need=t("Cần giúp?", "Need help?"), reply=t(*contact['heading']), hint=t(*contact['hint']),
+                  need=t(*contact.get('label', ("Cần giúp?", "Need help?"))), reply=t(*contact['heading']), hint=t(*contact['hint']),
                   links=''.join('<li><a href="%s">%s</a></li>' % (h, t(v, e)) for h, v, e in links),
                   bh=back[0], bt=t(back[1], back[2]), top=t("Lên đầu trang", "Back to top"))
     page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js', 'faq.js'))

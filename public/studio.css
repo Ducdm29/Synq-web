@@ -555,7 +555,8 @@ body.world-synq .btn.ghost { background: #ffffff1a; color: #f5f5f3; }
 .guides-list a { grid-template-columns: 220px minmax(0, 1fr) 24px; }
 .guides-list h2 span { display: inline; }
 @media (max-width: 800px) { .guides-list a { grid-template-columns: 1fr 24px; } }
-:root { --text-primary: var(--ink); --text-secondary: var(--mute); --text-tertiary: var(--mute); --accent: #c2410c; --surface-1: var(--soft); --surface-2: var(--soft); --border-subtle: #0e0e1018; --font-display: var(--font); --font-body: var(--font); }
+:root { --text-primary: var(--ink); --text-secondary: var(--mute); --text-tertiary: var(--mute); --accent: #c2410c; --surface-1: var(--soft); --surface-2: var(--soft); --border-subtle: #0e0e1018; --font-display: var(--font); --font-body: var(--font);
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-7: 32px; --space-8: 40px; --space-9: 48px; }
 .art-lede { margin: 0 0 clamp(28px, 4vw, 48px); font-size: clamp(19px, 1.6vw, 23px); line-height: 1.55; color: var(--mute); }
 .art-wide { max-width: 72ch; min-width: 0; }
 .news-body h2 { margin: clamp(40px, 5vw, 64px) 0 16px; font-size: clamp(26px, 2.6vw, 38px); font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; scroll-margin-top: 92px; }
