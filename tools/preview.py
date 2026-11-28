@@ -40,6 +40,13 @@ class H(http.server.SimpleHTTPRequestHandler):
         if r[0] == 'redirect':
             self.send_response(r[1]); self.send_header('Location', r[2]); self.end_headers(); return False
         if r[0] == '404':
+            # like Vercel: unmatched paths get public/404.html with a 404 status
+            fs404 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'public', '404.html')
+            if os.path.isfile(fs404):
+                body = open(fs404, 'rb').read()
+                self.send_response(404); self.send_header('Content-Type', 'text/html; charset=utf-8'); self.send_header('Content-Length', str(len(body))); self.end_headers()
+                if self.command != 'HEAD': self.wfile.write(body)
+                return False
             self.send_error(404); return False
         self.path = r[1]; return True
     def do_GET(self):

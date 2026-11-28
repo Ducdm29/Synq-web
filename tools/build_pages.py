@@ -235,6 +235,7 @@ if __name__ == '__main__':
     import pages
     open(os.path.join(PUB, 'get.html'), 'w', encoding='utf-8').write(pages.get_page())
     open(os.path.join(PUB, 'changelog.html'), 'w', encoding='utf-8').write(pages.changelog_page())
+    open(os.path.join(PUB, '404.html'), 'w', encoding='utf-8').write(pages.not_found_page())
     os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
     open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(pages.synq_hub(gs))
     open(os.path.join(PUB, 'synqtag.html'), 'w', encoding='utf-8').write(pages.synqtag_page())

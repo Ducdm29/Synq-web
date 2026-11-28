@@ -188,3 +188,27 @@ def synq_hub(gs):
                         cta=dict(h2=('Thử nghe xem.', 'Give it a listen.'), buttons=stores,
                                  sub=('Tải miễn phí. Nghe nhạc có sẵn trong máy thì không cần tài khoản.', 'Free to download. Playing your own files needs no account.'),
                                  links='<p class="sec-sub"><a href="/support">%s</a> · <a href="/privacy">%s</a></p>' % (t('Hỗ trợ', 'Support'), t('Quyền riêng tư', 'Privacy'))))
+
+
+def not_found_page():
+    main = """<main id="main-content">
+  <section class="hero nf" aria-label="404">
+    <canvas class="hero-fx" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <p class="nf-code">404</p>
+      <h1 class="display" data-lang-block="vi">Trang này không có ở đây.</h1>
+      <h1 class="display" data-lang-block="en">This page isn't here.</h1>
+      %(p)s
+      <nav class="hero-cta" aria-label="%(nav)s">
+        <a class="btn accent" href="/">%(home)s</a>
+        <a class="btn ghost" href="/kagezan">Kagezan</a>
+        <a class="btn ghost" href="/synq">Synq</a>
+        <a class="btn ghost" href="/support">%(sup)s</a>
+      </nav>
+    </div>
+  </section>
+</main>""" % dict(p=t('Có thể link đã đổi hoặc bị gõ sai một chữ. Đi tiếp từ đây nhé.', 'The link may have moved, or has a typo. Carry on from here.', 'p', 'lede'),
+                  nav='Liên kết / Links', home=t('Trang chủ', 'Home'), sup=t('Hỗ trợ', 'Support'))
+    page = head('Page not found - SYNQ Studio', "This page isn't here. Head back to SYNQ Studio, Kagezan, Synq or Support.", '/404', 'studio nf-page')
+    page = page.replace('  <link rel="canonical" href="https://synqstudio.cloud/404" />\n', '  <meta name="robots" content="noindex" />\n')
+    return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL
