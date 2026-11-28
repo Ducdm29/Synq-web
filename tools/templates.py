@@ -189,17 +189,18 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
 
 
 # ---------------------------------------------------------------- article (news post, guide)
-def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary=None, media=None, toc=None, related=None, back=None, og=None, icon=None, scripts=('site.js', 'legal.js')):
+def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary=None, media=None, toc=None, related=None, back=None, og=None, icon=None, scripts=('site.js', 'legal.js'), mono=False):
     """crumbs: [(href, vi, en)] shown before the title.  date: (vi, en) or None.  h1/body/summary: (vi_html, en_html).
-    media: html placed in a sticky left column (video facade) or None.  toc: [(id, vi, en)] or None.
+    media: html placed in a sticky left column (video facade) or None.  toc: [(vi_id, vi, en_id, en)] or None.
     related: [(href, tag(vi,en), title(vi,en))] .  back: [(href, vi, en)] buttons at the end."""
     B = BRANDS[brand]
     cr = ' / '.join('<a href="%s">%s</a>' % (h, v if v == e else t(v, e)) for h, v, e in crumbs)
     tochtml = ''
     if toc:
-        li = ''.join('<li><a href="#%s" data-toc="%s"><span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></a></li>' % (i, i, v, e) for i, v, e in toc)
-        tochtml = ('<aside class="lg-toc"><details class="lg-toc-d" open><summary>%s</summary><nav aria-label="Mục lục / Contents"><ol>%s</ol></nav></details></aside>'
-                   '<script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script>' % (t("Mục lục", "Contents"), li))
+        lis = lambda k: ''.join('<li><a href="#%s" data-toc="%s">%s</a></li>' % (x[0 if k == 'vi' else 2], x[0 if k == 'vi' else 2], x[1 if k == 'vi' else 3]) for x in toc)
+        tochtml = ('<aside class="lg-toc"><details class="lg-toc-d" open><summary>%s</summary><nav aria-label="Mục lục / Contents">'
+                   '%s</nav></details></aside>'
+                   '<script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script>' % (t("Mục lục", "Contents"), '<ol>%s</ol>' % lis('vi') if mono else '<ol data-lang-block="vi">%s</ol><ol data-lang-block="en">%s</ol>' % (lis('vi'), lis('en'))))
     rel = ''
     if related:
         cards = ''.join('<li><a href="%s"><span class="news-date">%s</span><h3>%s</h3></a></li>' % (h, t(*tg), t(*ti)) for h, tg, ti in related)
@@ -207,17 +208,21 @@ def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary
     btns = ''.join('<a class="btn%s" href="%s">%s%s</a>' % (' ghost' if i == 0 and len(back) > 1 else '', h, t(v, e), ARROW if i else '') for i, (h, v, e) in enumerate(back or []))
     lede = ''
     if summary:
-        lede = '<p class="art-lede" data-lang-block="vi">%s</p><p class="art-lede" data-lang-block="en">%s</p>' % summary
-    datehtml = '<p class="news-date">%s</p>' % t(*date) if date else ''
+        lede = '<p class="art-lede">%s</p>' % summary[0] if mono else '<p class="art-lede" data-lang-block="vi">%s</p><p class="art-lede" data-lang-block="en">%s</p>' % summary
+    datehtml = ('<p class="news-date">%s</p>' % date[0] if mono else '<p class="news-date">%s</p>' % t(*date)) if date else ''
+    if mono:
+        h1html = '<h1 class="display">%s</h1>' % h1[0]
+        bodyhtml = '<div class="news-body">%s</div>' % body[0]
+    else:
+        h1html = '<h1 class="display" data-lang-block="vi">%s</h1>\n        <h1 class="display" data-lang-block="en">%s</h1>' % h1
+        bodyhtml = '<div class="news-body" data-lang-block="vi">%s</div>\n        <div class="news-body" data-lang-block="en">%s</div>' % body
     text = """<div class="news-text%(wide)s">
         %(date)s
-        <h1 class="display" data-lang-block="vi">%(h1v)s</h1>
-        <h1 class="display" data-lang-block="en">%(h1e)s</h1>
+        %(h1)s
         %(lede)s
-        <div class="news-body" data-lang-block="vi">%(bv)s</div>
-        <div class="news-body" data-lang-block="en">%(be)s</div>
+        %(body)s
         <p class="news-all">%(btns)s</p>
-      </div>""" % dict(wide=' art-wide' if toc else '', date=datehtml, h1v=h1[0], h1e=h1[1], lede=lede, bv=body[0], be=body[1], btns=btns)
+      </div>""" % dict(wide=' art-wide' if toc else '', date=datehtml, h1=h1html, lede=lede, body=bodyhtml, btns=btns)
     if media:
         inner = '<div class="news-grid">%s%s</div>' % (media, text)
     elif toc:

@@ -287,22 +287,24 @@ def hub(gs):
                 '/synq', 'world-synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg') + body + TAIL
 
 def guides_index(gs):
-    body = f"""{header('dark', )}
+    rows = ''.join("""<li data-r><a href="%s"><span class="news-date">%s</span><h2>%s</h2>%s%s</a></li>""" % (
+        x['href'], t(x['tag_vi'], x['tag_en']), t(x['h_vi'], x['h_en'], 'span'), t(x['p_vi'], x['p_en'], 'p'), ARROW) for x in gs)
+    body = f"""{header('light')}
 <main id="main-content">
-  <section class="sh-pagehead wrap">
-    <span class="crumb"><a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / {t('Bài viết', 'Guides')}</span>
+  <section class="news-head wrap">
+    <p class="news-back"><a href="/synq">Synq</a> / {t('Bài viết', 'Guides')}</p>
     <h1 class="display" data-lang-block="vi">Bài viết &amp; hướng dẫn Synq</h1>
     <h1 class="display" data-lang-block="en">Synq articles &amp; guides</h1>
     {t('Hướng dẫn từng bước và mẹo nghe nhạc lossless: nối NAS, chọn DAC, đọc phổ, hiểu các định dạng. Có bài mới thì thêm vào.', 'Step-by-step guides and tips for listening to lossless: connecting a NAS, choosing a DAC, reading a spectrum, understanding formats. New ones get added.', 'p', 'lede')}
   </section>
-  <div class="wrap"><div class="gcards all">{''.join(gcard(x) for x in gs)}</div></div>
+  <ol class="news-list guides-list wrap">{rows}</ol>
 </main>
 
-{footer('dark')}
+{footer('light')}
 """
     return head('Synq articles & guides - lossless audio, DACs, NAS',
                 'Articles and step-by-step guides for listening to lossless music: formats, DACs, NAS setup, reading a spectrum and more.',
-                '/synq/guides', 'world-synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg') + body + TAIL
+                '/synq/guides', 'studio news', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg', scripts=('site.js',)) + body + TAIL
 
 if __name__ == '__main__':
     gs = read_guides()
@@ -315,4 +317,6 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
     open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(hub(gs))
     open(os.path.join(PUB, 'synq/guides.html'), 'w', encoding='utf-8').write(guides_index(gs))
+    import guides
+    print('guides', guides.build())
     print('built', len(gs), 'guides')

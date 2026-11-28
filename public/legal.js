@@ -19,5 +19,5 @@
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) mark(e.target.id); });
   }, { rootMargin: '-15% 0px -70% 0px' });
-  Array.prototype.forEach.call(document.querySelectorAll('.lg-sec'), function (s) { io.observe(s); });
+  Array.prototype.forEach.call(document.querySelectorAll('.lg-sec, .news-body h2[id]'), function (s) { io.observe(s); });
 })();

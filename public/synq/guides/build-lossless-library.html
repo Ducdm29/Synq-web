@@ -1,101 +1,30 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xây thư viện lossless từ đâu: nguồn hợp pháp (Bandcamp, Qobuz, rip CD)</title>
+  <title>Xây thư viện lossless từ đâu: nguồn hợp pháp (Bandcamp, Qobuz, rip CD) - Synq</title>
   <meta name="description" content="Cách xây một thư viện nhạc lossless hợp pháp mà bạn thật sự sở hữu file: mua trên Bandcamp, tải hi-res ở Qobuz/HDtracks, và rip chính đĩa CD của bạn bằng EAC/XLD. Kèm luồng rip an toàn, bảng so sánh nguồn, và cách kiểm file trước khi tin." />
   <link rel="canonical" href="https://synqstudio.cloud/synq/guides/build-lossless-library" />
+  <meta property="og:title" content="Xây thư viện lossless từ đâu: nguồn hợp pháp (Bandcamp, Qobuz, rip CD) - Synq" />
+  <meta property="og:description" content="Cách xây một thư viện nhạc lossless hợp pháp mà bạn thật sự sở hữu file: mua trên Bandcamp, tải hi-res ở Qobuz/HDtracks, và rip chính đĩa CD của bạn bằng EAC/XLD. Kèm luồng rip an toàn, bảng so sánh nguồn, và cách kiểm file trước khi tin." />
+  <meta property="og:image" content="https://synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f5f5f3" />
   <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
-  <link rel="stylesheet" href="/styles.css" />
-  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
-  <script>try{document.documentElement.lang=localStorage.getItem('synq-lang')||'en';}catch(e){}</script>
-  <style>
-    html[lang="en"] [data-lang-block="vi"] { display: none; }
-    html[lang="vi"] [data-lang-block="en"] { display: none; }
-
-    .article-back { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-caption); color: var(--text-tertiary); text-decoration: none; margin-bottom: var(--space-5); }
-    .article-back:hover { color: var(--accent); }
-    .article-meta { display: flex; flex-wrap: wrap; gap: var(--space-3); font-size: var(--text-caption); color: var(--text-tertiary); margin-top: var(--space-3); }
-    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
-
-    .prose { max-width: 760px; }
-    .prose h2 { font-family: var(--font-display); font-size: var(--text-h2); font-weight: var(--weight-bold); letter-spacing: var(--tracking-tight); color: var(--text-primary); line-height: var(--leading-snug); margin: var(--space-9) 0 var(--space-4); scroll-margin-top: 90px; }
-    .prose h3 { font-family: var(--font-display); font-size: var(--text-h3); font-weight: var(--weight-semibold); color: var(--text-primary); margin: var(--space-6) 0 var(--space-3); }
-    .prose p, .prose li { font-size: var(--text-body); color: var(--text-secondary); line-height: var(--leading-relaxed); }
-    .prose p { margin-bottom: var(--space-4); }
-    .prose strong { color: var(--text-primary); font-weight: var(--weight-semibold); }
-    .prose em { color: var(--text-primary); font-style: italic; }
-    .prose ul { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-4); }
-    .prose ul li { position: relative; padding-left: var(--space-5); }
-    .prose ul li::before { content: ""; position: absolute; left: 2px; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-
-    code.inline { font-family: var(--font-mono, ui-monospace, Menlo, monospace); font-size: 0.9em; background: var(--surface-2); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 1px 6px; color: var(--accent); }
-
-    .callout { display: flex; gap: var(--space-3); align-items: flex-start; background: var(--surface-1); border: 1px solid var(--border-subtle); border-left: 3px solid var(--accent); border-radius: var(--radius-md); padding: var(--space-4) var(--space-5); margin: var(--space-4) 0; font-size: var(--text-caption); color: var(--text-secondary); line-height: var(--leading-relaxed); }
-    .callout svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 2px; color: var(--accent); }
-    .callout strong { color: var(--text-primary); }
-
-    figure { margin: var(--space-6) 0; }
-    figure svg { width: 100%; height: auto; display: block; border-radius: var(--radius-lg); background: var(--surface-1); border: 1px solid var(--border-subtle); }
-    figcaption { margin-top: var(--space-2); font-size: var(--text-caption); color: var(--text-tertiary); text-align: center; }
-
-    .table-wrap { overflow-x: auto; margin: var(--space-5) 0 var(--space-6); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); }
-    table.cmp { border-collapse: collapse; width: 100%; min-width: 560px; font-size: var(--text-caption); }
-    table.cmp th, table.cmp td { text-align: left; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--border-subtle); color: var(--text-secondary); }
-    table.cmp thead th { background: var(--surface-2); color: var(--text-primary); font-family: var(--font-display); font-weight: var(--weight-semibold); }
-    table.cmp tbody tr:last-child td { border-bottom: none; }
-    table.cmp td.fmt { color: var(--text-primary); font-weight: var(--weight-bold); white-space: nowrap; }
-    table.cmp td.good { color: var(--accent); font-weight: var(--weight-semibold); }
-    table.cmp td.warn { color: #f5a524; font-weight: var(--weight-semibold); }
-
-    .verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--space-4); margin: var(--space-5) 0 var(--space-6); }
-    .verdict-card { display: flex; flex-direction: column; gap: var(--space-2); background: var(--surface-1); border: 1px solid var(--border-subtle); border-radius: var(--radius-card); padding: var(--space-5); }
-    .verdict-card .vc-tag { font-size: var(--text-micro); text-transform: uppercase; letter-spacing: var(--tracking-overline); font-weight: var(--weight-bold); color: var(--accent); }
-    .verdict-card.good { border-left: 3px solid var(--accent); }
-    .verdict-card.alt { border-left: 3px solid #f5a524; }
-    .verdict-card.alt .vc-tag { color: #f5a524; }
-    .verdict-card h4 { font-family: var(--font-display); font-size: var(--text-body); color: var(--text-primary); font-weight: var(--weight-semibold); }
-    .verdict-card p { font-size: var(--text-caption); color: var(--text-tertiary); line-height: var(--leading-relaxed); }
-
-    /* Compact dual-app block */
-    .cta-row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
-    .store-btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; border-radius: var(--radius-md); font-family: var(--font-body); font-weight: var(--weight-semibold); font-size: var(--text-caption); text-decoration: none; white-space: nowrap; transition: transform var(--dur-fast) var(--ease-out); }
-    .store-btn svg { width: 17px; height: 17px; flex-shrink: 0; }
-    .store-btn:hover { transform: translateY(-2px); }
-    .store-btn.appstore { background: #ffffff; color: #0a0d10; box-shadow: var(--shadow-md); }
-    .store-btn.playstore { background: var(--accent); color: #04120f; box-shadow: var(--glow-md); }
-
-    .dl-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(258px, 1fr)); gap: var(--space-4); }
-    .dl-app { background: var(--surface-1); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-5); }
-    .dl-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
-    .dl-head .ic { width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0; display: grid; place-items: center; }
-    .dl-head img.ic { background: #fff; padding: 3px; box-sizing: border-box; object-fit: contain; }
-    .dl-head .ic.synq { background: #0a0d10; border: 1px solid var(--border-subtle); }
-    .dl-head .ic.synq svg { width: 26px; height: 26px; }
-    .dl-head .nm { font-family: var(--font-display); font-weight: var(--weight-bold); color: var(--text-primary); font-size: 1.05rem; }
-    .dl-app .dl-desc { display: block; font-size: var(--text-caption); color: var(--text-tertiary); margin-bottom: var(--space-3); line-height: var(--leading-snug); }
-    .dl-top { margin: var(--space-6) 0 var(--space-4); }
-
-    .cta-box { margin: var(--space-9) 0 var(--space-6); padding: var(--space-7); background: linear-gradient(135deg, var(--surface-2), var(--surface-1)); border: 1px solid var(--border-accent); border-radius: var(--radius-xl); box-shadow: var(--glow-sm); }
-    .cta-box h3 { font-family: var(--font-display); font-size: var(--text-h3); color: var(--text-primary); margin-bottom: var(--space-4); text-align: center; }
-
-    hr.rule { border: none; border-top: 1px solid var(--border-subtle); margin: var(--space-8) 0; }
-  </style>
+  <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
   <script src="/chrome.js" defer></script>
+  <script src="/site.js" defer></script>
+  <script src="/legal.js" defer></script>
 </head>
-<body>
-
-<div class="glow-orb glow-orb-1" aria-hidden="true"></div>
-<div class="glow-orb glow-orb-2" aria-hidden="true"></div>
-
-<div class="site-wrapper">
-
-  <!--sq:header-->
+<body class="studio news">
+<!--sq:header-->
 <script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
 <a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
-<header class="sq-header" data-theme="dark">
+<header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
     <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
@@ -109,53 +38,18 @@
   </div>
 </header>
 <!--/sq:header-->
-
-  <main class="page-main" id="main-content">
-
-    <a class="article-back" href="/synq/guides" data-lang-block="vi">← Tất cả bài viết</a>
-    <a class="article-back" href="/synq/guides" data-lang-block="en">← All articles</a>
-
-    <!-- ================= VIETNAMESE ================= -->
-    <div data-lang-block="vi">
-      <div class="page-hero">
-        <span class="eyebrow">Hướng dẫn · Nguồn nhạc</span>
-        <h1>Xây thư viện lossless từ đâu: các nguồn hợp pháp</h1>
-        <p class="subtitle">Muốn nghe lossless thật thì phải có file lossless thật — và tốt nhất là file bạn <em>sở hữu</em>. Bài này chỉ ba nguồn hợp pháp đáng tin nhất: mua trên Bandcamp, tải hi-res ở Qobuz/HDtracks, và rip chính đĩa CD của bạn. Kèm cách rip an toàn và cách kiểm file trước khi tin.</p>
-        <div class="article-meta">
-          <span>Đọc khoảng 9 phút</span><span>·</span><span>Có luồng rip CD + bảng so sánh nguồn</span>
-        </div>
-      </div>
-
-      <!-- Compact dual-app block (TOP) -->
-      <div class="dl-top dl-apps">
-        <div class="dl-app">
-          <div class="dl-head">
-            <span class="ic synq"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="bl1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.35"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="#0a0d10"/><circle cx="60" cy="60" r="46" fill="url(#bl1)"/><path d="M60 18a42 42 0 1 0 30 71.5A34 34 0 0 1 60 18Z" fill="#FF6B35"/><path d="M52 48l22 12-22 12V48Z" fill="#0a0d10"/></svg></span>
-            <span class="nm">Synq</span>
-          </div>
-          <span class="dl-desc">Có thư viện lossless rồi thì nghe cho đã: Synq import nhạc offline, phát bit-perfect qua DAC, AutoEQ 6.000+ tai nghe.</span>
-          <div class="cta-row">
-            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
-            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
-          </div>
-        </div>
-        <div class="dl-app">
-          <div class="dl-head">
-            <img class="ic" src="/store/musiccheck_icon.png" alt="Music Check" width="38" height="38" />
-            <span class="nm">Music Check</span>
-          </div>
-          <span class="dl-desc">Mua/tải/rip xong, kiểm ngay file có đúng lossless thật không trước khi cất vào thư viện.</span>
-          <div class="cta-row">
-            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
-            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="prose">
+<main id="main-content">
+  <article class="news-post wrap">
+    <p class="news-back"><a href="/synq">Synq</a> / <a href="/synq/guides"><span data-lang-block="vi">Bài viết</span><span data-lang-block="en">Guides</span></a></p>
+    <div class="lg-grid"><aside class="lg-toc"><details class="lg-toc-d" open><summary><span data-lang-block="vi">Mục lục</span><span data-lang-block="en">Contents</span></summary><nav aria-label="Mục lục / Contents"><ol data-lang-block="vi"><li><a href="#s1" data-toc="s1">Nguyên tắc: lossless thật + bạn sở hữu file</a></li><li><a href="#s2" data-toc="s2">1. Bandcamp — mua thẳng từ nghệ sĩ</a></li><li><a href="#s3" data-toc="s3">2. Qobuz, HDtracks & các store hi-res</a></li><li><a href="#s4" data-toc="s4">3. Rip chính đĩa CD của bạn — rẻ nhất mà chuẩn 100%</a></li><li><a href="#s5" data-toc="s5">Streaming lossless: nghe hay, nhưng không phải file của bạn</a></li><li><a href="#s6" data-toc="s6">Bảng so sánh nhanh các nguồn</a></li><li><a href="#s7" data-toc="s7">Kiểm trước khi tin: đừng để "FLAC giả" lọt vào</a></li><li><a href="#s8" data-toc="s8">Chốt lại</a></li></ol><ol data-lang-block="en"><li><a href="#s1-en" data-toc="s1-en">The principle: real lossless + you own the file</a></li><li><a href="#s2-en" data-toc="s2-en">1. Bandcamp — buy straight from the artist</a></li><li><a href="#s3-en" data-toc="s3-en">2. Qobuz, HDtracks & hi-res stores</a></li><li><a href="#s4-en" data-toc="s4-en">3. Rip your own CDs — cheapest and perfectly accurate</a></li><li><a href="#s5-en" data-toc="s5-en">Lossless streaming: great to hear, but not your file</a></li><li><a href="#s6-en" data-toc="s6-en">Quick source comparison</a></li><li><a href="#s7-en" data-toc="s7-en">Verify before you trust: keep "fake FLAC" out</a></li><li><a href="#s8-en" data-toc="s8-en">Bottom line</a></li></ol></nav></details></aside><script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script><div class="news-text art-wide">
+        <p class="news-date"><span data-lang-block="vi">Hướng dẫn · Nguồn nhạc · Đọc khoảng 9 phút · Có luồng rip CD + bảng so sánh nguồn</span><span data-lang-block="en">Guide · Sources · 9 min read · CD-rip flow + source comparison</span></p>
+        <h1 class="display" data-lang-block="vi">Xây thư viện lossless từ đâu: các nguồn hợp pháp</h1>
+        <h1 class="display" data-lang-block="en">Where to build a lossless library: the legal sources</h1>
+        <p class="art-lede" data-lang-block="vi">Muốn nghe lossless thật thì phải có file lossless thật — và tốt nhất là file bạn <em>sở hữu</em>. Bài này chỉ ba nguồn hợp pháp đáng tin nhất: mua trên Bandcamp, tải hi-res ở Qobuz/HDtracks, và rip chính đĩa CD của bạn. Kèm cách rip an toàn và cách kiểm file trước khi tin.</p><p class="art-lede" data-lang-block="en">Real lossless listening starts with real lossless files — ideally files you <em>own</em>. This is the honest shortlist of the three most trustworthy legal sources: buy on Bandcamp, download hi-res from Qobuz/HDtracks, and rip your own CDs. Plus how to rip safely and how to verify a file before you trust it.</p>
+        <div class="news-body" data-lang-block="vi">
         <p>Đầu tư DAC, amp, tai nghe xịn mà nguồn nhạc lại là mấy file MP3 tải trôi nổi thì phí cả dàn máy. Nền móng của một hệ thống nghe tốt không phải thiết bị — mà là <strong>file gốc</strong>. Tin vui là xây một thư viện lossless <em>hợp pháp</em> và bạn thật sự sở hữu file không hề khó, cũng không nhất thiết đắt.</p>
 
-        <h2>Nguyên tắc: lossless thật + bạn sở hữu file</h2>
+        <h2 id="s1">Nguyên tắc: lossless thật + bạn sở hữu file</h2>
         <p>Trước khi kể nguồn, cần chốt tiêu chí. Một nguồn tốt phải đạt hai điều:</p>
         <ul>
           <li><strong>Lossless thật</strong> — FLAC/ALAC/WAV lấy thẳng từ bản master, không phải file lossy (MP3/AAC) được "nhồi" vào vỏ FLAC.</li>
@@ -163,7 +57,7 @@
         </ul>
         <p>Streaming lossless (Apple Music, Amazon, Tidal) rất hay để <em>nghe</em>, nhưng không cho bạn cái file để cất — hết thuê bao là mất. Nên với mục tiêu "xây thư viện", ta ưu tiên nguồn cho phép sở hữu file.</p>
 
-        <h2>1. Bandcamp — mua thẳng từ nghệ sĩ</h2>
+        <h2 id="s2">1. Bandcamp — mua thẳng từ nghệ sĩ</h2>
         <p>Nếu chỉ chọn một, đây là lựa chọn tử tế nhất. Bandcamp cho bạn <strong>mua album/bài</strong> rồi tải về ở nhiều định dạng lossless (FLAC, ALAC, WAV), <strong>không DRM</strong>, sở hữu vĩnh viễn. Phần lớn tiền về tay nghệ sĩ, nên vừa có nhạc thật vừa ủng hộ đúng người làm ra nó.</p>
         <ul>
           <li>Chọn <strong>FLAC</strong> khi tải cho gọn và phổ biến (ALAC hợp hệ Apple).</li>
@@ -171,7 +65,7 @@
           <li>Mua một lần, tải lại được nhiều lần từ tài khoản.</li>
         </ul>
 
-        <h2>2. Qobuz, HDtracks & các store hi-res</h2>
+        <h2 id="s3">2. Qobuz, HDtracks & các store hi-res</h2>
         <p>Khi muốn bản phát hành chính hãng, kể cả <strong>hi-res 24-bit</strong>, các store tải-để-sở-hữu là nơi nên tới:</p>
         <ul>
           <li><strong>Qobuz</strong> — vừa có streaming vừa có store bán file tải về (16-bit/CD và 24-bit hi-res), chất lượng và metadata tốt.</li>
@@ -179,7 +73,7 @@
         </ul>
         <p>Lưu ý thật lòng: "hi-res 24-bit/192kHz" nghe oai nhưng phần lớn trường hợp <em>không</em> khác biệt nghe được so với CD 16-bit/44.1kHz — đừng trả thêm nhiều chỉ vì con số. Xem thêm bài <a href="/synq/guides/hi-res-vs-cd" style="color:var(--accent)">hi-res so với CD</a>.</p>
 
-        <h2>3. Rip chính đĩa CD của bạn — rẻ nhất mà chuẩn 100%</h2>
+        <h2 id="s4">3. Rip chính đĩa CD của bạn — rẻ nhất mà chuẩn 100%</h2>
         <p>Đây là bí quyết ít ai nói tử tế: nếu bạn đã có đĩa CD (hoặc mua đĩa cũ rất rẻ), rip đúng cách sẽ cho ra <strong>bản sao lossless đúng từng bit</strong> của bản gốc — không thể "giả" hơn được, và bạn đã sở hữu hợp pháp nội dung đó.</p>
         <figure>
           <svg viewBox="0 0 820 210" role="img" aria-label="Luồng rip CD ba bước: đĩa CD gốc trong ổ quang, rip an toàn bằng EAC hoặc XLD có so khớp AccurateRip, ra file FLAC bit-exact rồi kiểm bằng Music Check">
@@ -203,13 +97,13 @@
         </figure>
         <p>Công cụ nên dùng: <strong>Exact Audio Copy (EAC)</strong> trên Windows, <strong>XLD</strong> trên macOS — cả hai miễn phí. Bật chế độ <em>secure</em>, xuất ra FLAC, và để nó so với <strong>AccurateRip</strong>: nếu bản rip khớp với hàng nghìn người khác từng rip cùng đĩa đó, bạn biết chắc file không lỗi.</p>
 
-        <h2>Streaming lossless: nghe hay, nhưng không phải file của bạn</h2>
+        <h2 id="s5">Streaming lossless: nghe hay, nhưng không phải file của bạn</h2>
         <div class="callout">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
           <div><strong>Apple Music / Amazon Music / Tidal</strong> phát lossless rất tốt để nghe hằng ngày, nhưng file có DRM và biến mất khi bạn ngừng thuê bao. Chúng bổ trợ chứ không thay được một thư viện file bạn sở hữu. Cứ dùng để khám phá, rồi <em>mua</em> những album bạn thật sự yêu để giữ lâu dài.</div>
         </div>
 
-        <h2>Bảng so sánh nhanh các nguồn</h2>
+        <h2 id="s6">Bảng so sánh nhanh các nguồn</h2>
         <div class="table-wrap">
           <table class="cmp">
             <thead><tr><th>Nguồn</th><th>Chất lượng</th><th>Sở hữu file?</th><th>Hợp với</th></tr></thead>
@@ -223,19 +117,19 @@
           </table>
         </div>
 
-        <h2>Kiểm trước khi tin: đừng để "FLAC giả" lọt vào</h2>
+        <h2 id="s7">Kiểm trước khi tin: đừng để "FLAC giả" lọt vào</h2>
         <p>Kể cả từ nguồn tốt, đôi khi vẫn có file bị đóng gói sai — hoặc bạn được ai đó gửi cho một file FLAC mà thực chất là MP3 chuyển ngược lên. Trước khi cất vào thư viện, hãy soi phổ tần: file lossless thật giữ dải cao lên tới ~20–22kHz, còn lossy đội lốt có "tường" cắt ngang ở ~16–19kHz. App <strong>Music Check</strong> làm việc này ngay trên máy, riêng tư. Xem thêm <a href="/synq/guides/verify-quality" style="color:var(--accent)">cách verify chất lượng</a> và <a href="/synq/guides/fake-lossless" style="color:var(--accent)">nhận diện fake lossless</a>.</p>
 
-        <h2>Chốt lại</h2>
+        <h2 id="s8">Chốt lại</h2>
         <div class="verdict">
           <div class="verdict-card good">
             <span class="vc-tag">Nên bắt đầu từ</span>
-            <h4>Bandcamp + rip CD</h4>
+            <h3>Bandcamp + rip CD</h3>
             <p>Bandcamp cho nhạc mới và indie, rip CD cho những album bạn đã có — cả hai đều lossless thật và thuộc về bạn.</p>
           </div>
           <div class="verdict-card alt">
             <span class="vc-tag">Dùng kèm</span>
-            <h4>Qobuz để tải, streaming để khám phá</h4>
+            <h3>Qobuz để tải, streaming để khám phá</h3>
             <p>Qobuz/HDtracks khi cần bản hi-res chính hãng; Apple/Tidal để nghe thử rồi mua bản yêu thích về giữ.</p>
           </div>
         </div>
@@ -271,50 +165,11 @@
             </div>
           </div>
         </div>
-      </div><!-- /prose vi -->
-    </div><!-- /lang vi -->
-
-    <!-- ================= ENGLISH ================= -->
-    <div data-lang-block="en">
-      <div class="page-hero">
-        <span class="eyebrow">Guide · Sources</span>
-        <h1>Where to build a lossless library: the legal sources</h1>
-        <p class="subtitle">Real lossless listening starts with real lossless files — ideally files you <em>own</em>. This is the honest shortlist of the three most trustworthy legal sources: buy on Bandcamp, download hi-res from Qobuz/HDtracks, and rip your own CDs. Plus how to rip safely and how to verify a file before you trust it.</p>
-        <div class="article-meta">
-          <span>9 min read</span><span>·</span><span>CD-rip flow + source comparison</span>
-        </div>
       </div>
-
-      <!-- Compact dual-app block (TOP) -->
-      <div class="dl-top dl-apps">
-        <div class="dl-app">
-          <div class="dl-head">
-            <span class="ic synq"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="bl3" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.35"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="#0a0d10"/><circle cx="60" cy="60" r="46" fill="url(#bl3)"/><path d="M60 18a42 42 0 1 0 30 71.5A34 34 0 0 1 60 18Z" fill="#FF6B35"/><path d="M52 48l22 12-22 12V48Z" fill="#0a0d10"/></svg></span>
-            <span class="nm">Synq</span>
-          </div>
-          <span class="dl-desc">Library built? Enjoy it: Synq imports your offline music, plays bit-perfect over your DAC, AutoEQ for 6,000+ headphones.</span>
-          <div class="cta-row">
-            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
-            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
-          </div>
-        </div>
-        <div class="dl-app">
-          <div class="dl-head">
-            <img class="ic" src="/store/musiccheck_icon.png" alt="Music Check" width="38" height="38" />
-            <span class="nm">Music Check</span>
-          </div>
-          <span class="dl-desc">After buying/downloading/ripping, verify the file is genuine lossless before it goes in your library.</span>
-          <div class="cta-row">
-            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
-            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="prose">
+        <div class="news-body" data-lang-block="en">
         <p>Spending on a DAC, amp and good headphones while feeding them random MP3s wastes the whole rig. The foundation of a good listening setup isn't the gear — it's the <strong>source file</strong>. The good news: building a <em>legal</em> lossless library you actually own is neither hard nor necessarily expensive.</p>
 
-        <h2>The principle: real lossless + you own the file</h2>
+        <h2 id="s1-en">The principle: real lossless + you own the file</h2>
         <p>Before naming sources, set the bar. A good source meets two conditions:</p>
         <ul>
           <li><strong>Genuine lossless</strong> — FLAC/ALAC/WAV straight from the master, not a lossy file (MP3/AAC) stuffed into a FLAC container.</li>
@@ -322,7 +177,7 @@
         </ul>
         <p>Lossless streaming (Apple Music, Amazon, Tidal) is great to <em>listen</em>, but gives you no file to keep — cancel and it's gone. So for "building a library," we prioritise sources that let you own the file.</p>
 
-        <h2>1. Bandcamp — buy straight from the artist</h2>
+        <h2 id="s2-en">1. Bandcamp — buy straight from the artist</h2>
         <p>If you pick only one, this is the most decent choice. Bandcamp lets you <strong>buy an album/track</strong> and download it in several lossless formats (FLAC, ALAC, WAV), <strong>DRM-free</strong>, yours forever. Most of the money goes to the artist, so you get real files and support the people who made them.</p>
         <ul>
           <li>Pick <strong>FLAC</strong> for a compact, universal file (ALAC suits the Apple ecosystem).</li>
@@ -330,7 +185,7 @@
           <li>Buy once, re-download many times from your account.</li>
         </ul>
 
-        <h2>2. Qobuz, HDtracks & hi-res stores</h2>
+        <h2 id="s3-en">2. Qobuz, HDtracks & hi-res stores</h2>
         <p>When you want the official release, including <strong>24-bit hi-res</strong>, download-to-own stores are the place:</p>
         <ul>
           <li><strong>Qobuz</strong> — both streaming and a store selling downloadable files (16-bit/CD and 24-bit hi-res), with good quality and metadata.</li>
@@ -338,7 +193,7 @@
         </ul>
         <p>An honest note: "hi-res 24-bit/192kHz" sounds impressive, but in most cases it's <em>not</em> audibly different from 16-bit/44.1kHz CD — don't pay a big premium just for the numbers. See <a href="/synq/guides/hi-res-vs-cd" style="color:var(--accent)">hi-res vs CD</a>.</p>
 
-        <h2>3. Rip your own CDs — cheapest and perfectly accurate</h2>
+        <h2 id="s4-en">3. Rip your own CDs — cheapest and perfectly accurate</h2>
         <p>Here's the tip nobody explains properly: if you already own the CD (or buy used discs cheaply), ripping it correctly gives you a <strong>bit-exact lossless copy</strong> of the original — it can't get any more "real," and you legally own that content.</p>
         <figure>
           <svg viewBox="0 0 820 210" role="img" aria-label="Three-step CD-rip flow: original CD in an optical drive, a secure rip with EAC or XLD checked against AccurateRip, then a bit-exact FLAC verified with Music Check">
@@ -362,13 +217,13 @@
         </figure>
         <p>Tools to use: <strong>Exact Audio Copy (EAC)</strong> on Windows, <strong>XLD</strong> on macOS — both free. Turn on <em>secure</em> mode, output FLAC, and let it check against <strong>AccurateRip</strong>: if your rip matches thousands of others who ripped the same disc, you know the file is error-free.</p>
 
-        <h2>Lossless streaming: great to hear, but not your file</h2>
+        <h2 id="s5-en">Lossless streaming: great to hear, but not your file</h2>
         <div class="callout">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
           <div><strong>Apple Music / Amazon Music / Tidal</strong> play lossless beautifully for daily listening, but the files are DRM-locked and vanish when you stop subscribing. They complement — not replace — a library of files you own. Use them to discover, then <em>buy</em> the albums you truly love to keep long-term.</div>
         </div>
 
-        <h2>Quick source comparison</h2>
+        <h2 id="s6-en">Quick source comparison</h2>
         <div class="table-wrap">
           <table class="cmp">
             <thead><tr><th>Source</th><th>Quality</th><th>Own the file?</th><th>Best for</th></tr></thead>
@@ -382,19 +237,19 @@
           </table>
         </div>
 
-        <h2>Verify before you trust: keep "fake FLAC" out</h2>
+        <h2 id="s7-en">Verify before you trust: keep "fake FLAC" out</h2>
         <p>Even from a good source, a file can be packaged wrong — or someone hands you a FLAC that's really an MP3 upconverted back. Before it goes in your library, look at the spectrum: genuine lossless keeps highs up to ~20–22kHz, while lossy-in-disguise shows a hard "wall" cutting off around ~16–19kHz. <strong>Music Check</strong> does this on-device, privately. See <a href="/synq/guides/verify-quality" style="color:var(--accent)">how to verify quality</a> and <a href="/synq/guides/fake-lossless" style="color:var(--accent)">spotting fake lossless</a>.</p>
 
-        <h2>Bottom line</h2>
+        <h2 id="s8-en">Bottom line</h2>
         <div class="verdict">
           <div class="verdict-card good">
             <span class="vc-tag">Start with</span>
-            <h4>Bandcamp + ripping CDs</h4>
+            <h3>Bandcamp + ripping CDs</h3>
             <p>Bandcamp for new and indie, CD ripping for albums you already have — both genuine lossless and truly yours.</p>
           </div>
           <div class="verdict-card alt">
             <span class="vc-tag">Use alongside</span>
-            <h4>Qobuz to download, streaming to discover</h4>
+            <h3>Qobuz to download, streaming to discover</h3>
             <p>Qobuz/HDtracks when you want the official hi-res; Apple/Tidal to sample, then buy the favourites to keep.</p>
           </div>
         </div>
@@ -430,13 +285,14 @@
             </div>
           </div>
         </div>
-      </div><!-- /prose en -->
-    </div><!-- /lang en -->
-
-  </main>
-
-  <!--sq:footer-->
-<footer class="sq-footer" data-theme="dark">
+      </div>
+        <p class="news-all"><a class="btn" href="/synq/guides"><span data-lang-block="vi">← Tất cả bài viết</span><span data-lang-block="en">← All articles</span></a></p>
+      </div></div>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="vi">Đọc tiếp</span><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/synq/guides/impedance-sensitivity"><span class="news-date"><span data-lang-block="vi">Thông số · Amp</span><span data-lang-block="en">Specs · Amp</span></span><h3><span data-lang-block="vi">Trở kháng & độ nhạy tai nghe: đọc thông số để biết có cần amp không</span><span data-lang-block="en">Impedance & sensitivity: read the specs to know if you need an amp</span></h3></a></li><li><a href="/synq/guides/cables"><span class="news-date"><span data-lang-block="vi">Phụ kiện · Tranh cãi</span><span data-lang-block="en">Accessories · Debate</span></span><h3><span data-lang-block="vi">Có đáng chi tiền cho dây/cáp tai nghe không?</span><span data-lang-block="en">Are expensive headphone cables worth it?</span></h3></a></li><li><a href="/synq/guides/upgrade-priority"><span class="news-date"><span data-lang-block="vi">Bắt đầu · Ưu tiên</span><span data-lang-block="en">Getting started · Priority</span></span><h3><span data-lang-block="vi">Nghe nhạc nên đầu tư theo thứ tự nào?</span><span data-lang-block="en">Where should a music listener invest first?</span></h3></a></li></ol></section>
+  </article>
+</main>
+<!--sq:footer-->
+<footer class="sq-footer" data-theme="light">
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
@@ -450,11 +306,6 @@
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>
 <!--/sq:footer-->
-
-</div><!-- /site-wrapper -->
-
-<script src="/i18n.js"></script>
-<script src="/enhance.js" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
