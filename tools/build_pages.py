@@ -309,6 +309,9 @@ if __name__ == '__main__':
     assert len(gs) >= 19, len(gs)
     open(os.path.join(PUB, 'index.html'), 'w', encoding='utf-8').write(home())
     open(os.path.join(PUB, 'help.html'), 'w', encoding='utf-8').write(help_page())
+    import pages
+    open(os.path.join(PUB, 'get.html'), 'w', encoding='utf-8').write(pages.get_page())
+    open(os.path.join(PUB, 'changelog.html'), 'w', encoding='utf-8').write(pages.changelog_page())
     os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
     open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(hub(gs))
     open(os.path.join(PUB, 'synq/guides.html'), 'w', encoding='utf-8').write(guides_index(gs))

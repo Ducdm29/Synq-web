@@ -6,12 +6,17 @@
   <title>Tạo link chia sẻ · Synq admin</title>
   <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
   <style>
+    /* tokens from studio.css, mapped for this page's older rules */
+    :root { --text-primary: var(--ink); --text-secondary: var(--mute); --text-tertiary: var(--mute); --accent: var(--orange); --accent-soft: #ff6b351f; --accent-soft-strong: #ff6b3538;
+      --border-subtle: #0e0e1018; --border-accent: var(--orange); --bg-sunken: #fff; --bg-app: var(--ground); --surface-1: var(--soft); --surface-2: var(--soft); --font-display: var(--font); --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font); }
     .adm { max-width: 720px; margin: 0 auto; padding: clamp(24px,5vw,48px) 20px 80px; }
     .adm h1 { font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; color: var(--text-primary); letter-spacing:-.02em; margin: 0 0 6px; }
     .adm .lede { color: var(--text-secondary); font-size: .95rem; line-height: 1.55; margin: 0 0 24px; }
-    .card { background: linear-gradient(135deg, var(--surface-2), var(--surface-1)); border: 1px solid var(--border-subtle); border-radius: 18px; padding: 22px; margin-bottom: 20px; }
+    .card { background: var(--soft); border: 1px solid var(--border-subtle); border-radius: 18px; padding: 22px; margin-bottom: 20px; }
     .card h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; color: var(--text-primary); margin: 0 0 14px; }
     label { display:block; font-size: .82rem; color: var(--text-secondary); margin: 0 0 6px; font-weight: 500; }
     input {
@@ -25,7 +30,7 @@
       padding: 12px 18px; border-radius: 10px; border: none; transition: filter .15s ease, transform .1s ease;
     }
     button:active { transform: translateY(1px); }
-    .btn-primary { background: var(--accent); color: #04110f; }
+    .btn-primary { background: var(--accent); color: var(--on-orange); }
     .btn-primary:hover { filter: brightness(1.06); }
     .btn-ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--border-subtle); }
     .btn-sm { padding: 7px 12px; font-size: .82rem; }
@@ -46,7 +51,7 @@
     [hidden] { display:none !important; }
   </style>
 </head>
-<body>
+<body class="studio">
   <main class="adm">
     <h1>Tạo link chia sẻ nhạc</h1>
     <p class="lede">Dán link Google Drive (đã bật <em>“Anyone with the link”</em>) → nhận về một link ngắn <code>synqstudio.cloud/s/…</code> để gửi cho người khác. Link Drive gốc <strong>không bao giờ lộ trên web</strong> — người nhận phải mở bằng app Synq.</p>

@@ -3,230 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Synq — What's New (Changelog)</title>
-  <meta name="description" content="Release notes for Synq — the Hi-Res lossless music player. See what's new in every version and download the latest Android APK." />
+  <title>What's new in Synq</title>
+  <meta name="description" content="Release notes for Synq: every improvement, fix and new feature, and the latest build." />
   <link rel="canonical" href="https://synqstudio.cloud/changelog" />
+  <meta property="og:title" content="What's new in Synq" />
+  <meta property="og:description" content="Release notes for Synq: every improvement, fix and new feature, and the latest build." />
+  <meta property="og:image" content="https://synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f5f5f3" />
   <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
-  <link rel="stylesheet" href="/styles.css" />
-  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
-  <style>
-    /* ── Changelog page ── */
-    .cl-hero { margin-bottom: var(--space-8); }
-
-    /* Latest download card */
-    #latest-download {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: var(--space-5);
-      background: linear-gradient(135deg, var(--surface-2) 0%, var(--surface-1) 100%);
-      border: 1px solid var(--border-accent);
-      border-radius: var(--radius-xl);
-      box-shadow: var(--glow-sm), var(--shadow-md);
-      padding: var(--space-7) var(--space-8);
-      margin-bottom: var(--space-5);
-    }
-    .dl-latest-badge {
-      display: inline-block;
-      font-size: var(--text-micro);
-      font-weight: var(--weight-bold);
-      letter-spacing: var(--tracking-overline);
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: var(--space-2);
-    }
-    #latest-download h2 {
-      font-family: var(--font-display);
-      font-size: var(--text-h2);
-      font-weight: var(--weight-bold);
-      letter-spacing: var(--tracking-tight);
-      color: var(--text-primary);
-      display: flex;
-      align-items: baseline;
-      gap: var(--space-3);
-      flex-wrap: wrap;
-    }
-    .dl-latest-ver {
-      font-size: var(--text-body);
-      font-weight: var(--weight-semibold);
-      color: var(--accent);
-      font-family: var(--font-body);
-    }
-    .dl-latest-meta {
-      font-size: var(--text-caption);
-      color: var(--text-tertiary);
-      margin-top: var(--space-2);
-    }
-    /* Latest download action buttons (APK + stores) */
-    .dl-latest-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-3);
-      align-items: center;
-    }
-    .cl-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
-      height: 46px;
-      padding: 0 var(--space-5);
-      border-radius: var(--radius-md);
-      font-family: var(--font-body);
-      font-weight: var(--weight-semibold);
-      font-size: var(--text-label);
-      text-decoration: none;
-      white-space: nowrap;
-      transition: transform var(--dur-fast) var(--ease-out),
-                  box-shadow var(--dur-fast) var(--ease-out),
-                  background var(--dur-fast) var(--ease-out),
-                  border-color var(--dur-fast) var(--ease-out);
-    }
-    .cl-btn svg { flex-shrink: 0; }
-    .cl-btn:hover { transform: translateY(-2px); }
-    .cl-btn-apk {
-      background: var(--accent);
-      color: var(--text-on-accent);
-      box-shadow: var(--glow-md);
-    }
-    .cl-btn-apk:hover { background: var(--accent-hover); box-shadow: var(--glow-lg); color: var(--text-on-accent); }
-    .cl-btn-appstore { background: var(--text-primary); color: var(--ink-900); box-shadow: var(--shadow-sm); }
-    .cl-btn-appstore:hover { color: var(--ink-900); box-shadow: var(--shadow-md); }
-    .cl-btn-playstore {
-      background: var(--surface-2);
-      border: 1px solid var(--border-strong);
-      color: var(--text-primary);
-    }
-    .cl-btn-playstore:hover { border-color: var(--accent); box-shadow: var(--glow-sm); color: var(--text-primary); }
-
-    .sideload-note {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--space-3);
-      background: var(--surface-2);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: var(--space-4) var(--space-5);
-      font-size: var(--text-caption);
-      color: var(--text-secondary);
-      line-height: var(--leading-relaxed);
-      margin-bottom: var(--space-9);
-    }
-    .sideload-note svg { width: 16px; height: 16px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
-
-    /* Timeline of releases */
-    .cl-timeline-title {
-      font-family: var(--font-display);
-      font-size: var(--text-h3);
-      font-weight: var(--weight-semibold);
-      color: var(--text-primary);
-      letter-spacing: var(--tracking-snug);
-      margin-bottom: var(--space-6);
-    }
-    #changelog-list {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-    }
-    .rel-card {
-      background: var(--surface-1);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-card);
-      box-shadow: var(--shadow-sm), var(--ring-top);
-      padding: var(--space-6) var(--space-7);
-      transition: border-color var(--dur-base) var(--ease-out),
-                  transform var(--dur-base) var(--ease-out);
-    }
-    .rel-card:hover { border-color: var(--border-default); transform: translateY(-2px); }
-    .rel-head {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: var(--space-3);
-      margin-bottom: var(--space-4);
-      padding-bottom: var(--space-4);
-      border-bottom: 1px solid var(--border-subtle);
-    }
-    .rel-version {
-      font-family: var(--font-display);
-      font-size: var(--text-h3);
-      font-weight: var(--weight-bold);
-      color: var(--text-primary);
-      letter-spacing: var(--tracking-tight);
-    }
-    .rel-latest {
-      font-size: 10px;
-      font-weight: var(--weight-bold);
-      letter-spacing: var(--tracking-wide);
-      text-transform: uppercase;
-      color: var(--text-on-accent);
-      background: var(--accent);
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
-      box-shadow: var(--glow-sm);
-    }
-    .rel-date {
-      font-size: var(--text-caption);
-      color: var(--text-tertiary);
-    }
-    .rel-platforms {
-      margin-left: auto;
-      font-size: var(--text-micro);
-      font-weight: var(--weight-semibold);
-      letter-spacing: var(--tracking-wide);
-      text-transform: uppercase;
-      color: var(--text-tertiary);
-      background: var(--surface-2);
-      border: 1px solid var(--border-subtle);
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-    }
-    .rel-notes {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-2);
-    }
-    .rel-notes li {
-      position: relative;
-      padding-left: var(--space-5);
-      color: var(--text-secondary);
-      line-height: var(--leading-relaxed);
-      font-size: var(--text-body);
-    }
-    .rel-notes li::before {
-      content: "";
-      position: absolute;
-      left: 2px;
-      top: 9px;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-
-    @media (max-width: 600px) {
-      #latest-download { padding: var(--space-6) var(--space-5); }
-      .dl-latest-btn { width: 100%; justify-content: center; }
-      .rel-card { padding: var(--space-5) var(--space-5); }
-      .rel-platforms { margin-left: 0; }
-    }
-  </style>
+  <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
   <script src="/chrome.js" defer></script>
+  <script src="/apk.js" defer></script>
+  <script src="/changelog.js" defer></script>
 </head>
-<body>
-
-<!-- Ambient orbs -->
-<div class="glow-orb glow-orb-1" aria-hidden="true"></div>
-<div class="glow-orb glow-orb-2" aria-hidden="true"></div>
-
-<div class="site-wrapper">
-
-  <!-- ── Header ── -->
-  <!--sq:header-->
+<body class="studio changelog">
+<!--sq:header-->
 <script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
 <a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
-<header class="sq-header" data-theme="dark">
+<header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
     <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
@@ -240,34 +38,21 @@
   </div>
 </header>
 <!--/sq:header-->
-
-  <main class="page-main" id="main-content">
-
-    <!-- Hero -->
-    <div class="page-hero cl-hero">
-      <span class="eyebrow" data-i18n="cl.eyebrow">Release Notes</span>
-      <h1 data-i18n="cl.heading">What's new in Synq</h1>
-      <p class="subtitle" data-i18n="cl.subtitle">Every improvement, fix and new feature — and the latest build to download.</p>
-    </div>
-
-    <!-- Latest download (rendered by changelog.js) -->
-    <div id="latest-download" aria-live="polite"><!-- injected --></div>
-
-    <!-- Sideload note -->
-    <div class="sideload-note">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-      <span id="sideload-note"><!-- injected --></span>
-    </div>
-
-    <!-- Timeline -->
-    <h2 class="cl-timeline-title" data-i18n="cl.history">Version history</h2>
-    <div id="changelog-list"><!-- injected by changelog.js --></div>
-
-  </main>
-
-  <!-- ── Footer ── -->
-  <!--sq:footer-->
-<footer class="sq-footer" data-theme="dark">
+<main id="main-content">
+  <section class="wrap cl">
+    <header class="lg-head">
+      <p class="lg-eyebrow"><a href="/synq">Synq</a> / <span data-lang-block="vi">Nhật ký cập nhật</span><span data-lang-block="en">Release notes</span></p>
+      <h1 class="display" data-lang-block="vi">Có gì mới trong Synq</h1><h1 class="display" data-lang-block="en">What's new in Synq</h1>
+      <p class="lg-sub" data-lang-block="vi">Mọi cải tiến, sửa lỗi và tính năng mới, cùng bản mới nhất để tải.</p>
+      <p class="lg-sub" data-lang-block="en">Every improvement, fix and new feature, and the latest build to download.</p>
+    </header>
+    <div id="latest-download" class="cl-latest"></div>
+    <ol id="changelog-list" class="cl-list" aria-label="Lịch sử phiên bản / Version history"></ol>
+    <noscript><p class="lg-sub"><span data-lang-block="vi">Bật JavaScript để xem nhật ký cập nhật.</span><span data-lang-block="en">Turn on JavaScript to see the release notes.</span></p></noscript>
+  </section>
+</main>
+<!--sq:footer-->
+<footer class="sq-footer" data-theme="light">
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
@@ -281,13 +66,6 @@
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>
 <!--/sq:footer-->
-
-</div><!-- /site-wrapper -->
-
-<script src="/i18n.js"></script>
-<script src="/apk.js"></script>
-<script src="/changelog.js"></script>
-<script src="/enhance.js" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

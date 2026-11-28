@@ -7,13 +7,18 @@
   <meta name="description" content="Ai đó đã chia sẻ một bài hát với bạn qua Synq. Cài Synq để mở và nghe ở chất lượng lossless." />
   <meta name="robots" content="noindex" />
   <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
   <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
   <style>
+    /* tokens from studio.css, mapped for this page's older rules */
+    :root { --text-primary: var(--ink); --text-secondary: var(--mute); --text-tertiary: var(--mute); --accent: var(--orange); --accent-soft: #ff6b351f; --accent-soft-strong: #ff6b3538;
+      --border-subtle: #0e0e1018; --border-accent: var(--orange); --bg-sunken: #fff; --bg-app: var(--ground); --surface-1: var(--soft); --surface-2: var(--soft); --font-display: var(--font); --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font); }
     .share-wrap { min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 24px; }
     .share-card {
       width: 100%; max-width: 460px; text-align: center;
-      background: linear-gradient(135deg, var(--surface-2), var(--surface-1));
+      background: var(--soft);
       border: 1px solid var(--border-subtle); border-radius: 24px;
       padding: clamp(28px, 6vw, 40px);
     }
@@ -45,7 +50,7 @@
       transition: transform .15s ease, filter .15s ease;
     }
     .store-btn:active { transform: translateY(1px); }
-    .store-btn.primary { background: var(--accent); color: #04110f; }
+    .store-btn.primary { background: var(--accent); color: var(--on-orange); }
     .store-btn.primary:hover { filter: brightness(1.06); }
     .store-btn.ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--border-subtle); }
     .store-btn.ghost:hover { border-color: var(--border-accent); }
@@ -57,7 +62,7 @@
     [hidden] { display: none !important; }
   </style>
 </head>
-<body>
+<body class="studio">
   <main class="share-wrap">
     <section class="share-card">
       <span class="share-badge">
