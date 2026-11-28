@@ -108,7 +108,7 @@ def synqtag_page():
     dl = '<p class="sec-sub" style="margin:0 0 14px">%s</p>' % t(*_pair(d['dl']))
     page = product_page('synqtag', d['title'], d['desc'], 'synqtag', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag',
                         _pair(d['h1']), sub, stores, '<img class="appicon" src="/store/synqtag_icon.png" width="300" height="300" alt="SynqTag" decoding="async" fetchpriority="high" />',
-                        features=_features(d), sections=sections,
+                        features=_features(d), sections=sections, shape=('tag', 1.45),
                         cta=dict(h2=('Sửa tag cho gọn.', 'Tidy up your tags.'), buttons=stores,
                                  sub=('Tải miễn phí, thử với một file trước.', 'Free to download. Try it on one file first.'),
                                  links='<p class="sec-sub"><a href="/synqtag-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
@@ -123,7 +123,7 @@ def music_check_page():
     note = '<p class="sec-sub" id="mc-redirect" aria-live="polite" style="min-height:1.2em;margin-top:16px"></p>'
     page = product_page('music-check', d['title'], d['desc'], 'music-check', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / Music Check',
                         _pair(d['h1']), sub, stores, '<img src="/img/musiccheck-phone.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" />',
-                        features=_features(d), hero_note=note,
+                        features=_features(d), hero_note=note, shape=('lens', 1.2),
                         cta=dict(h2=('Kiểm tra thử một bài.', 'Check one file.'), buttons=stores,
                                  sub=('Tải miễn phí, không cần tài khoản.', 'Free to download, no account needed.'),
                                  links='<p class="sec-sub"><a href="/music-check-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
@@ -184,7 +184,7 @@ def synq_hub(gs):
                         ('Synq là app nghe nhạc phát lossless đúng như file gốc. Có AutoEQ cho hơn 6.000 tai nghe, lời đồng bộ theo bài và thư viện gọn gàng.',
                          'Synq is a music player that plays lossless exactly as the file is. It has AutoEQ for 6,000+ headphones, synced lyrics and a tidy library.'),
                         stores, '<img src="/img/synq-phone-1.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" /><img src="/img/synq-phone-3.webp" width="520" height="1128" alt="" decoding="async" />',
-                        rows=rows, sections=guides + more,
+                        rows=rows, sections=guides + more, shape=('note', 1.3, .58),
                         cta=dict(h2=('Thử nghe xem.', 'Give it a listen.'), buttons=stores,
                                  sub=('Tải miễn phí. Nghe nhạc có sẵn trong máy thì không cần tài khoản.', 'Free to download. Playing your own files needs no account.'),
                                  links='<p class="sec-sub"><a href="/support">%s</a> · <a href="/privacy">%s</a></p>' % (t('Hỗ trợ', 'Support'), t('Quyền riêng tư', 'Privacy'))))

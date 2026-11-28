@@ -31,6 +31,7 @@
 </script>
 <script src="/chrome.js" defer></script>
   <script src="/site.js" defer></script>
+  <script src="/dots.js" defer></script>
 </head>
 <body class="studio product">
 <!--sq:header-->
@@ -51,7 +52,9 @@
 </header>
 <!--/sq:header-->
 <main id="main-content">
-  <section class="sh-hero wrap" aria-label="SynqTag">
+  <section class="hero pf-hero" aria-label="SynqTag">
+    <canvas class="hero-fx" data-shape="tag" data-shape-k="1.45" aria-hidden="true"></canvas>
+  <div class="sh-hero wrap hero-in">
     <div>
       <span class="crumb"><a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag</span>
       <h1 class="display" data-lang-block="vi">Sửa thông tin bài hát, ghi thẳng vào file</h1>
@@ -61,6 +64,7 @@
       
     </div>
     <div class="sh-phones" aria-hidden="true"><img class="appicon" src="/store/synqtag_icon.png" width="300" height="300" alt="SynqTag" decoding="async" fetchpriority="high" /></div>
+  </div>
   </section>
   
   <section class="wrap pf-sec"><div class="pillars"><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">Ghi vào chính file</span><span data-lang-block="en">Written into the file</span></h2><p data-lang-block="vi">Tên bài, nghệ sĩ, album, album artist, thể loại, năm, số track và đĩa, lời, ảnh bìa nhúng — sửa xong là nằm trong file.</p><p data-lang-block="en">Title, artist, album, album artist, genre, year, track and disc numbers, lyrics and embedded cover art — saved inside the file itself.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Sửa hàng loạt</span><span data-lang-block="en">Batch editing</span></h2><p data-lang-block="vi">Chọn nhiều bài rồi đặt album, nghệ sĩ hay thể loại cho cả nhóm trong một lần.</p><p data-lang-block="en">Select several songs and set the album, artist or genre for the whole group at once.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Tra ảnh bìa &amp; lời</span><span data-lang-block="en">Cover art &amp; lyrics</span></h2><p data-lang-block="vi">Tìm ảnh bìa và lời bài hát trên mạng rồi gắn thẳng vào file, ngay trong màn hình sửa.</p><p data-lang-block="en">Look up artwork and lyrics online and attach them to the file, right from the editing screen.</p></div><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">An toàn cho file của bạn</span><span data-lang-block="en">Safe with your files</span></h2><p data-lang-block="vi">Không bao giờ ghi thẳng vào bản gốc: ghi ra bản tạm, đọc lại kiểm chứng, rồi mới thay thế. Hỏng ở bất kỳ bước nào thì file còn nguyên từng byte.</p><p data-lang-block="en">Never writes into the original directly: it stages a copy, reads it back to verify, and only then replaces the file. If anything fails, your file is untouched, byte for byte.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Nhiều định dạng</span><span data-lang-block="en">Many formats</span></h2><p data-lang-block="vi">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. App báo trước trường nào định dạng đó không giữ được.</p><p data-lang-block="en">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. The app warns up front about any field a given format can't keep.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Riêng tư, bạn kiểm soát</span><span data-lang-block="en">Private, you're in control</span></h2><p data-lang-block="vi">App không quét máy bạn. Bạn tự chọn đúng file muốn sửa; app chỉ đụng vào những file đó. Mọi thao tác chạy trên máy.</p><p data-lang-block="en">The app never scans your device. You pick exactly the files to edit; it touches only those. Everything runs on-device.</p></div></div></section>

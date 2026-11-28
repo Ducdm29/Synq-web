@@ -258,7 +258,7 @@ def faq_block(h, items):
     return '<section class="wrap pf-sec" aria-label="%s"><h2 class="display h2" data-lang-block="vi">%s</h2><h2 class="display h2" data-lang-block="en">%s</h2><div class="lg-body pf-faq">%s</div></section>' % (h[1], h[0], h[1], rows)
 
 
-def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows=(), features=None, sections='', cta=None, og=None, scripts=('site.js',), hero_note=''):
+def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows=(), features=None, sections='', cta=None, og=None, scripts=('site.js', 'dots.js'), hero_note='', shape=None):
     """h1, lede: (vi, en).  buttons: html.  hero_media: html (phones or icon).  rows: [(flip, h2(vi,en), p(vi,en), bullets[(vi,en)], img, alt)].
     features: [(h(vi,en), p(vi,en))] shown as a three-column grid.  sections: raw html (plans, FAQ, guides, more).  cta: dict(h2, sub, buttons, links)."""
     B = BRANDS[brand]
@@ -278,7 +278,9 @@ def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_
       <div><div class="stores">%s</div><p class="sec-sub" data-lang-block="vi">%s</p><p class="sec-sub" data-lang-block="en">%s</p>%s</div></div></section>""" %
                    (cta['h2'][0], cta['h2'][1], cta['buttons'], cta['sub'][0], cta['sub'][1], cta.get('links', '')))
     main = """<main id="main-content">
-  <section class="sh-hero wrap" aria-label="%(name)s">
+  <section class="hero pf-hero" aria-label="%(name)s">
+    %(fx)s
+  <div class="sh-hero wrap hero-in">
     <div>
       <span class="crumb">%(crumb)s</span>
       <h1 class="display" data-lang-block="vi">%(h1v)s</h1>
@@ -288,11 +290,12 @@ def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_
       %(note)s
     </div>
     <div class="sh-phones" aria-hidden="true">%(media)s</div>
+  </div>
   </section>
   %(rows)s
   %(feat)s
   %(sections)s
   %(cta)s
-</main>""" % dict(name=B['name'], crumb=crumb, h1v=h1[0], h1e=h1[1], lv=lede[0], le=lede[1], buttons=buttons, note=hero_note, media=hero_media, rows=rowshtml, feat=feat, sections=sections, cta=ctahtml)
+</main>""" % dict(name=B['name'], crumb=crumb, h1v=h1[0], h1e=h1[1], lv=lede[0], le=lede[1], buttons=buttons, note=hero_note, media=hero_media, fx='<canvas class="hero-fx"%s aria-hidden="true"></canvas>' % (' data-shape="%s" data-shape-k="%s"%s' % (shape[0], shape[1], ' data-shape-x="%s"' % shape[2] if len(shape) > 2 else '') if shape else ''), rows=rowshtml, feat=feat, sections=sections, cta=ctahtml)
     page = head(title_en, desc_en, '/' + slug, 'studio product', og=og or B['og'], icon=B['icon'], scripts=scripts)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL

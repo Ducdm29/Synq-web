@@ -95,7 +95,7 @@
       OWNF = new Uint8Array(N); OWNED = new Int32Array(0);
       if (shapeName) {                                                   // a shape forms out of the field (Kagezan page)
         RX0 = Float32Array.from(hx); RY0 = Float32Array.from(hy); TXs = new Float32Array(N); TYs = new Float32Array(N); DLs = new Float32Array(N);
-        var wide = W >= 700, cx = wide ? W * .74 : W * .5, cy = wide ? H * .4 : H * .8, S = wide ? Math.min(W * .3, H * .55) : Math.min(W * .6, H * .26);
+        var wide = W >= 700, cx = wide ? W * (parseFloat(canvas.getAttribute('data-shape-x')) || .74) : W * .5, cy = wide ? H * .4 : H * .8, S = (wide ? Math.min(W * .3, H * .55) : Math.min(W * .6, H * .26)) * (parseFloat(canvas.getAttribute('data-shape-k')) || 1);
         var pts = sampleShape(shapeName), K = Math.min(pts.length / 2, Math.round(S * (wide ? 1.6 : 2.4)), Math.floor(N * .3)), order = [];
         for (i = 0; i < pts.length / 2; i++) order.push(i);
         order.sort(function () { return Math.random() - .5; }); order = order.slice(0, K);

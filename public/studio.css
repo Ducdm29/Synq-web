@@ -112,13 +112,14 @@ html.anim .hero-row { animation: fade 1s var(--e) .45s both; }
 .giant { font-size: 29vw; font-weight: 700; letter-spacing: -0.05em; line-height: .8; color: var(--ink); text-align: center; margin: clamp(32px, 6vw, 96px) 0 0; padding: 0; overflow: hidden; user-select: none; }
 
 /* ---------- product landing (Synq, SynqTag, Music Check): white page, orange accent ---------- */
-.sh-hero { padding-top: clamp(48px, 9vh, 120px); display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px 64px; align-items: end; overflow: clip; }
+.pf-hero { display: block; padding: 0; }
+.sh-hero { padding-top: clamp(48px, 9vh, 120px); padding-bottom: clamp(40px, 7vh, 96px); display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px 64px; align-items: end; }
 .sh-hero h1 { font-size: clamp(36px, 5.6vw, 96px); max-width: 18ch; text-wrap: balance; }
 .crumb { color: var(--mute); font-size: 16px; margin-bottom: 28px; display: block; }
 .crumb a { color: inherit; }
 .sh-hero .lede { color: var(--mute); margin-top: 28px; }
 .sh-hero .hero-cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
-.sh-phones { display: flex; gap: clamp(10px, 2vw, 24px); align-items: flex-end; justify-content: center; align-self: end; }
+.sh-phones { display: flex; gap: clamp(10px, 2vw, 24px); align-items: flex-end; justify-content: center; align-self: center; }
 .sh-phones img { width: clamp(130px, 16vw, 260px); height: auto; border-radius: 26px; }
 .sh-phones img:nth-child(2) { margin-bottom: 56px; }
 .sh-phones img.appicon { width: clamp(150px, 20vw, 300px); border-radius: 22.5%; box-shadow: 0 1px 0 #0000000d, 0 24px 60px -24px #00000040; margin-bottom: 24px; }
@@ -178,6 +179,7 @@ html.anim .hero-row { animation: fade 1s var(--e) .45s both; }
   .sh-phones { margin-top: 24px; }
 }
 @media (max-width: 560px) {
+  .sh-hero { padding-bottom: 28vh; }
   body.studio { font-size: 17px; }
   .shots { grid-template-columns: 1fr; } .shots figure:nth-child(2) { display: none; }
   .hero h1 { font-size: 9.6vw; }
