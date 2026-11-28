@@ -57,61 +57,16 @@ def support():
 
 
 def support_html():
-    from build_pages import t, ARROW
+    from templates import faq_page
     items = support()
-    # keep the exact original texts of the two hand-written answers (read back from the old markup is not needed: they are literals above)
-    toc, groups = "", ""
-    for gid, gv, ge in GROUPS:
-        toc += '<li><a href="#%s" data-toc="%s"><span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></a></li>' % (gid, gid, gv, ge)
-        qs = ""
-        for fid in [k for k in list(items) if FAQ_GROUP[k] == gid]:
-            qv, qe, av, ae = items[fid]
-            qs += ('<details class="fq-item" id="%s"><summary><span class="fq-q"><span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></span>'
-                   '<a class="lg-anchor" href="#%s" aria-label="%s">#</a><i class="fq-chev" aria-hidden="true"></i></summary>'
-                   '<div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">%s</p><p data-lang-block="en">%s</p></div></div></details>\n') % (fid, qv, qe, fid, ANCHOR_LABEL, av, ae)
-        groups += '<section class="lg-sec fq-group" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s</h2>\n%s</section>\n' % (gid, gid, gid, t(gv, ge), qs)
-    main = """<main id="main-content">
-  <div class="lg wrap">
-    <header class="lg-head">
-      <p class="lg-eyebrow">Support · <a href="/kagezan">Kagezan</a></p>
-      <h1 class="display" data-lang-block="vi">Hỗ trợ Kagezan</h1>
-      <h1 class="display" data-lang-block="en">Kagezan Support</h1>
-      <p class="lg-sub" data-lang-block="vi">Câu trả lời cho những câu hỏi hay gặp. Không thấy điều bạn cần? Gửi email cho chúng tôi.</p>
-      <p class="lg-sub" data-lang-block="en">Answers to the questions we hear most. Can't find yours? Email us.</p>
-      <div class="fq-search">
-        <label class="fq-label" for="fq-q">%(faq)s</label>
-        <input id="fq-q" class="fq-input" type="search" autocomplete="off" data-ph-vi="Tìm câu hỏi…" data-ph-en="Search questions…" placeholder="Search questions…" />
-      </div>
-    </header>
-    <div class="lg-grid">
-      <aside class="lg-toc">
-        <details class="lg-toc-d" open>
-          <summary>%(toclabel)s</summary>
-          <nav aria-label="Mục lục / Contents"><ol>%(toc)s</ol></nav>
-        </details>
-      </aside>
-      <script>if(window.matchMedia&&matchMedia('(max-width:1023px)').matches)document.querySelector('.lg-toc-d').open=false;</script>
-      <article class="lg-body">
-        <div class="fq-empty" role="status" hidden>%(empty)s</div>
-%(groups)s
-        <div class="lg-contact">
-          <p class="contact-label">%(need)s</p>
-          <h2>%(reply)s</h2>
-          <a href="mailto:%(email)s?subject=Kagezan%%20support" class="btn">%(email)s</a>
-          <p class="fq-hint">%(hint)s</p>
-          <ul class="fq-links"><li><a href="/kagezan-privacy">%(l1)s</a></li><li><a href="/kagezan-terms">%(l2)s</a></li><li><a href="/kagezan-delete-account">%(l3)s</a></li></ul>
-        </div>
-        <p class="lg-top"><a href="/kagezan">%(back)s</a> &nbsp;·&nbsp; <a href="#main-content">%(top)s</a></p>
-      </article>
-    </div>
-  </div>
-</main>""" % dict(faq=t("Câu hỏi thường gặp", "Frequently asked questions"), toclabel=t("Mục lục", "Contents"), toc=toc, groups=groups, email=EMAIL,
-                  empty=t('Chưa có câu hỏi nào khớp. Gửi email cho chúng tôi: <a href="mailto:%s?subject=Kagezan%%20support">%s</a>' % (EMAIL, EMAIL), 'No question matches yet. Email us: <a href="mailto:%s?subject=Kagezan%%20support">%s</a>' % (EMAIL, EMAIL), 'p'),
-                  need=t("Cần giúp?", "Need help?"), reply=t("Chúng tôi trả lời trong 1–2 ngày làm việc", "We reply within 1–2 working days"),
-                  hint=t("Khi báo lỗi, gửi kèm: tên máy, phiên bản game, mô tả ngắn.", "When reporting a bug, include: device, game version, a short description.", "span"),
-                  l1=t("Quyền riêng tư", "Privacy"), l2=t("Điều khoản", "Terms"), l3=t("Xoá tài khoản", "Delete account"),
-                  back=t("← Về trang Kagezan", "← Back to Kagezan"), top=t("Lên đầu trang", "Back to top"))
-    return support_page("kagezan-support", "Kagezan — Support", "Help for Kagezan: moving your progress to a new phone, deflecting, stamina, weekly rewards, performance and contacting us.", main)
+    groups = [(gid, gv, ge, [(fid,) + items[fid] for fid in items if FAQ_GROUP[fid] == gid]) for gid, gv, ge in GROUPS]
+    return faq_page("kagezan-support", "Kagezan — Support", "Help for Kagezan: moving your progress to a new phone, deflecting, stamina, weekly rewards, performance and contacting us.", "kagezan",
+                    'Support · <a href="/kagezan">Kagezan</a>', ("Hỗ trợ Kagezan", "Kagezan Support"),
+                    ("Câu trả lời cho những câu hỏi hay gặp. Không thấy điều bạn cần? Gửi email cho chúng tôi.", "Answers to the questions we hear most. Can't find yours? Email us."),
+                    groups, dict(email=EMAIL, heading=("Chúng tôi trả lời trong 1–2 ngày làm việc", "We reply within 1–2 working days"),
+                                 hint=("Khi báo lỗi, gửi kèm: tên máy, phiên bản game, mô tả ngắn.", "When reporting a bug, include: device, game version, a short description.")),
+                    [("/kagezan-privacy", "Quyền riêng tư", "Privacy"), ("/kagezan-terms", "Điều khoản", "Terms"), ("/kagezan-delete-account", "Xoá tài khoản", "Delete account")],
+                    ("/kagezan", "← Về trang Kagezan", "← Back to Kagezan"), "Kagezan%20support")
 
 
 def delete():

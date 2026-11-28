@@ -76,9 +76,9 @@ def poster_of(p):
 
 
 def post_page(p):
+    from templates import article_page
     m = p['meta']; yt = m.get('youtube')
-    title_vi, title_en = html.escape(m['title_vi']), html.escape(m['title_en'])
-    media = ''
+    media = None
     if yt:
         media = """<div class="news-media" data-r>
       <button class="yt-facade" type="button" data-yt="%s" aria-label="Phát video / Play video">
@@ -87,30 +87,11 @@ def post_page(p):
       </button>
       <a class="news-yt" href="https://youtu.be/%s" target="_blank" rel="noopener">%s</a>
     </div>""" % (yt, '/img/news/%s-v.webp' % p['slug'], yt, t('Xem trên YouTube', 'Watch on YouTube'))
-    body = """%s
-<main id="main-content">
-  <article class="news-post wrap">
-    <p class="news-back"><a href="/kagezan">Kagezan</a> / <a href="/kagezan/news">%s</a></p>
-    <div class="news-grid">
-      %s
-      <div class="news-text">
-        <p class="news-date">%s</p>
-        <h1 class="display" data-lang-block="vi">%s</h1>
-        <h1 class="display" data-lang-block="en">%s</h1>
-        <div class="news-body" data-lang-block="vi">%s</div>
-        <div class="news-body" data-lang-block="en">%s</div>
-        <p class="news-all"><a class="btn ghost" href="/kagezan/news">%s</a> <a class="btn" href="/kagezan">%s%s</a></p>
-      </div>
-    </div>
-  </article>
-</main>
-
-%s
-""" % (header('light'), t('Tin', 'News'), media, t(p['date_vi'], p['date_en']), title_vi, title_en, md(p['vi']), md(p['en']),
-       t('Tất cả tin', 'All news'), t('Về Kagezan', 'Back to Kagezan'), ARROW, footer('light'))
-    page = head('%s - Kagezan' % m['title_en'], html.escape(m['summary_en']), '/kagezan/news/' + p['slug'], 'studio news',
-                og=poster_of(p), icon='/store/shadowblade/icon.png')
-    return page.replace('<script src="/dots.js" defer></script>', '<script src="/news.js" defer></script>') + body + TAIL
+    return article_page('kagezan/news/' + p['slug'], m['title_en'], html.escape(m['summary_en']), 'kagezan',
+                        [('/kagezan', 'Kagezan', 'Kagezan'), ('/kagezan/news', 'Tin', 'News')], (p['date_vi'], p['date_en']),
+                        (html.escape(m['title_vi']), html.escape(m['title_en'])), (md(p['vi']), md(p['en'])), media=media,
+                        back=[('/kagezan/news', 'Tất cả tin', 'All news'), ('/kagezan', 'Về Kagezan', 'Back to Kagezan')],
+                        og=poster_of(p), scripts=('site.js', 'news.js'))
 
 
 def list_page(ps):

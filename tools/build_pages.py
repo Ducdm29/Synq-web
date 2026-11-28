@@ -16,7 +16,9 @@ ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 APPSTORE = 'https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036'
 PLAY = 'https://play.google.com/store/apps/details?id=com.synqmusic.app'
 
-def head(title, desc, path, body_class, preload=True, og='/store/shadowblade/feature.jpg', icon='/favicon.svg'):
+def head(title, desc, path, body_class, preload=True, og='/store/shadowblade/feature.jpg', icon='/favicon.svg', scripts=('site.js', 'dots.js')):
+    itype = 'image/svg+xml' if icon.endswith('.svg') else 'image/png'
+    js = ''.join('\n  <script src="/%s" defer></script>' % s for s in scripts)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,15 +31,13 @@ def head(title, desc, path, body_class, preload=True, og='/store/shadowblade/fea
   <meta property="og:description" content="{desc}" />
   <meta property="og:image" content="{SITE}{og}" />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="{'#f5f5f3' if body_class.startswith('studio') else '#0a0a0a'}" />
-  <link rel="icon" type="image/svg+xml" href="{icon}" />
+  <meta name="theme-color" content="#f5f5f3" />
+  <link rel="icon" type="{itype}" href="{icon}" />
   <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/chrome.css" />
   <link rel="stylesheet" href="/studio.css" />
   <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){{document.documentElement.className+=' anim';}}</script>
-  <script src="/chrome.js" defer></script>
-  <script src="/site.js" defer></script>
-  <script src="/dots.js" defer></script>
+  <script src="/chrome.js" defer></script>{js}
 </head>
 <body class="{body_class if body_class.startswith('studio') else 'studio ' + body_class}">
 '''
