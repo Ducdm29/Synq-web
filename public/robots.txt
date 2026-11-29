@@ -1,0 +1,20 @@
+# Everything public is open to search engines and AI assistants. Only the admin tools are off limits.
+User-agent: *
+Allow: /
+Disallow: /admin
+
+# AI search and assistant crawlers, named on purpose. A named group replaces the * group, so /admin is repeated here.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+
+Sitemap: https://www.synqstudio.cloud/sitemap.xml

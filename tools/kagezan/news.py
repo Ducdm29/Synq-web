@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..'))
 from chrome import header, footer
+import seo
 from build_pages import head, t, ARROW, TAIL
 
 SRC = os.path.join(ROOT, 'content', 'kagezan', 'news')
@@ -75,6 +76,20 @@ def poster_of(p):
     return '/img/news/%s.webp' % p['slug']          # 1200x800, og image
 
 
+DESC_TAIL = 'Kagezan: Samurai Parry is a free mobile samurai parry game with a boss fight in every chapter.'
+
+
+def post_date(p):
+    """dateModified / sitemap lastmod: the later of the publish day and the post file's last real change."""
+    src = os.path.join(SRC, p['slug'] + '.md')
+    return max(p['publish_at'].date().isoformat(), seo.file_date(src))
+
+
+def post_desc(p):
+    s = html.escape(p['meta']['summary_en'].strip(), quote=True)
+    return s + ('' if s.endswith(('.', '!', '?')) else '.') + ' ' + DESC_TAIL
+
+
 def post_page(p):
     from templates import article_page
     m = p['meta']; yt = m.get('youtube')
@@ -87,11 +102,16 @@ def post_page(p):
       </button>
       <a class="news-yt" href="https://youtu.be/%s" target="_blank" rel="noopener">%s</a>
     </div>""" % (yt, '/img/news/%s-v.webp' % p['slug'], yt, t('Xem trên YouTube', 'Watch on YouTube'))
-    return article_page('kagezan/news/' + p['slug'], m['title_en'], html.escape(m['summary_en']), 'kagezan',
+    path = '/kagezan/news/' + p['slug']
+    pub = p['publish_at'].isoformat()
+    video = seo.video_object(yt, m['title_en'], m['summary_en'], [poster_of(p), '/img/news/%s-v.webp' % p['slug']], pub) if yt else None
+    ld = [seo.blog_posting(path, m['title_en'], m['summary_en'], pub, post_date(p), poster_of(p), video)]
+    extra = '  <meta property="article:published_time" content="%s" />\n  <meta property="article:modified_time" content="%s" />\n' % (pub, post_date(p))
+    return article_page('kagezan/news/' + p['slug'], m['title_en'], post_desc(p), 'kagezan',
                         [('/kagezan', 'Kagezan', 'Kagezan'), ('/kagezan/news', 'Tin', 'News')], (p['date_vi'], p['date_en']),
                         (html.escape(m['title_vi']), html.escape(m['title_en'])), (md(p['vi']), md(p['en'])), media=media,
                         back=[('/kagezan/news', 'Tất cả tin', 'All news'), ('/kagezan', 'Về Kagezan', 'Back to Kagezan')],
-                        og=poster_of(p), scripts=('site.js', 'news.js'))
+                        og=poster_of(p), scripts=('site.js', 'news.js'), ld=ld, og_type='article', extra_head=extra, og_alt=html.escape(m['title_en'], quote=True))
 
 
 def list_page(ps):
@@ -112,8 +132,11 @@ def list_page(ps):
 %s
 """ % (header('light'), t('Tin', 'News'),
        t('Devlog và giới thiệu từng trùm. Có video mới thì bài mới lên.', 'Devlogs and a look at every boss. A new post goes up with each new video.', 'p', 'lede'), rows, footer('light'))
-    return head('Kagezan news - devlogs and boss fights', 'Devlogs and boss fights from Kagezan, the samurai parry game.', '/kagezan/news', 'studio news',
-                og='/store/shadowblade/feature.jpg', icon='/store/shadowblade/icon.png').replace('<script src="/dots.js" defer></script>', '') + body + TAIL
+    blog = {'@type': 'Blog', '@id': seo.SITE + '/kagezan/news#blog', 'name': 'Kagezan news', 'url': seo.SITE + '/kagezan/news', 'inLanguage': ['en', 'vi'],
+            'publisher': {'@id': seo.ORG_ID}, 'about': {'@id': seo.SITE + '/kagezan#game'},
+            'blogPost': [{'@id': seo.SITE + '/kagezan/news/' + p['slug'] + '#post'} for p in ps]}
+    return head('Kagezan news - devlogs and boss fights', 'Devlogs and boss fights from Kagezan: Samurai Parry, a mobile samurai parry game. A look at every boss, with a new post for each new video.', '/kagezan/news', 'studio news',
+                og=seo.OG_DEFAULT, icon=seo.KZ_ICON, ld=[blog]).replace('<script src="/dots.js" defer></script>', '') + body + TAIL
 
 
 def build(now=None):

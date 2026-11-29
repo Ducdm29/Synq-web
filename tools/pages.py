@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from chrome import header, footer
 from build_pages import head, t, ARROW, TAIL, APPSTORE, PLAY
 from templates import store_buttons
+import seo
 
 SHOW_APK = False   # APK sideload is hidden on purpose: the Play-signed APK collides with Play's in-app update. Flip to True to show the link on /get.
 
@@ -109,6 +110,7 @@ def synqtag_page():
     page = product_page('synqtag', d['title'], d['desc'], 'synqtag', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag',
                         _pair(d['h1']), sub, stores, '<img class="appicon" src="/store/synqtag_icon.png" width="300" height="300" alt="SynqTag" decoding="async" fetchpriority="high" />',
                         features=_features(d), sections=sections, shape=('tag', 1.45),
+                        ld=[seo.software_app('/synqtag', 'SynqTag', seo.PRODUCT_DESC['/synqtag'], 'MultimediaApplication', [ST_IOS, ST_PLAY], '/store/synqtag_icon.png')],
                         cta=dict(h2=('Sửa tag cho gọn.', 'Tidy up your tags.'), buttons=stores,
                                  sub=('Tải miễn phí, thử với một file trước.', 'Free to download. Try it on one file first.'),
                                  links='<p class="sec-sub"><a href="/synqtag-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
@@ -124,6 +126,7 @@ def music_check_page():
     page = product_page('music-check', d['title'], d['desc'], 'music-check', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / Music Check',
                         _pair(d['h1']), sub, stores, '<img src="/img/musiccheck-phone.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" />',
                         features=_features(d), hero_note=note, shape=('lens', 1.2),
+                        ld=[seo.software_app('/music-check', 'Music Check', seo.PRODUCT_DESC['/music-check'], 'MultimediaApplication', [MC_IOS, MC_PLAY], '/store/musiccheck_icon.png')],
                         cta=dict(h2=('Kiểm tra thử một bài.', 'Check one file.'), buttons=stores,
                                  sub=('Tải miễn phí, không cần tài khoản.', 'Free to download, no account needed.'),
                                  links='<p class="sec-sub"><a href="/music-check-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
@@ -185,6 +188,7 @@ def synq_hub(gs):
                          'Synq is a music player that plays lossless exactly as the file is. It has AutoEQ for 6,000+ headphones, synced lyrics and a tidy library.'),
                         stores, '<img src="/img/synq-phone-1.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" /><img src="/img/synq-phone-3.webp" width="520" height="1128" alt="" decoding="async" />',
                         rows=rows, sections=guides + more, shape=('note', 1.3, .58),
+                        ld=[seo.software_app('/synq', 'Synq', seo.PRODUCT_DESC['/synq'], 'MultimediaApplication', [APPSTORE, PLAY], '/logo-mark.svg')],
                         cta=dict(h2=('Thử nghe xem.', 'Give it a listen.'), buttons=stores,
                                  sub=('Tải miễn phí. Nghe nhạc có sẵn trong máy thì không cần tài khoản.', 'Free to download. Playing your own files needs no account.'),
                                  links='<p class="sec-sub"><a href="/support">%s</a> · <a href="/privacy">%s</a></p>' % (t('Hỗ trợ', 'Support'), t('Quyền riêng tư', 'Privacy'))))
@@ -209,6 +213,5 @@ def not_found_page():
   </section>
 </main>""" % dict(p=t('Có thể link đã đổi hoặc bị gõ sai một chữ. Đi tiếp từ đây nhé.', 'The link may have moved, or has a typo. Carry on from here.', 'p', 'lede'),
                   nav='Liên kết / Links', home=t('Trang chủ', 'Home'), sup=t('Hỗ trợ', 'Support'))
-    page = head('Page not found - SYNQ Studio', "This page isn't here. Head back to SYNQ Studio, Kagezan, Synq or Support.", '/404', 'studio nf-page')
-    page = page.replace('  <link rel="canonical" href="https://synqstudio.cloud/404" />\n', '  <meta name="robots" content="noindex" />\n')
+    page = head('Page not found - SYNQ Studio', "This page isn't here. Head back to SYNQ Studio, Kagezan, Synq or Support.", '/404', 'studio nf-page', noindex=True)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL

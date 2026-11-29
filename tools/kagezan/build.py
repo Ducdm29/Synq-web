@@ -13,3 +13,5 @@ for name, html in [("kagezan.html", landing.build()), ("kagezan-privacy.html", l
                    ("kagezan-support.html", hp.support_html()), ("kagezan-delete-account.html", hp.delete())]:
     open(os.path.join(OUT, name), "w", encoding="utf-8").write(html)
     print(name, len(html))
+import seo_build                    # sitemap.xml, robots.txt, llms.txt, llms-full.txt (reads the same news date gate)
+seo_build.build()

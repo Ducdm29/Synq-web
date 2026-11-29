@@ -1,0 +1,86 @@
+# Synq Studio
+
+> Synq Studio is a small studio making games and music apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (coming soon). It also makes Synq, a lossless music player, plus SynqTag and Music Check.
+
+The website is bilingual (Vietnamese and English) on the same URLs.
+
+## Kagezan: Samurai Parry (game)
+
+- **What it is:** a samurai action game built around the parry. You read the enemy's rhythm, deflect at the right instant, break their posture, then finish them.
+- **Genre:** samurai action, parry and deflect combat, boss fights.
+- **Platforms:** iOS and Android (mobile). Plays offline.
+- **Price:** free to play.
+- **Status:** Coming soon on iOS and Android (no release date announced yet).
+- **Content:** 15 chapters in two parts, with a boss in every chapter.
+- **Weapons:** katana, odachi, twin blades and more.
+- **Playable characters:** Jin, Sayo, Kachujin, Ganfaul.
+- **Made by:** Synq Studio.
+
+Pages about the game:
+
+- [Kagezan: Samurai Parry](https://www.synqstudio.cloud/kagezan): the game page: trailer, how it plays, the story, all 15 bosses
+- [Kagezan at a glance](https://www.synqstudio.cloud/kagezan#glance): genre, platforms, price, chapters, status
+- [The 15 bosses](https://www.synqstudio.cloud/kagezan#bosses)
+- [The story](https://www.synqstudio.cloud/kagezan#story)
+- [Kagezan news](https://www.synqstudio.cloud/kagezan/news): devlogs and a look at every boss
+- [Kagezan support and FAQ](https://www.synqstudio.cloud/kagezan-support)
+- [Official trailer (YouTube)](https://www.youtube.com/watch?v=9bsbAjBWP_E)
+- [Synq Studio on YouTube](https://www.youtube.com/@tastreamer2766)
+
+## Kagezan news
+
+- [Chapter 14 boss: Thunder General (Ikazuchi)](https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi): A cross spear and thunder drums in a ruined palace in the sky.
+- [Chapter 13 boss: Sword Spirit (Hagane)](https://www.synqstudio.cloud/kagezan/news/boss-13-hagane): A field of a thousand swords, and a boss that keeps changing weapons.
+- [Chapter 12 boss: Demon Smith (Kanayago)](https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago): Hammer, tongs and burning slag in a forge from the underworld.
+- [Chapter 11 boss: Fox Merchant (Kogane)](https://www.synqstudio.cloud/kagezan/news/boss-11-kogane): A fox in the ghost market, with an umbrella that hides a sword.
+- [Chapter 10 boss: Water Moon (Suigetsu)](https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu): A kusarigama and water orbs beside a waterfall that runs backwards.
+- [Chapter 9 boss: Snow Maiden (Shirayuki)](https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki): She fires ice one shard at a time. Deflect on the beat and it flies back.
+- [Devlog 3: the game gets a new name, Kagezan](https://www.synqstudio.cloud/kagezan/news/devlog-3): The game is now called Kagezan, with a new icon and logo.
+- [Devlog 2: redoing all the art](https://www.synqstudio.cloud/kagezan/news/devlog-2): The environment art, redone from scratch: 140+ pieces.
+- [Devlog 1: making a samurai game, mostly alone](https://www.synqstudio.cloud/kagezan/news/devlog-1): The first video: the game, and who is making it.
+
+## Other apps by Synq Studio
+
+- [Synq](https://www.synqstudio.cloud/synq): Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android.
+- [SynqTag](https://www.synqstudio.cloud/synqtag): SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.
+- [Music Check](https://www.synqstudio.cloud/music-check): Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.
+
+## Synq guides (lossless audio)
+
+- [Reading a music spectrum, for beginners: a reference only](https://www.synqstudio.cloud/synq/guides/read-spectrum): How to read a spectrum to catch fake files (highs, the brickwall) — but it's only a reference; whether music is good is for your ears. Plus what quality music needs to shine.
+- [Choosing your first DAC dongle: what specs to look at](https://www.synqstudio.cloud/synq/guides/first-dac-dongle): Don't buy by brand or the "Hi-Res" sticker. The few specs that matter for matching your headphones: output power/voltage, output impedance, 3.5 SE vs 4.4 balanced, USB-C/Lightning, formats, noise floor. With an annotated diagram and checklist.
+- [Lossless streaming vs local files: the real difference](https://www.synqstudio.cloud/synq/guides/streaming-vs-local): Apple Music/Tidal/Qobuz are all lossless — yet the bits can be identical to a local file. The real difference is the bit-perfect path, ownership (rent vs own) and reliability. With a signal-path diagram and comparison.
+- [Where to build a lossless library: the legal sources](https://www.synqstudio.cloud/synq/guides/build-lossless-library): Three trustworthy legal sources for real lossless files you own: buy on Bandcamp, download hi-res from Qobuz/HDtracks, and rip your own CDs. With a safe-rip flow, a source comparison and how to verify a file before trusting it.
+- [Impedance & sensitivity: read the specs to know if you need an amp](https://www.synqstudio.cloud/synq/guides/impedance-sensitivity): Two decisive numbers: impedance (ohms) and sensitivity (dB). How to read them to know if your phone is enough or you need an amp/DAC, with a matrix, a by-type table and the 1/8 output-impedance rule for IEMs.
+- [Are expensive headphone cables worth it?](https://www.synqstudio.cloud/synq/guides/cables): The topic that splits audiophiles in two. What the science says about in-spec analog cables, when a cable genuinely matters (balanced, durability, low-impedance IEMs), and why the source/file is worth more. With a diagram.
+- [Where should a music listener invest first?](https://www.synqstudio.cloud/synq/guides/upgrade-priority): A priority order for phone listening: headphones + seal → DAC/dongle (needed for bit-perfect) → software (EQ + bit-perfect) → master & genuine file → cables. With a priority chart and a budget roadmap.
+- [Headphone burn-in: real or myth?](https://www.synqstudio.cloud/synq/guides/burn-in): The classic argument-starter. Both sides examined: the physical mechanism per driver type, what measurements show (under 1 dB), and the real role of "brain burn-in" and aging ear pads.
+- [Loudness War & Dynamic Range: why modern music sounds fatiguing](https://www.synqstudio.cloud/synq/guides/loudness-war): Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram.
+- [Audio file formats: lossy, lossless, DSD — the full breakdown](https://www.synqstudio.cloud/synq/guides/audio-formats): MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads.
+- [Verifying music quality: how people fake it, and why nothing catches 100%](https://www.synqstudio.cloud/synq/guides/verify-quality): Transcodes, upsamples, bit-padding — people fake lossless many ways. Music Check uses spectrum + cutoff to cut your odds of being fooled, but honestly no tool catches every fake. With a spectrum diagram.
+- [Is MQA dead? Why the audiophile community turned on it](https://www.synqstudio.cloud/synq/guides/mqa): Not truly lossless, needs a proprietary decoder, a dubious blue-light badge — then the company went insolvent in 2023 and Tidal dropped it for FLAC. Straight talk, with a "toll booth" diagram and a FLAC comparison.
+- [What is DSD? DSD64/128/256, DoP vs native — is it better than PCM?](https://www.synqstudio.cloud/synq/guides/dsd): A straight explainer: what DSD really is, what the numbers mean, DoP vs native, and whether it beats PCM — with a noise-shaping diagram and the trade-offs nobody mentions.
+- [FLAC vs WAV vs ALAC vs AIFF — which should you store your music in?](https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff): Four lossless formats that sound identical but differ in size, metadata and compatibility. A comparison table + straight advice so you don't waste space or mess up your library.
+- [Is 24-bit/96kHz really better than 16-bit/44.1kHz?](https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd): A straight answer from the science — Nyquist, dynamic range by bit depth, blind listening studies — and the real reason people hear a difference (usually not the numbers).
+- [Dongle or desktop DAC? How to choose without overspending](https://www.synqstudio.cloud/synq/guides/dongle-vs-dac): Both are "external DACs" but they differ where you'd least expect: power, sound, battery, price. How to pick for your headphones — and dodge the overspend trap.
+- [What "bit-perfect" actually means — and whether you should care](https://www.synqstudio.cloud/synq/guides/bit-perfect): Plugged a nice DAC into your phone and it still sounds ordinary? Your phone is probably resampling your music behind your back. Bit-perfect in plain English — what it fixes, when you'll hear it, and when it's just placebo.
+- [Is that FLAC you downloaded really lossless?](https://www.synqstudio.cloud/synq/guides/fake-lossless): A lot of "lossless" files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent.
+- [Play your whole NAS/PC music library through Synq — anywhere](https://www.synqstudio.cloud/synq/guides/nas-setup): A full walkthrough for non-technical users: set up a WebDAV server on a NAS, Windows or Ubuntu; listen on the same WiFi and out on 4G/5G; and get your own easy-to-remember domain.
+
+## Support and legal
+
+- [Help center](https://www.synqstudio.cloud/help)
+- [Kagezan support](https://www.synqstudio.cloud/kagezan-support)
+- [Synq support](https://www.synqstudio.cloud/support)
+- [Kagezan privacy policy](https://www.synqstudio.cloud/kagezan-privacy)
+- [Kagezan terms](https://www.synqstudio.cloud/kagezan-terms)
+- [Delete a Kagezan account](https://www.synqstudio.cloud/kagezan-delete-account)
+- [Synq privacy policy](https://www.synqstudio.cloud/privacy)
+- [Synq terms](https://www.synqstudio.cloud/terms)
+- [Delete a Synq account](https://www.synqstudio.cloud/delete-account)
+- Contact: support.synq@gmail.com
+
+## Optional
+
+- [llms-full.txt](https://www.synqstudio.cloud/llms-full.txt): the same facts with every news post and the full boss list in one file
+- [Sitemap](https://www.synqstudio.cloud/sitemap.xml)

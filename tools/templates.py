@@ -10,10 +10,11 @@ Markup lives here, copy lives with the page that uses it. Language is always dat
 import os, re, html, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from chrome import header, footer
+import seo
 from build_pages import head, t, ARROW, TAIL
 
 BRANDS = {
-    'kagezan': dict(name='Kagezan', href='/kagezan', og='/store/shadowblade/feature.jpg', icon='/store/shadowblade/icon.png'),
+    'kagezan': dict(name='Kagezan', href='/kagezan', og=seo.OG_DEFAULT, icon=seo.KZ_ICON),
     'synq': dict(name='Synq', href='/synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg'),
     'synqtag': dict(name='SynqTag', href='/synqtag', og='/store/Synq_play_feature_1024x500.png', icon='/store/synqtag_icon.png'),
     'music-check': dict(name='Music Check', href='/music-check', og='/store/Synq_play_feature_1024x500.png', icon='/img/icon-musiccheck.webp'),
@@ -184,12 +185,12 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
                   need=t(*contact.get('label', ("Cần giúp?", "Need help?"))), reply=t(*contact['heading']), hint=t(*contact['hint']),
                   links=''.join('<li><a href="%s">%s</a></li>' % (h, t(v, e)) for h, v, e in links),
                   bh=back[0], bt=t(back[1], back[2]), top=t("Lên đầu trang", "Back to top"))
-    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js', 'faq.js'))
+    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js', 'faq.js'), ld=[seo.faq_nodes(main)])
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL
 
 
 # ---------------------------------------------------------------- article (news post, guide)
-def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary=None, media=None, toc=None, related=None, back=None, og=None, icon=None, scripts=('site.js', 'legal.js'), mono=False):
+def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary=None, media=None, toc=None, related=None, back=None, og=None, icon=None, scripts=('site.js', 'legal.js'), mono=False, ld=None, og_type='website', extra_head='', og_alt=None, desc_seo=None):
     """crumbs: [(href, vi, en)] shown before the title.  date: (vi, en) or None.  h1/body/summary: (vi_html, en_html).
     media: html placed in a sticky left column (video facade) or None.  toc: [(vi_id, vi, en_id, en)] or None.
     related: [(href, tag(vi,en), title(vi,en))] .  back: [(href, vi, en)] buttons at the end."""
@@ -236,7 +237,7 @@ def article_page(slug, title_en, desc_en, brand, crumbs, date, h1, body, summary
     %s
   </article>
 </main>""" % (cr, inner, rel)
-    page = head('%s - %s' % (title_en, B['name']), desc_en, '/' + slug, 'studio news', og=og or B['og'], icon=icon or B['icon'], scripts=scripts)
+    page = head('%s - %s' % (title_en, B['name']), desc_seo or desc_en, '/' + slug, 'studio news', og=og or B['og'], icon=icon or B['icon'], scripts=scripts, ld=ld, og_type=og_type, extra_head=extra_head, og_alt=og_alt, crumb_title=title_en)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL
 
 
@@ -258,7 +259,7 @@ def faq_block(h, items):
     return '<section class="wrap pf-sec" aria-label="%s"><h2 class="display h2" data-lang-block="vi">%s</h2><h2 class="display h2" data-lang-block="en">%s</h2><div class="lg-body pf-faq">%s</div></section>' % (h[1], h[0], h[1], rows)
 
 
-def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows=(), features=None, sections='', cta=None, og=None, scripts=('site.js', 'dots.js'), hero_note='', shape=None):
+def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_media, rows=(), features=None, sections='', cta=None, og=None, scripts=('site.js', 'dots.js'), hero_note='', shape=None, ld=None, head_title=None):
     """h1, lede: (vi, en).  buttons: html.  hero_media: html (phones or icon).  rows: [(flip, h2(vi,en), p(vi,en), bullets[(vi,en)], img, alt)].
     features: [(h(vi,en), p(vi,en))] shown as a three-column grid.  sections: raw html (plans, FAQ, guides, more).  cta: dict(h2, sub, buttons, links)."""
     B = BRANDS[brand]
@@ -297,5 +298,5 @@ def product_page(slug, title_en, desc_en, brand, crumb, h1, lede, buttons, hero_
   %(sections)s
   %(cta)s
 </main>""" % dict(name=B['name'], crumb=crumb, h1v=h1[0], h1e=h1[1], lv=lede[0], le=lede[1], buttons=buttons, note=hero_note, media=hero_media, fx='<canvas class="hero-fx"%s aria-hidden="true"></canvas>' % (' data-shape="%s" data-shape-k="%s"%s' % (shape[0], shape[1], ' data-shape-x="%s"' % shape[2] if len(shape) > 2 else '') if shape else ''), rows=rowshtml, feat=feat, sections=sections, cta=ctahtml)
-    page = head(title_en, desc_en, '/' + slug, 'studio product', og=og or B['og'], icon=B['icon'], scripts=scripts)
+    page = head(head_title or title_en, desc_en, '/' + slug, 'studio product', og=og or B['og'], icon=B['icon'], scripts=scripts, ld=[seo.faq_nodes(sections)] + list(ld or []))
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL

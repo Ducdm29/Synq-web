@@ -4,9 +4,10 @@
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from chrome import header, footer
+import seo
 
 PUB = os.path.join(os.path.dirname(__file__), '..', 'public')
-SITE = 'https://synqstudio.cloud'
+SITE = seo.SITE   # https://www.synqstudio.cloud (the apex redirects to www)
 
 def t(vi, en, tag='span', cls=''):
     c = f' class="{cls}"' if cls else ''
@@ -16,9 +17,22 @@ ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 APPSTORE = 'https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036'
 PLAY = 'https://play.google.com/store/apps/details?id=com.synqmusic.app'
 
-def head(title, desc, path, body_class, preload=True, og='/store/shadowblade/feature.jpg', icon='/favicon.svg', scripts=('site.js', 'dots.js')):
+def head(title, desc, path, body_class, preload=True, og=seo.OG_DEFAULT, icon='/favicon.svg', scripts=('site.js', 'dots.js'),
+         ld=None, og_type='website', og_alt=None, extra_head='', noindex=False, crumb_title=None):
+    """ld: extra JSON-LD nodes for this page (Organization + WebSite + an automatic BreadcrumbList are always added).
+    extra_head: raw meta tags (article:published_time ...).  noindex: for the 404 page (no canonical, no JSON-LD)."""
+    import html as _h
     itype = 'image/svg+xml' if icon.endswith('.svg') else 'image/png'
     js = ''.join('\n  <script src="/%s" defer></script>' % s for s in scripts)
+    if noindex:
+        seo_head = '  <meta name="robots" content="noindex" />\n'
+        jsonld = ''
+    else:
+        seo_head = (f'  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />\n'
+                    f'  <link rel="canonical" href="{SITE}{path}" />\n'
+                    f'  <meta property="og:url" content="{SITE}{path}" />\n')
+        jsonld = seo.script([seo.auto_breadcrumb(path, _h.unescape(crumb_title or title))] + list(ld or []))
+    alt = f'  <meta property="og:image:alt" content="{og_alt}" />\n  <meta name="twitter:image:alt" content="{og_alt}" />\n' if og_alt else ''
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -26,17 +40,23 @@ def head(title, desc, path, body_class, preload=True, og='/store/shadowblade/fea
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content="{desc}" />
-  <link rel="canonical" href="{SITE}{path}" />
-  <meta property="og:title" content="{title}" />
+{seo_head}  <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:image" content="{SITE}{og}" />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#f5f5f3" />
+{alt}  <meta property="og:type" content="{og_type}" />
+  <meta property="og:site_name" content="Synq Studio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{title}" />
+  <meta name="twitter:description" content="{desc}" />
+  <meta name="twitter:image" content="{SITE}{og}" />
+{extra_head}  <meta name="theme-color" content="#f5f5f3" />
   <link rel="icon" type="{itype}" href="{icon}" />
   <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/chrome.css" />
   <link rel="stylesheet" href="/studio.css" />
-  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){{document.documentElement.className+=' anim';}}</script>
+{jsonld}  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){{document.documentElement.className+=' anim';}}</script>
   <script src="/chrome.js" defer></script>{js}
 </head>
 <body class="{body_class if body_class.startswith('studio') else 'studio ' + body_class}">
@@ -246,3 +266,5 @@ if __name__ == '__main__':
     import guides
     print('guides', guides.build())
     print('built', len(gs), 'guides')
+    import seo_build
+    seo_build.build()
