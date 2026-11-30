@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """SEO gate for the static site.  python3 tools/seo_check.py   (exit 1 on any ERROR; WARN never fails)
    Checks: JSON-LD blocks parse and follow schema.org shapes, FAQPage only marks visible Q&A, head meta/canonical/OG/Twitter,
-   sitemap (URLs resolve locally, live news only, real lastmod), robots.txt, llms.txt / llms-full.txt, banned words."""
+   sitemap (URLs resolve locally, live news only, real lastmod), robots.txt, llms.txt / llms-full.txt, banned words.
+   Languages (tools/i18n.py): <html lang> per page, canonical = the page's own URL, hreflang vi/en/x-default reciprocal and
+   self-referencing, sitemap xhtml:link = the HTML's hreflang, one language per split page, EN pages link EN pages,
+   the VI/EN switch links = the hreflang pair, the store-linked pages stay bilingual on one URL."""
 import glob, html, json, os, re, sys, datetime, xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'kagezan'))
 from preview import resolve, PUB
-import seo, seo_build
+import seo, seo_build, i18n
 
 SITE = seo.SITE
 errors, warns = [], []
@@ -25,6 +28,15 @@ REQUIRED = {'Organization': ['name', 'url'], 'WebSite': ['name', 'url'], 'Breadc
             'Question': ['name', 'acceptedAnswer'], 'Answer': ['text'], 'Offer': ['price', 'priceCurrency'], 'WebPage': ['url']}
 ISO = re.compile(r'^\d{4}-\d{2}-\d{2}([T ]\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)?)?$')
 STATIC_ROUTES = {'/robots.txt', '/sitemap.xml', '/llms.txt', '/llms-full.txt'}
+
+
+def unstore(s):
+    """The Play package id (com.dots111.shadowblade) is fixed by Google Play and cannot change: the exact store URLs are exempt
+    from the banned-word scan. Any other occurrence still fails."""
+    import common
+    for u in (common.PLAY, common.APP_STORE):
+        if u: s = s.replace(u, '').replace(u.replace('&', '&amp;'), '')
+    return s
 
 
 def text_of(s):
@@ -65,6 +77,81 @@ def walk(node, where, ctx):
         err('%s: dateModified before datePublished' % where)
 
 
+# Store-linked pages: one URL, both languages, JS toggle. Never split, never hreflang'd.
+BILINGUAL = ['kagezan-privacy.html', 'kagezan-support.html', 'kagezan-terms.html', 'kagezan-delete-account.html', 'privacy.html', 'support.html',
+             'terms.html', 'delete-account.html', 'synqtag-privacy.html', 'music-check-privacy.html', 'help.html', 'get.html', 'changelog.html']
+HREFLANG = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" />')
+
+
+def hreflangs(s):
+    return HREFLANG.findall(s)
+
+
+def file_of(u):
+    """absolute URL on our site -> public/ file (or None)"""
+    if not u.startswith(SITE): return None
+    r = resolve(u[len(SITE):] or '/')
+    return r[1] if r[0] == 'file' else None
+
+
+def check_lang(rel, s, where, canon):
+    lang = re.search(r'<html lang="([^"]+)"', s)
+    lang = lang.group(1) if lang else None
+    split = i18n.is_split_page(s)
+    alts = hreflangs(s)
+    if rel in BILINGUAL:
+        if split or alts: err('%s: store-linked page must stay bilingual on one URL (no content-language / hreflang)' % where)
+        if lang != 'en' or 'data-lang-block="vi"' not in s or '<button type="button" class="lang-btn"' not in s: err(where + ': bilingual page lost its toggle or blocks')
+        return
+    if not split:
+        err('%s: page is neither split (content-language) nor a known bilingual page' % where); return
+    h1 = len(re.findall(r'<h1\b', s))
+    if h1 != 1: err('%s: %d <h1> tags (a split page has exactly one)' % (where, h1))
+    want_lang = 'en' if rel.startswith('en/') else 'vi'
+    if lang != want_lang: err('%s: <html lang="%s">, expected %s' % (where, lang, want_lang))
+    cl = re.search(r'<meta http-equiv="content-language" content="([^"]+)"', s)
+    if not cl or cl.group(1) != want_lang: err(where + ': content-language does not match')
+    loc = re.search(r'<meta property="og:locale" content="([^"]+)"', s)
+    if not loc or loc.group(1) != i18n.OG_LOCALE[want_lang]: err(where + ': og:locale does not match the language')
+    other = 'vi' if want_lang == 'en' else 'en'
+    if 'data-lang-block="%s"' % other in s: err('%s: still carries %s blocks' % (where, other))
+    if "localStorage.getItem('synq-lang')" in s: err(where + ': split page still runs the JS language toggle')
+    if re.search(r'"(?:Phát video / Play video|Mục lục / Contents)"', s): err(where + ': bilingual attribute left')
+    sw = dict(re.findall(r'<a class="lang-btn" data-lang="(vi|en)" href="([^"]+)"', s))
+    if set(sw) != {'vi', 'en'}: err(where + ': VI/EN switch links missing'); sw = {}
+    for code, path in sw.items():
+        if resolve(path)[0] != 'file': err('%s: language switch %s -> %s does not resolve' % (where, code, path))
+    vi_url = SITE + i18n.vi_path(seo_build.url_of(rel))
+    if vi_url in (SITE + '/en/',): vi_url = SITE + '/'
+    if not alts:                                     # a page that exists in one language only
+        if want_lang != 'vi' or i18n.vi_path(seo_build.url_of(rel)) not in i18n.VI_ONLY: err(where + ': no hreflang on a split page')
+        if sw.get('vi') and SITE + sw['vi'] != canon: err(where + ': VI switch is not the page itself')
+        return
+    codes = [c for c, _ in alts]
+    if sorted(codes) != ['en', 'vi', 'x-default']: err('%s: hreflang set %s (want vi, en, x-default once each)' % (where, codes)); return
+    A = dict(alts)
+    if A[want_lang] != canon: err('%s: hreflang %s (%s) is not the canonical %s (no self reference)' % (where, want_lang, A[want_lang], canon))
+    if A['x-default'] != A['vi']: err(where + ': x-default must be the Vietnamese URL')
+    if A['en'] != SITE + i18n.en_path(i18n.vi_path(A['vi'][len(SITE):])): err(where + ': en/vi pair is not /en + vi path')
+    for code, u in A.items():
+        if not u.startswith(SITE + '/'): err('%s: hreflang %s not absolute on %s' % (where, code, SITE))
+    for code in ('vi', 'en'):
+        if sw and SITE + sw[code] != A[code]: err('%s: switch %s -> %s differs from hreflang %s' % (where, code, sw[code], A[code]))
+        tf = file_of(A[code])
+        if not tf: err('%s: hreflang %s target %s does not resolve' % (where, code, A[code])); continue
+        t = open(tf, encoding='utf-8').read()
+        tc = re.search(r'<link rel="canonical" href="(.*?)" />', t)
+        if not tc or tc.group(1) != A[code]: err('%s: hreflang %s target canonical is %s' % (where, code, tc.group(1) if tc else None))
+        tl = re.search(r'<html lang="([^"]+)"', t)
+        if not tl or tl.group(1) != code: err('%s: hreflang %s target has lang %s' % (where, code, tl.group(1) if tl else None))
+        if sorted(hreflangs(t)) != sorted(alts): err('%s: hreflang not reciprocal with %s' % (where, A[code]))
+    # internal links stay in the page language (the switch and the hint are the only way across)
+    body = re.sub(r'<a class="lang-btn"[^>]*>', '', s)
+    for h in re.findall(r'\shref="(/[^"#?]*)', body):
+        if want_lang == 'en' and not h.startswith('/en') and i18n.is_split(h): err('%s: English page links the Vietnamese page %s' % (where, h))
+        if want_lang == 'vi' and (h == '/en' or h.startswith('/en/')): err('%s: Vietnamese page links the English page %s' % (where, h))
+
+
 def check_page(f):
     rel = os.path.relpath(f, PUB); s = open(f, encoding='utf-8').read(); where = rel
     title = re.search(r'<title>(.*?)</title>', s, re.S); desc = re.search(r'<meta name="description" content="(.*?)" />', s, re.S)
@@ -78,6 +165,7 @@ def check_page(f):
     url = seo_build.url_of(rel)
     want = SITE + url
     if canon.group(1) != want: err('%s: canonical %s, expected %s' % (where, canon.group(1), want))
+    check_lang(rel, s, where, want)
     for prop in ('og:title', 'og:description', 'og:image', 'og:url', 'og:type', 'twitter:title', 'twitter:description', 'twitter:image', 'twitter:card'):
         if not re.search(r'<meta (?:property|name)="%s" content="[^"]+"' % re.escape(prop), s): err('%s: missing %s' % (where, prop))
     m = re.search(r'property="og:image" content="(.*?)"', s)
@@ -102,10 +190,17 @@ def check_page(f):
             vis = text_of(s)
             for q in n['mainEntity']:
                 if q['name'] not in vis or q['acceptedAnswer']['text'][:80] not in vis: err('%s: FAQ "%s" not visible on the page' % (where, q['name'][:50]))
-    if rel == 'kagezan.html':
+    page_lang = 'en' if rel.startswith('en/') else 'vi'
+    if i18n.is_split_page(s):
+        for n in data['@graph']:
+            ty = n['@type'] if isinstance(n['@type'], list) else [n['@type']]
+            if set(ty) & {'WebPage', 'BlogPosting', 'Blog', 'FAQPage'} and n.get('inLanguage') != page_lang:
+                err('%s: %s inLanguage %s, expected %s' % (where, ty[0], n.get('inLanguage'), page_lang))
+    if rel in ('kagezan.html', 'en/kagezan.html'):
         g = [n for n in data['@graph'] if 'VideoGame' in (n['@type'] if isinstance(n['@type'], list) else [n['@type']])]
-        if not g: err('kagezan.html: no VideoGame'); return
+        if not g: err(where + ': no VideoGame'); return
         g = g[0]; import common
+        if g['@id'] != SITE + '/kagezan#game': err(where + ': VideoGame @id must be the same on both languages')
         if g['name'] != 'Kagezan' or g['alternateName'] != 'Kagezan: Samurai Parry': err('kagezan.html: names')
         if g['offers']['price'] != '0': err('kagezan.html: price')
         if 'MobileApplication' not in g['@type'] or g['gamePlatform'] != ['iOS', 'Android'] or g['applicationCategory'] != 'GameApplication': err('kagezan.html: platform/category')
@@ -114,10 +209,11 @@ def check_page(f):
             if st and st not in g.get('sameAs', []): err('kagezan.html: store URL %s not in sameAs' % st)
         if not (common.APP_STORE or common.PLAY) and 'sameAs' in g: err('kagezan.html: sameAs present while store URLs are empty')
         if 'kz-glance' not in s: err('kagezan.html: no at-a-glance block')
-    if rel.startswith('kagezan/news/'):
+    if rel.startswith(('kagezan/news/', 'en/kagezan/news/')):
         if 'BlogPosting' not in types: err(where + ': no BlogPosting')
         if re.search(r'data-yt="([^"]+)"', s) and 'VideoObject' not in types: err(where + ': video without VideoObject')
-    low = (blocks[0] + ' ' + ' '.join(re.findall(r'<meta [^>]*content="([^"]*)"', s)) + ' ' + (title.group(1) if title else '')).lower()
+    low = unstore(blocks[0] + ' ' + ' '.join(re.findall(r'<meta [^>]*content="([^"]*)"', s)) + ' ' + (title.group(1) if title else '')).lower()
+    if i18n.is_split_page(s) and ('shadowblade' in unstore(text_of(s)).lower() or 'shadow blade' in text_of(s).lower()): err(where + ': banned name in visible text')
     for w in BANNED:
         if w in low: err('%s: banned phrase "%s" in markup/meta' % (where, w))
 
@@ -125,11 +221,14 @@ def check_page(f):
 def check_sitemap(pages):
     p = os.path.join(PUB, 'sitemap.xml')
     if not os.path.isfile(p): err('sitemap.xml missing'); return
-    ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.org/1999/xhtml'}
     root = ET.parse(p).getroot(); locs = []
     for u in root.findall('s:url', ns):
         loc = u.find('s:loc', ns).text; lm = u.find('s:lastmod', ns)
         locs.append(loc)
+        xl = sorted((x.get('hreflang'), x.get('href')) for x in u.findall('x:link', ns))
+        tf = file_of(loc)
+        if tf and xl != sorted(hreflangs(open(tf, encoding='utf-8').read())): err('sitemap: xhtml:link alternates of %s differ from its HTML hreflang' % loc)
         if not loc.startswith(SITE + '/') and loc != SITE: err('sitemap: foreign URL ' + loc); continue
         path = loc[len(SITE):] or '/'
         if path != '/' and resolve(path)[0] != 'file': err('sitemap: %s does not resolve to a file (%s)' % (loc, resolve(path)[0]))
@@ -143,12 +242,13 @@ def check_sitemap(pages):
     import news
     live = {p['slug'] for p in news.live()}
     for p in news.load():
-        u = '%s/kagezan/news/%s' % (SITE, p['slug'])
-        if p['slug'] in live and u not in locs: err('sitemap: live post missing ' + u)
-        if p['slug'] not in live:
-            if u in locs: err('sitemap: GATED post listed ' + u)
-            if os.path.isfile(os.path.join(PUB, 'kagezan', 'news', p['slug'] + '.html')): err('GATED post has a built page: ' + p['slug'])
-    for must in ('/', '/kagezan', '/kagezan/news', '/synq', '/synqtag', '/music-check'):
+        for pre, d in (('', ''), ('/en', 'en')):
+            u = '%s%s/kagezan/news/%s' % (SITE, pre, p['slug'])
+            if p['slug'] in live and u not in locs: err('sitemap: live post missing ' + u)
+            if p['slug'] not in live:
+                if u in locs: err('sitemap: GATED post listed ' + u)
+                if os.path.isfile(os.path.join(PUB, d, 'kagezan', 'news', p['slug'] + '.html')): err('GATED post has a built page: %s%s' % (pre, p['slug']))
+    for must in ('/', '/kagezan', '/kagezan/news', '/synq', '/synqtag', '/music-check', '/en/', '/en/kagezan', '/en/kagezan/news', '/en/synq', '/en/synqtag', '/en/music-check'):
         if SITE + must not in locs and not (must == '/' and SITE + '/' in locs): err('sitemap: missing ' + must)
     for bad in ('/404', '/s', '/admin/share', '/s.html'):
         if SITE + bad in locs: err('sitemap lists non-public page ' + bad)
@@ -186,7 +286,7 @@ def check_llms():
         if not s.startswith('# '): err(name + ': must start with an H1')
         if len(s) < need: err(name + ' suspiciously short')
         if '\n> ' not in s: err(name + ': no blockquote summary')
-        low = s.lower()
+        low = unstore(s).lower()
         for w in BANNED:
             if w in low: err('%s: banned phrase "%s"' % (name, w))
         if re.search(r'\b(20\d\d-\d\d-\d\d|\d{1,2}/\d{1,2}/20\d\d)\b.{0,40}(release|launch|ra mắt)', s, re.I): err(name + ': looks like a release date')
@@ -210,6 +310,8 @@ def main():
     n = check_sitemap(pages); check_robots(); check_llms()
     for sf in ('robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt'):
         if resolve('/' + sf)[0] != 'file': err('/%s is not served at the root' % sf)
+    keys = [f for f in os.listdir(PUB) if re.fullmatch(r'[0-9a-f]{32}\.txt', f)]
+    if len(keys) != 1 or open(os.path.join(PUB, keys[0])).read().strip() != keys[0][:-4]: err('IndexNow: need exactly one public/<key>.txt holding its own key')
     print('pages checked: %d | sitemap urls: %s' % (len(files), n))
     for w in warns: print('WARN ', w)
     for e in errors: print('ERROR', e)

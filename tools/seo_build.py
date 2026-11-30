@@ -8,7 +8,7 @@
 import os, re, sys, html, glob, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'kagezan'))
-import seo
+import seo, i18n
 from seo import SITE, plain
 
 PUB = os.path.join(seo.ROOT, 'public')
@@ -20,6 +20,7 @@ def url_of(rel):
     """public/ file -> the URL Vercel serves it on (vercel.json rewrites)."""
     p = '/' + rel[:-5] if rel.endswith('.html') else '/' + rel
     if p == '/index': return '/'
+    if p == '/en/index': return '/en/'               # the English home keeps its trailing slash (i18n.en_path('/'))
     return p[:-6] if p.endswith('/index') else p
 
 
@@ -31,18 +32,28 @@ def pages():
     for f in sorted(glob.glob(PUB + '/**/*.html', recursive=True)):
         rel = os.path.relpath(f, PUB)
         if rel in NOT_PUBLIC or rel.startswith('admin/'): continue
-        m = re.match(r'kagezan/news/(.+)\.html$', rel)
+        m = re.match(r'(?:en/)?kagezan/news/(.+)\.html$', rel)
         if m:
             if m.group(1) not in live: continue            # gated or stale: never list it
             out.append((url_of(rel), f, news.post_date(live[m.group(1)]))); continue
         out.append((url_of(rel), f, seo.file_date(f)))
-    out.sort(key=lambda x: (x[0] != '/', x[0]))
+    out.sort(key=lambda x: (x[0] not in ('/', '/en/'), x[0]))
     return out
 
 
+def alternates_of(f):
+    """[(hreflang, absolute URL)] from the page's own <link rel="alternate" hreflang> tags, so the sitemap and the HTML always agree."""
+    s = open(f, encoding='utf-8').read()
+    return re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" />', s)
+
+
 def sitemap(pgs):
-    rows = ''.join('  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' % (SITE + u if u != '/' else SITE + '/', d) for u, _, d in pgs)
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % rows
+    rows = ''
+    for u, f, d in pgs:
+        alts = ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s" />\n' % a for a in alternates_of(f))
+        rows += '  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n%s  </url>\n' % (SITE + u, d, alts)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            '%s</urlset>\n' % rows)
 
 
 def robots():
@@ -62,16 +73,29 @@ def meta_of(f):
     return html.unescape(t), html.unescape(d)
 
 
+def en(path):
+    """llms files are English: point at the English page when the page has one (/en/...), else at the single URL."""
+    base, _, frag = path.partition('#')
+    return seo.lpath(base, 'en') + ('#' + frag if frag else '')
+
+
 def link(path, name, note=''):
-    return '- [%s](%s%s)%s' % (name, SITE, path, ': ' + note if note else '')
+    return '- [%s](%s%s)%s' % (name, SITE, en(path), ': ' + note if note else '')
+
+
+def kz_status():
+    import common
+    return seo.store_status(common.APP_STORE, common.PLAY, 'en').replace(' · ', ', ').replace('&amp;', '&').replace('Out now', 'out now').replace('Coming soon on iOS & Android', 'coming soon')
 
 
 def kz_facts():
     import common
     status = 'Coming soon on iOS and Android (no release date announced yet).'
+    if common.PLAY and not common.APP_STORE: status = 'Out now on [Google Play](%s) for Android. The iOS version is coming soon (no date announced yet).' % common.PLAY
+    elif common.APP_STORE and not common.PLAY: status = 'Out now on the [App Store](%s) for iOS. The Android version is coming soon (no date announced yet).' % common.APP_STORE
     stores = [('App Store', common.APP_STORE), ('Google Play', common.PLAY)]
     stores = [(n, u) for n, u in stores if u]
-    if stores:
+    if len(stores) == 2:
         status = 'On ' + ' and '.join('[%s](%s)' % x for x in stores) + '.'
     return [
         '**What it is:** a samurai action game built around the parry. You read the enemy\'s rhythm, deflect at the right instant, break their posture, then finish them.',
@@ -90,11 +114,13 @@ def llms(pgs):
     import news
     live = news.live()
     L = ['# Synq Studio', '',
-         '> Synq Studio is a small studio making games and music apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (coming soon). It also makes Synq, a lossless music player, plus SynqTag and Music Check.', '',
-         'The website is bilingual (Vietnamese and English) on the same URLs.', '',
+         '> Synq Studio is a small studio making games and music apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). It also makes Synq, a lossless music player, plus SynqTag and Music Check.', '',
+         'The website is in Vietnamese and English. English pages live under /en/ (for example %s/en/kagezan); the Vietnamese page is the same path without /en (%s/kagezan). '
+         'Each page links its other language with hreflang. Support, privacy, terms and account deletion pages are bilingual on one URL. The links below are the English pages.' % (SITE, SITE), '',
          '## Kagezan: Samurai Parry (game)', ''] + ['- ' + x for x in kz_facts()] + ['',
          'Pages about the game:', '',
          link('/kagezan', 'Kagezan: Samurai Parry', 'the game page: trailer, how it plays, the story, all 15 bosses'),
+         '- [Kagezan: Samurai Parry, Vietnamese page](%s/kagezan): the same page in Vietnamese' % SITE,
          link('/kagezan#glance', 'Kagezan at a glance', 'genre, platforms, price, chapters, status'),
          link('/kagezan#bosses', 'The 15 bosses'),
          link('/kagezan#story', 'The story'),
@@ -110,7 +136,7 @@ def llms(pgs):
     L += ['', '## Synq guides (lossless audio)', '']
     import build_pages
     for g in build_pages.read_guides():
-        L.append(link(g['href'] if g['href'].startswith('/synq/') else '/synq/guides/' + g['href'].rsplit('/', 1)[1], plain(g['h_en']), plain(g['p_en'])))
+        L.append(link('/synq/guides/' + g['href'].rsplit('/', 1)[1], plain(g['h_en']), plain(g['p_en']) + (' (in Vietnamese only)' if '/synq/guides/' + g['href'].rsplit('/', 1)[1] in i18n.VI_ONLY else '')))
     L += ['', '## Support and legal', '',
           link('/help', 'Help center'), link('/kagezan-support', 'Kagezan support'), link('/support', 'Synq support'),
           link('/kagezan-privacy', 'Kagezan privacy policy'), link('/kagezan-terms', 'Kagezan terms'), link('/kagezan-delete-account', 'Delete a Kagezan account'),
@@ -125,10 +151,10 @@ def llms_full(pgs):
     import news, landing, help as hp
     live = news.live()
     L = ['# Synq Studio: full text for AI assistants', '',
-         '> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (coming soon). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: %s/ (Vietnamese and English on the same URLs). Contact: %s.' % (SITE, seo.EMAIL), '',
+         '> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: %s/en/ in English, %s/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: %s.' % (SITE, SITE, seo.EMAIL), '',
          '## Kagezan: Samurai Parry', '']
     L += ['- ' + x for x in kz_facts()]
-    L += ['', 'Official trailer: https://www.youtube.com/watch?v=%s' % seo.TRAILER_ID, 'YouTube channel: %s' % seo.YOUTUBE, 'Page: %s/kagezan' % SITE, '',
+    L += ['', 'Official trailer: https://www.youtube.com/watch?v=%s' % seo.TRAILER_ID, 'YouTube channel: %s' % seo.YOUTUBE, 'Page: %s/en/kagezan (Vietnamese: %s/kagezan)' % (SITE, SITE), '',
           '### How it plays', '',
           '- **Perfect deflects.** Guard right as the blade lands and you take no hit while the enemy\'s posture fills. Break it and you finish them.',
           '- **Read the big attacks.** Jump the sweep, counter the thrust, dash out of the grab. Every boss has its own rhythm.',
@@ -149,14 +175,14 @@ def llms_full(pgs):
         L += ['**%s**' % plain(q[1]), plain(q[3]), '']
     L += ['## Kagezan news (full text)', '']
     for p in live:
-        L += ['### %s' % p['meta']['title_en'], '', 'Published %s. %s/kagezan/news/%s' % (p['date'].isoformat(), SITE, p['slug']) + (' Video: https://youtu.be/%s' % p['meta']['youtube'] if p['meta'].get('youtube') else ''), '', p['en'].strip().replace('\n## ', '\n#### '), '']
+        L += ['### %s' % p['meta']['title_en'], '', 'Published %s. %s/en/kagezan/news/%s' % (p['date'].isoformat(), SITE, p['slug']) + (' Video: https://youtu.be/%s' % p['meta']['youtube'] if p['meta'].get('youtube') else ''), '', p['en'].strip().replace('\n## ', '\n#### '), '']
     L += ['## Synq, SynqTag and Music Check', '']
     for path, name in (('/synq', 'Synq'), ('/synqtag', 'SynqTag'), ('/music-check', 'Music Check')):
-        L += ['- **%s** (%s%s): %s' % (name, SITE, path, seo.PRODUCT_DESC[path])]
+        L += ['- **%s** (%s%s): %s' % (name, SITE, en(path), seo.PRODUCT_DESC[path])]
     L += ['', '## Synq guides', '']
     import build_pages
     for g in build_pages.read_guides():
-        L.append('- [%s](%s%s): %s' % (plain(g['h_en']), SITE, g['href'] if g['href'].startswith('/synq/') else '/synq/guides/' + g['href'].rsplit('/', 1)[1], plain(g['p_en'])))
+        L.append('- [%s](%s%s): %s' % (plain(g['h_en']), SITE, en('/synq/guides/' + g['href'].rsplit('/', 1)[1]), plain(g['p_en'])))
     L.append('')
     return '\n'.join(L)
 

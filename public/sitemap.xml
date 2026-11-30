@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.synqstudio.cloud/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/changelog</loc>
@@ -11,6 +21,237 @@
   <url>
     <loc>https://www.synqstudio.cloud/delete-account</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-09-shirayuki</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-09-shirayuki" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-10-suigetsu</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-10-suigetsu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-11-kogane</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-11-kogane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-11-kogane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-11-kogane" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-12-kanayago</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-12-kanayago" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-13-hagane</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-13-hagane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-13-hagane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-13-hagane" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-14-ikazuchi</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-14-ikazuchi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-1</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-1" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-2</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-2" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-2" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-2" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-3</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-3" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/music-check</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/music-check" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/music-check" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/music-check" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/audio-formats</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/audio-formats" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/bit-perfect</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/bit-perfect" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/build-lossless-library</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/build-lossless-library" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/build-lossless-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/build-lossless-library" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/burn-in</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/burn-in" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/burn-in" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/burn-in" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/cables</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/cables" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/cables" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/cables" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/dongle-vs-dac</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/dongle-vs-dac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/dongle-vs-dac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/dongle-vs-dac" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/dsd</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/dsd" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/dsd" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/dsd" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/fake-lossless</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/fake-lossless" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/first-dac-dongle</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/first-dac-dongle" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/first-dac-dongle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/first-dac-dongle" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/flac-wav-alac-aiff</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/flac-wav-alac-aiff" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/hi-res-vs-cd</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/hi-res-vs-cd" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/impedance-sensitivity</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/impedance-sensitivity" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/impedance-sensitivity" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/impedance-sensitivity" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/loudness-war</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/loudness-war" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/mqa</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/mqa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/mqa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/mqa" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/read-spectrum</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/read-spectrum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/read-spectrum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/read-spectrum" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/streaming-vs-local</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/streaming-vs-local" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/streaming-vs-local" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/streaming-vs-local" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/upgrade-priority</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/upgrade-priority" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/upgrade-priority" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/upgrade-priority" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synq/guides/verify-quality</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/verify-quality" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/verify-quality" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/verify-quality" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/synqtag</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synqtag" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synqtag" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synqtag" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/get</loc>
@@ -23,6 +264,9 @@
   <url>
     <loc>https://www.synqstudio.cloud/kagezan</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan-delete-account</loc>
@@ -43,46 +287,79 @@
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-09-shirayuki" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-10-suigetsu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-11-kogane</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-11-kogane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-11-kogane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-11-kogane" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago</loc>
     <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-12-kanayago" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-13-hagane</loc>
     <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-13-hagane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-13-hagane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-13-hagane" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-14-ikazuchi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-1</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-1" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-2</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-2" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-2" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-2" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-3</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/devlog-3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/devlog-3" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/music-check</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/music-check" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/music-check" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/music-check" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/music-check-privacy</loc>
@@ -99,66 +376,114 @@
   <url>
     <loc>https://www.synqstudio.cloud/synq</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/audio-formats</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/audio-formats" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/bit-perfect</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/bit-perfect" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/build-lossless-library</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/build-lossless-library" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/build-lossless-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/build-lossless-library" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/burn-in</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/burn-in" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/burn-in" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/burn-in" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/cables</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/cables" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/cables" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/cables" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/dongle-vs-dac</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/dongle-vs-dac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/dongle-vs-dac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/dongle-vs-dac" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/dsd</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/dsd" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/dsd" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/dsd" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/fake-lossless</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/fake-lossless" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/first-dac-dongle</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/first-dac-dongle" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/first-dac-dongle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/first-dac-dongle" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/flac-wav-alac-aiff" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/hi-res-vs-cd" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/impedance-sensitivity</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/impedance-sensitivity" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/impedance-sensitivity" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/impedance-sensitivity" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/loudness-war</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/loudness-war" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/mqa</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/mqa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/mqa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/mqa" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/nas-setup</loc>
@@ -167,22 +492,37 @@
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/read-spectrum</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/read-spectrum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/read-spectrum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/read-spectrum" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/streaming-vs-local</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/streaming-vs-local" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/streaming-vs-local" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/streaming-vs-local" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/upgrade-priority</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/upgrade-priority" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/upgrade-priority" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/upgrade-priority" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq/guides/verify-quality</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/verify-quality" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/verify-quality" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/verify-quality" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synqtag</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synqtag" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synqtag" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synqtag" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synqtag-privacy</loc>

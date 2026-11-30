@@ -7,7 +7,9 @@ from preview import resolve, PUB
 HARD = ['/privacy','/terms','/support','/delete-account','/kagezan','/kagezan-privacy','/kagezan-terms','/kagezan-support',
  '/kagezan-delete-account','/shadowblade','/shadowblade-privacy','/shadowblade-terms','/shadowblade-support','/shadowblade-delete-account',
  '/synqtag-privacy','/music-check-privacy','/get','/changelog','/s/abc123','/admin/share','/.well-known/apple-app-site-association',
- '/ads.txt','/app-ads.txt','/','/synq','/synq/guides','/help','/kagezan/news','/synqtag','/music-check']
+ '/ads.txt','/app-ads.txt','/','/synq','/synq/guides','/help','/kagezan/news','/synqtag','/music-check',
+ # English twins (tools/i18n.py)
+ '/en','/en/','/en/kagezan','/en/kagezan/news','/en/synq','/en/synq/guides','/en/synqtag','/en/music-check']
 bad = 0
 for u in HARD:
     r = resolve(u); ok = r[0] != '404'
@@ -19,6 +21,9 @@ for f in old:
     r = resolve('/guides/'+slug); ok = r[0]=='redirect' and r[2]=='/synq/guides/'+slug
     r2 = resolve('/synq/guides/'+slug); ok = ok and r2[0]=='file'
     if not ok: print('FAIL guide', slug); bad += 1
+for f in glob.glob(PUB+'/en/synq/guides/*.html') + glob.glob(PUB+'/en/kagezan/news/*.html'):
+    u = '/' + os.path.relpath(f, PUB)[:-5]
+    if resolve(u) != ('file', f): print('FAIL en page', u, resolve(u)); bad += 1
 print('guides checked', len(old))
 pat = re.compile(r'(?:href|src|poster)="([^"#?][^"]*|#[^"]*|/#[^"]*)"')
 seen = set()

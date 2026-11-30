@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,8 +13,8 @@
   <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta http-equiv="content-language" content="vi" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nghe cả kho nhạc ở NAS/máy tính qua Synq — Hướng dẫn đầy đủ - Synq" />
   <meta name="twitter:description" content="Hướng dẫn từng bước cho người không rành kỹ thuật: dựng máy chủ WebDAV trên NAS, Windows hoặc Ubuntu, rồi nghe nhạc lossless qua Synq khi ở nhà và khi đi ở ngoài đường bằng 4G/5G." />
@@ -40,7 +40,7 @@
     "width": 120,
     "height": 120
    },
-   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "description": "Synq Studio là một studio nhỏ làm game và app nghe nhạc: Kagezan, game hành động samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless.",
    "sameAs": [
     "https://www.youtube.com/@tastreamer2766"
    ],
@@ -73,7 +73,7 @@
     {
      "@type": "ListItem",
      "position": 1,
-     "name": "Home",
+     "name": "Trang chủ",
      "item": "https://www.synqstudio.cloud/"
     },
     {
@@ -85,7 +85,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Guides",
+     "name": "Bài viết",
      "item": "https://www.synqstudio.cloud/synq/guides"
     },
     {
@@ -106,16 +106,15 @@
 </head>
 <body class="studio news">
 <!--sq:header-->
-<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
+<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span></a>
 <header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="Chính"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span></a></nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      <div class="lang-toggle" role="group" aria-label="Ngôn ngữ">
+        <a class="lang-btn" data-lang="en" href="/en/synq/guides" hreflang="en" lang="en" aria-label="EN English">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synq/guides/nas-setup" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt" aria-current="true">VI</a>
       </div>
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
@@ -124,7 +123,7 @@
 <!--/sq:header-->
 <main id="main-content">
   <article class="news-post wrap">
-    <p class="news-back"><a href="/synq">Synq</a> / <a href="/synq/guides"><span data-lang-block="vi">Bài viết</span><span data-lang-block="en">Guides</span></a></p>
+    <p class="news-back"><a href="/synq">Synq</a> / <a href="/synq/guides"><span data-lang-block="vi">Bài viết</span></a></p>
     <div class="news-text">
         <p class="news-date">Hướng dẫn · NAS &amp; WebDAV · Đọc khoảng 10 phút · Cho iOS &amp; Android</p>
         <h1 class="display">Nghe cả kho nhạc lossless ở nhà từ điện thoại — qua Synq</h1>
@@ -371,9 +370,9 @@ cloudflared tunnel route dns nas nhac.tenban.com</code></pre>
       </div>
 
     </div>
-        <p class="news-all"><a class="btn" href="/synq/guides"><span data-lang-block="vi">← Tất cả bài viết</span><span data-lang-block="en">← All articles</span></a></p>
+        <p class="news-all"><a class="btn" href="/synq/guides"><span data-lang-block="vi">← Tất cả bài viết</span></a></p>
       </div>
-    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="vi">Đọc tiếp</span><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/synq/guides/read-spectrum"><span class="news-date"><span data-lang-block="vi">Hướng dẫn · Người mới</span><span data-lang-block="en">Guide · Beginners</span></span><h3><span data-lang-block="vi">Đọc phổ nhạc cho người mới: chỉ để tham khảo</span><span data-lang-block="en">Reading a music spectrum, for beginners: a reference only</span></h3></a></li><li><a href="/synq/guides/first-dac-dongle"><span class="news-date"><span data-lang-block="vi">Hướng dẫn · Thiết bị</span><span data-lang-block="en">Guide · Gear</span></span><h3><span data-lang-block="vi">Chọn dongle DAC đầu tiên: nhìn thông số gì</span><span data-lang-block="en">Choosing your first DAC dongle: what specs to look at</span></h3></a></li><li><a href="/synq/guides/streaming-vs-local"><span class="news-date"><span data-lang-block="vi">Thảo luận · Streaming</span><span data-lang-block="en">Threads · Streaming</span></span><h3><span data-lang-block="vi">Streaming lossless vs file local: khác gì thật?</span><span data-lang-block="en">Lossless streaming vs local files: the real difference</span></h3></a></li></ol></section>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="vi">Đọc tiếp</span></h2><ol class="news-list"><li><a href="/synq/guides/read-spectrum"><span class="news-date"><span data-lang-block="vi">Hướng dẫn · Người mới</span></span><h3><span data-lang-block="vi">Đọc phổ nhạc cho người mới: chỉ để tham khảo</span></h3></a></li><li><a href="/synq/guides/first-dac-dongle"><span class="news-date"><span data-lang-block="vi">Hướng dẫn · Thiết bị</span></span><h3><span data-lang-block="vi">Chọn dongle DAC đầu tiên: nhìn thông số gì</span></h3></a></li><li><a href="/synq/guides/streaming-vs-local"><span class="news-date"><span data-lang-block="vi">Thảo luận · Streaming</span></span><h3><span data-lang-block="vi">Streaming lossless vs file local: khác gì thật?</span></h3></a></li></ol></section>
   </article>
 </main>
 <!--sq:footer-->
@@ -381,12 +380,12 @@ cloudflared tunnel route dns nas nhac.tenban.com</code></pre>
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span></p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span><span data-lang-block="en">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span><span data-lang-block="en">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span><span data-lang-block="en">Music Check</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span><span data-lang-block="en">Get Synq</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span><span data-lang-block="en">Delete account</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span></a></li></ul></div>
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>

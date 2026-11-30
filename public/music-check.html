@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,14 +7,18 @@
   <meta name="description" content="Music Check phân tích file nhạc của bạn — codec, tần số lấy mẫu, phổ tần, tần số cắt — và nói thật đó là lossless xịn hay MP3 đội lốt FLAC. Kèm player nghe nhạc local. Tải cho iOS & Android." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://www.synqstudio.cloud/music-check" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/music-check" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/music-check" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/music-check" />
   <meta property="og:url" content="https://www.synqstudio.cloud/music-check" />
   <meta property="og:title" content="Music Check — Thẩm định nhạc lossless" />
   <meta property="og:description" content="Music Check phân tích file nhạc của bạn — codec, tần số lấy mẫu, phổ tần, tần số cắt — và nói thật đó là lossless xịn hay MP3 đội lốt FLAC. Kèm player nghe nhạc local. Tải cho iOS & Android." />
   <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta http-equiv="content-language" content="vi" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Music Check — Thẩm định nhạc lossless" />
   <meta name="twitter:description" content="Music Check phân tích file nhạc của bạn — codec, tần số lấy mẫu, phổ tần, tần số cắt — và nói thật đó là lossless xịn hay MP3 đội lốt FLAC. Kèm player nghe nhạc local. Tải cho iOS & Android." />
@@ -40,7 +44,7 @@
     "width": 120,
     "height": 120
    },
-   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "description": "Synq Studio là một studio nhỏ làm game và app nghe nhạc: Kagezan, game hành động samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless.",
    "sameAs": [
     "https://www.youtube.com/@tastreamer2766"
    ],
@@ -73,7 +77,7 @@
     {
      "@type": "ListItem",
      "position": 1,
-     "name": "Home",
+     "name": "Trang chủ",
      "item": "https://www.synqstudio.cloud/"
     },
     {
@@ -91,7 +95,7 @@
    ],
    "@id": "https://www.synqstudio.cloud/music-check#app",
    "name": "Music Check",
-   "description": "Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.",
+   "description": "Music Check phân tích file nhạc của bạn — codec, tần số lấy mẫu, phổ tần, tần số cắt — và nói thật đó là lossless xịn hay MP3 đội lốt FLAC. Kèm player nghe nhạc local. Tải cho iOS & Android.",
    "url": "https://www.synqstudio.cloud/music-check",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "iOS, Android",
@@ -118,16 +122,15 @@
 </head>
 <body class="studio product">
 <!--sq:header-->
-<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
+<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span></a>
 <header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products" aria-current="page"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="Chính"><a href="/#products" aria-current="page"><span data-lang-block="vi">Sản phẩm</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span></a></nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      <div class="lang-toggle" role="group" aria-label="Ngôn ngữ">
+        <a class="lang-btn" data-lang="en" href="/en/music-check" hreflang="en" lang="en" aria-label="EN English">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/music-check" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt" aria-current="true">VI</a>
       </div>
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
@@ -141,8 +144,8 @@
     <div>
       <span class="crumb"><a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / Music Check</span>
       <h1 class="display" data-lang-block="vi">File nhạc của bạn có thật là lossless?</h1>
-      <h1 class="display" data-lang-block="en">Is your music really lossless?</h1>
-      <p class="lede" data-lang-block="vi">Music Check phân tích file nhạc trên máy bạn và nói thật: lossless xịn, hay chỉ là đồ up-scale từ MP3. Kèm một player nghe nhạc local đơn giản.</p><p class="lede" data-lang-block="en">Music Check analyses the files on your device and tells you the truth: genuine lossless, or just an upscale from MP3. Plus a simple local music player.</p>
+      
+      <p class="lede" data-lang-block="vi">Music Check phân tích file nhạc trên máy bạn và nói thật: lossless xịn, hay chỉ là đồ up-scale từ MP3. Kèm một player nghe nhạc local đơn giản.</p>
       <div class="hero-cta"><a class="btn" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener" id="mc-appstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener" id="mc-playstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div>
       <p class="sec-sub" id="mc-redirect" aria-live="polite" style="min-height:1.2em;margin-top:16px"></p>
     </div>
@@ -150,22 +153,22 @@
   </div>
   </section>
   
-  <section class="wrap pf-sec"><div class="pillars"><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">Phổ tần &amp; tần số cắt</span><span data-lang-block="en">Spectrum &amp; cutoff</span></h2><p data-lang-block="vi">Giải mã PCM, phân tích FFT và tìm "bức tường" tần số — dấu hiệu kinh điển của MP3 đội lốt FLAC.</p><p data-lang-block="en">Decodes PCM, runs an FFT and finds the frequency "wall" — the classic sign of an MP3 dressed up as FLAC.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Verdict trung thực</span><span data-lang-block="en">An honest verdict</span></h2><p data-lang-block="vi">Kết hợp codec, sample rate, bit-depth và LSB để đưa ra kết luận thẳng thắn — không tô vẽ.</p><p data-lang-block="en">Combines codec, sample rate, bit-depth and LSB analysis into a straight, no-spin verdict.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Riêng tư, offline</span><span data-lang-block="en">Private, offline</span></h2><p data-lang-block="vi">Chạy hoàn toàn trên máy — không tài khoản, không tải file lên đâu cả.</p><p data-lang-block="en">Runs entirely on-device — no account, nothing uploaded anywhere.</p></div></div></section>
+  <section class="wrap pf-sec"><div class="pillars"><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">Phổ tần &amp; tần số cắt</span></h2><p data-lang-block="vi">Giải mã PCM, phân tích FFT và tìm "bức tường" tần số — dấu hiệu kinh điển của MP3 đội lốt FLAC.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Verdict trung thực</span></h2><p data-lang-block="vi">Kết hợp codec, sample rate, bit-depth và LSB để đưa ra kết luận thẳng thắn — không tô vẽ.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Riêng tư, offline</span></h2><p data-lang-block="vi">Chạy hoàn toàn trên máy — không tài khoản, không tải file lên đâu cả.</p></div></div></section>
   
-  <section class="sh-cta"><div class="wrap"><h2 class="display" data-lang-block="vi">Kiểm tra thử một bài.</h2><h2 class="display" data-lang-block="en">Check one file.</h2>
-      <div><div class="stores"><a class="btn" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener" id="mc-appstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener" id="mc-playstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div><p class="sec-sub" data-lang-block="vi">Tải miễn phí, không cần tài khoản.</p><p class="sec-sub" data-lang-block="en">Free to download, no account needed.</p><p class="sec-sub"><a href="/music-check-privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a> · <a href="/support"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></p></div></div></section>
+  <section class="sh-cta"><div class="wrap"><h2 class="display" data-lang-block="vi">Kiểm tra thử một bài.</h2>
+      <div><div class="stores"><a class="btn" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener" id="mc-appstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener" id="mc-playstore"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div><p class="sec-sub" data-lang-block="vi">Tải miễn phí, không cần tài khoản.</p><p class="sec-sub"><a href="/music-check-privacy"><span data-lang-block="vi">Quyền riêng tư</span></a> · <a href="/support"><span data-lang-block="vi">Hỗ trợ</span></a></p></div></div></section>
 </main>
 <!--sq:footer-->
 <footer class="sq-footer" data-theme="light">
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span></p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span><span data-lang-block="en">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span><span data-lang-block="en">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span><span data-lang-block="en">Music Check</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span><span data-lang-block="en">Get Synq</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span><span data-lang-block="en">Delete account</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span></a></li></ul></div>
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>

@@ -4,28 +4,57 @@
 def t(vi, en):
     return f'<span data-lang-block="vi">{vi}</span><span data-lang-block="en">{en}</span>'
 
+# page file (relative to public/, the Vietnamese file for split pages) -> highlighted nav key. Used by sync_chrome.py and i18n.py.
+ACTIVE = {'help.html': 'support', 'support.html': 'support', 'privacy.html': 'support', 'terms.html': 'support', 'delete-account.html': 'support',
+          'synqtag-privacy.html': 'products', 'music-check-privacy.html': 'products', 'synqtag.html': 'products',
+          'music-check.html': 'products'}
+
+
+def active_for(rel):
+    return ACTIVE.get(rel, 'synq' if rel.startswith('synq/') or rel in ('changelog.html', 'get.html') else '')
+
+
 NAV = [  # href, vi, en, key
     ("/#products", "Sản phẩm", "Products", "products"),
     ("/help", "Hỗ trợ", "Support", "support"),
 ]
 
-def header(theme="dark", active=""):
+LANG_SCRIPT = ("<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';"
+               "l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>\n")
+TOGGLE = '''<div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      </div>'''
+
+
+def lang_switch(lang, vi_path, en_path):
+    """Split pages (tools/i18n.py): the VI/EN pill becomes two plain links to the same page in each language. Same look as the
+    old toggle (chrome.css styles .lang-btn by html[lang]); the current language carries aria-current."""
+    def a(code, href, label):
+        cur = ' aria-current="true"' if code == lang else ''
+        return f'<a class="lang-btn" data-lang="{code}" href="{href}" hreflang="{code}" lang="{code}" aria-label="{label}"{cur}>{code.upper()}</a>'
+    group = 'Ngôn ngữ' if lang == 'vi' else 'Language'
+    return (f'<div class="lang-toggle" role="group" aria-label="{group}">\n        {a("en", en_path, "EN English")}\n'
+            f'        {a("vi", vi_path, "VI Tiếng Việt")}\n      </div>')
+
+
+def header(theme="dark", active="", lang=None, vi_path=None, en_path=None):
+    """lang=None: the bilingual header (JS toggle) of the store-linked pages, unchanged.
+    lang='vi'/'en': a split page; the switch links to vi_path / en_path (run the page through i18n.localize)."""
     cur = ' aria-current="page"'
     links = "".join(
         f'<a href="{h}"{cur if k == active else ""}>{t(vi, en)}</a>'
         for h, vi, en, k in NAV)
+    script, toggle = ('', lang_switch(lang, vi_path, en_path)) if lang else (LANG_SCRIPT, TOGGLE)
+    navlabel = 'Chính' if lang == 'vi' else 'Main'
     return f'''<!--sq:header-->
-<script>var l=null;try{{l=localStorage.getItem('synq-lang')}}catch(e){{}}if(!l){{var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content">{t("Bỏ qua điều hướng", "Skip to content")}</a>
+{script}<a class="sq-skip" href="#main-content">{t("Bỏ qua điều hướng", "Skip to content")}</a>
 <header class="sq-header" data-theme="{theme}">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main">{links}</nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="{navlabel}">{links}</nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
-      </div>
+      {toggle}
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
   </div>

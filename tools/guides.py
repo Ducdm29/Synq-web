@@ -5,6 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 sys.path.insert(0, HERE)
 from build_pages import t, read_guides
+import i18n
+from seo import plain
 
 SRC = os.path.join(ROOT, 'content', 'synq', 'guides')
 OUT = os.path.join(ROOT, 'public', 'synq', 'guides')
@@ -89,10 +91,15 @@ def build():
         assert len(tv) == len(te), (slug, len(tv), len(te))
         toc = [(tv[i][0], re.sub(r'<[^>]+>', '', tv[i][1]), (te[i][0] if not mono else tv[i][0]), re.sub(r'<[^>]+>', '', te[i][1])) for i in range(len(tv))] if len(tv) >= 6 else None
         rel = [('/synq/guides/' + c['href'].rsplit('/', 1)[1], (c['tag_vi'], c['tag_en']), (c['h_vi'], c['h_en'])) for c in related_for(slug, cards)]
-        page = article_page('synq/guides/' + slug, g['title'], g['desc'], 'synq',
-                            [('/synq', 'Synq', 'Synq'), ('/synq/guides', 'Bài viết', 'Guides')], (g['vi']['meta'], g['en']['meta'] if not mono else g['vi']['meta']),
-                            (g['vi']['h1'], g['en']['h1'] if not mono else None), (pv, pe), summary=(g['vi']['sub'], g['en']['sub'] if not mono else None), mono=mono, toc=toc, related=rel,
-                            back=[('/synq/guides', '← Tất cả bài viết', '← All articles')], og='/store/Synq_play_feature_1024x500.png')
-        open(os.path.join(OUT, slug + '.html'), 'w', encoding='utf-8').write(page)
+        card = cards[[c['href'].rsplit('/', 1)[1] for c in cards].index(slug)]
+        # Vietnamese title/description: the article's own; English: its English headline and the English index-card summary.
+        title = g['title'] if mono else (g['title'], html.escape(plain(g['en']['h1']), quote=False))
+        desc = g['desc'] if mono else (g['desc'], html.escape(plain(card['p_en']), quote=True))
+        for lang in (('vi',) if mono else i18n.LANGS):
+            page = article_page('synq/guides/' + slug, title, desc, 'synq',
+                                [('/synq', 'Synq', 'Synq'), ('/synq/guides', 'Bài viết', 'Guides')], (g['vi']['meta'], g['en']['meta'] if not mono else g['vi']['meta']),
+                                (g['vi']['h1'], g['en']['h1'] if not mono else None), (pv, pe), summary=(g['vi']['sub'], g['en']['sub'] if not mono else None), mono=mono, toc=toc, related=rel,
+                                back=[('/synq/guides', '← Tất cả bài viết', '← All articles')], og='/store/Synq_play_feature_1024x500.png', lang=lang)
+            i18n.write(os.path.join(ROOT, 'public'), 'synq/guides/%s.html' % slug, lang, page)
         count += 1
     return count

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audio file formats: lossy, lossless, DSD — the full breakdown - Synq</title>
+  <meta name="description" content="MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.synqstudio.cloud/en/synq/guides/audio-formats" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/audio-formats" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/audio-formats" />
+  <meta property="og:url" content="https://www.synqstudio.cloud/en/synq/guides/audio-formats" />
+  <meta property="og:title" content="Audio file formats: lossy, lossless, DSD — the full breakdown - Synq" />
+  <meta property="og:description" content="MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads." />
+  <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Synq Studio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Audio file formats: lossy, lossless, DSD — the full breakdown - Synq" />
+  <meta name="twitter:description" content="MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads." />
+  <meta name="twitter:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta name="theme-color" content="#f5f5f3" />
+  <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
+  <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.synqstudio.cloud/#organization",
+   "name": "Synq Studio",
+   "alternateName": "SYNQ Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.synqstudio.cloud/logo-mark.svg",
+    "width": 120,
+    "height": 120
+   },
+   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "sameAs": [
+    "https://www.youtube.com/@tastreamer2766"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support.synq@gmail.com",
+    "availableLanguage": [
+     "English",
+     "Vietnamese"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.synqstudio.cloud/#website",
+   "name": "Synq Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "inLanguage": [
+    "en",
+    "vi"
+   ],
+   "publisher": {
+    "@id": "https://www.synqstudio.cloud/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.synqstudio.cloud/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Synq",
+     "item": "https://www.synqstudio.cloud/en/synq"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Guides",
+     "item": "https://www.synqstudio.cloud/en/synq/guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Audio file formats: lossy, lossless, DSD — the full breakdown",
+     "item": "https://www.synqstudio.cloud/en/synq/guides/audio-formats"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
+  <script src="/chrome.js" defer></script>
+  <script src="/site.js" defer></script>
+  <script src="/legal.js" defer></script>
+</head>
+<body class="studio news">
+<!--sq:header-->
+<a class="sq-skip" href="#main-content"><span data-lang-block="en">Skip to content</span></a>
+<header class="sq-header" data-theme="light">
+  <div class="sq-bar">
+    <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/en/#products"><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="en">Support</span></a></nav>
+    <div class="sq-tools">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" data-lang="en" href="/en/synq/guides/audio-formats" hreflang="en" lang="en" aria-label="EN English" aria-current="true">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synq/guides/audio-formats" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt">VI</a>
+      </div>
+      <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<!--/sq:header-->
+<main id="main-content">
+  <article class="news-post wrap">
+    <p class="news-back"><a href="/en/synq">Synq</a> / <a href="/en/synq/guides"><span data-lang-block="en">Guides</span></a></p>
+    <div class="lg-grid"><aside class="lg-toc"><details class="lg-toc-d" open><summary><span data-lang-block="en">Contents</span></summary><nav aria-label="Contents"><ol data-lang-block="en"><li><a href="#s1-en" data-toc="s1-en">The three big groups</a></li><li><a href="#s2-en" data-toc="s2-en">Size distribution chart</a></li><li><a href="#s3-en" data-toc="s3-en">The common formats, one by one</a></li><li><a href="#s4-en" data-toc="s4-en">Quick comparison</a></li><li><a href="#s5-en" data-toc="s5-en">Which formats Synq supports</a></li><li><a href="#s6-en" data-toc="s6-en">Bottom line</a></li></ol></nav></details></aside><script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script><div class="news-text art-wide">
+        <p class="news-date"><span data-lang-block="en">Threads · Formats · 9 min read · Chart + table</span></p>
+        
+        <h1 class="display" data-lang-block="en">Audio file formats: lossy, lossless, DSD — the full breakdown</h1>
+        <p class="art-lede" data-lang-block="en">MP3, FLAC, ALAC, WAV, AAC, Opus, DSD… a jungle of extensions. Here they are sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq can read.</p>
+        
+        <div class="news-body" data-lang-block="en">
+        <p>Everyone who gets into digital music has stared at a messy folder of extensions with no idea which is which: the same song shows up as .mp3, .flac, .m4a, even .ape or .dsf. Good news — you don't need to memorize them all. Understand three big groups and every format drops neatly into one.</p>
+
+        <h2 id="s1-en">The three big groups</h2>
+        <p>The most important split is <strong>whether compression throws data away</strong>.</p>
+        <div class="fmt-cats">
+          <div class="fmt-cat lossless">
+            <span class="tag">Lossless · uncompressed</span>
+            <h3>Original, large files</h3>
+            <span class="fl">WAV · AIFF</span>
+            <span class="fd">Every sample stored raw, no compression. Perfectly intact but the biggest files. WAV is weak on metadata; AIFF (Apple's) tags better.</span>
+          </div>
+          <div class="fmt-cat lossless">
+            <span class="tag">Lossless · compressed</span>
+            <h3>Original, lighter</h3>
+            <span class="fl">FLAC · ALAC · APE · WavPack</span>
+            <span class="fd">Compressed without losing a single bit — decodes back to the exact original. ~40–50% smaller than WAV. FLAC is the most common; ALAC is Apple's version.</span>
+          </div>
+          <div class="fmt-cat lossy">
+            <span class="tag">Lossy · data discarded</span>
+            <h3>Small, throws data away</h3>
+            <span class="fl">MP3 · AAC · Opus · OGG · WMA</span>
+            <span class="fd">Discards audio the ear struggles to hear so the file shrinks several times over. The removed part can't be restored. Great for streaming and small devices.</span>
+          </div>
+          <div class="fmt-cat dsd">
+            <span class="tag">Its own group · 1-bit</span>
+            <h3>DSD (SACD)</h3>
+            <span class="fl">.dsf · .dff</span>
+            <span class="fd">A recording method entirely unlike PCM, used for SACD. Lossless in its own sense, very large files, needs a compatible DAC. See the DSD article to go deep.</span>
+          </div>
+        </div>
+
+        <h2 id="s2-en">Size distribution chart</h2>
+        <p>Approximate sizes for a <strong>~3.5-minute track</strong>. Teal is lossless, amber is lossy — you can see at a glance what staying intact costs.</p>
+        <figure>
+          <svg viewBox="0 0 820 344" role="img" aria-label="Bar chart of file sizes for a 3.5-minute song: DSD64 about 120MB, WAV 35MB, FLAC and ALAC 22MB, MP3 320kbps 8MB, AAC 256kbps 6.5MB, Opus 128kbps 3.3MB">
+            <text x="150" y="62" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">DSD64</text>
+            <rect x="160" y="50" width="620" height="22" rx="4" fill="#8aa0ad"/>
+            <text x="774" y="66" fill="#0a0d10" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="end">~120 MB</text>
+            <text x="150" y="100" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">WAV / AIFF</text>
+            <rect x="160" y="88" width="181" height="22" rx="4" fill="#FF6B35"/>
+            <text x="349" y="104" fill="#bfeee6" font-family="sans-serif" font-size="11.5" text-anchor="start">~35 MB</text>
+            <text x="150" y="138" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">FLAC</text>
+            <rect x="160" y="126" width="114" height="22" rx="4" fill="#FF6B35"/>
+            <text x="282" y="142" fill="#bfeee6" font-family="sans-serif" font-size="11.5" text-anchor="start">~22 MB</text>
+            <text x="150" y="176" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">ALAC</text>
+            <rect x="160" y="164" width="114" height="22" rx="4" fill="#FF6B35"/>
+            <text x="282" y="180" fill="#bfeee6" font-family="sans-serif" font-size="11.5" text-anchor="start">~22 MB</text>
+            <text x="150" y="214" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">MP3 320k</text>
+            <rect x="160" y="202" width="41" height="22" rx="4" fill="#f5a524"/>
+            <text x="209" y="218" fill="#f5c876" font-family="sans-serif" font-size="11.5" text-anchor="start">~8 MB</text>
+            <text x="150" y="252" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">AAC 256k</text>
+            <rect x="160" y="240" width="34" height="22" rx="4" fill="#f5a524"/>
+            <text x="202" y="256" fill="#f5c876" font-family="sans-serif" font-size="11.5" text-anchor="start">~6.5 MB</text>
+            <text x="150" y="290" fill="#e6edf2" font-family="sans-serif" font-size="12.5" text-anchor="end">Opus 128k</text>
+            <rect x="160" y="278" width="17" height="22" rx="4" fill="#f5a524"/>
+            <text x="185" y="294" fill="#f5c876" font-family="sans-serif" font-size="11.5" text-anchor="start">~3.3 MB</text>
+            <rect x="160" y="318" width="12" height="12" rx="2" fill="#FF6B35"/><text x="178" y="328" fill="#7c8b96" font-family="sans-serif" font-size="11">Lossless</text>
+            <rect x="270" y="318" width="12" height="12" rx="2" fill="#f5a524"/><text x="288" y="328" fill="#7c8b96" font-family="sans-serif" font-size="11">Lossy</text>
+            <rect x="360" y="318" width="12" height="12" rx="2" fill="#8aa0ad"/><text x="378" y="328" fill="#7c8b96" font-family="sans-serif" font-size="11">DSD (its own group)</text>
+          </svg>
+          <figcaption>Approximate sizes for a ~3.5-minute track. Numbers vary by song and bitrate, but the ratios between groups hold.</figcaption>
+        </figure>
+
+        <h2 id="s3-en">The common formats, one by one</h2>
+        <h3>Lossless</h3>
+        <ul>
+          <li><strong>FLAC</strong> — the most common lossless codec, open-source, plays almost everywhere. The default choice for archiving.</li>
+          <li><strong>ALAC</strong> — Apple's lossless, on par with FLAC in quality, fits the Apple ecosystem.</li>
+          <li><strong>WAV / AIFF</strong> — uncompressed, original, big files. WAV is poor at metadata; AIFF tags better.</li>
+          <li><strong>APE (Monkey's Audio) / WavPack (.wv)</strong> — heavily-compressing lossless but uncommon; many players support them only partially.</li>
+        </ul>
+        <h3>Lossy</h3>
+        <ul>
+          <li><strong>MP3</strong> — the oldest, universally compatible. At 320kbps it's good enough for most listeners.</li>
+          <li><strong>AAC (usually in .m4a)</strong> — more efficient than MP3 at the same bitrate; the iTunes/YouTube standard.</li>
+          <li><strong>Opus</strong> — a modern codec, high quality at very low bitrates; common on the web and in calls.</li>
+          <li><strong>OGG Vorbis</strong> — open-source, Opus's predecessor, still seen in games and some services.</li>
+          <li><strong>WMA</strong> — Microsoft's, increasingly rare outside older Windows setups.</li>
+        </ul>
+
+        <h2 id="s4-en">Quick comparison</h2>
+        <div class="table-wrap">
+          <table class="cmp">
+            <thead><tr><th>Format</th><th>Type</th><th>Compression</th><th>Size</th><th>Synq</th></tr></thead>
+            <tbody>
+              <tr><td class="fmt">FLAC</td><td>Lossless</td><td>Compressed, lossless</td><td>Medium</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">ALAC</td><td>Lossless</td><td>Compressed, lossless</td><td>Medium</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">WAV</td><td>Lossless</td><td>Uncompressed</td><td>Large</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">AIFF</td><td>Lossless</td><td>Uncompressed</td><td>Large</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">DSD (.dsf/.dff)</td><td>Lossless 1-bit</td><td>Special</td><td>Very large</td><td class="hi">Yes (DoP/PCM)</td></tr>
+              <tr><td class="fmt">APE / WavPack</td><td>Lossless</td><td>Compressed, lossless</td><td>Medium</td><td class="warn">Limited</td></tr>
+              <tr><td class="fmt">MP3</td><td>Lossy</td><td>Lossy</td><td>Small</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">AAC / M4A</td><td>Lossy</td><td>Lossy</td><td>Small</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">Opus</td><td>Lossy</td><td>Lossy</td><td>Very small</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">OGG Vorbis</td><td>Lossy</td><td>Lossy</td><td>Small</td><td class="hi">Yes</td></tr>
+              <tr><td class="fmt">WMA</td><td>Lossy</td><td>Lossy</td><td>Small</td><td class="hi">Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="s5-en">Which formats Synq supports</h2>
+        <p>Synq is deliberately format-agnostic — whatever's in your library, you can play it:</p>
+        <ul>
+          <li><strong>Lossless:</strong> FLAC, ALAC, WAV, AIFF and DSD. Over a DAC, Synq plays <a href="/en/synq/guides/bit-perfect" style="color:var(--accent)">bit-perfect</a> at the native sample rate; DSD goes via DoP or converts to PCM depending on the DAC.</li>
+          <li><strong>Lossy:</strong> MP3, AAC/M4A, OGG Vorbis, Opus, WMA — for the everyday part of your library.</li>
+          <li><strong>Handled cleanly behind the scenes:</strong> a few formats need a prep step to play smoothly per platform (e.g. ALAC on Android); Synq does that automatically without ever touching your original file.</li>
+          <li><strong>Very niche:</strong> Monkey's Audio (.ape) and WavPack (.wv) are lossless but uncommon and only partially supported — if they matter to you, consider converting to FLAC.</li>
+        </ul>
+
+        <div class="callout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          <div><strong>Remember this:</strong> the extension is just the wrapper. A file labeled <code class="inline">.flac</code> can still be an MP3 in disguise. To be sure the insides match the label, <a href="/en/synq/guides/verify-quality" style="color:var(--accent)">check it with a spectrum</a>.</div>
+        </div>
+
+        <h2 id="s6-en">Bottom line</h2>
+        <div class="verdict">
+          <div class="verdict-card good">
+            <span class="vc-tag">For archiving</span>
+            <h3>Use FLAC (or ALAC on Apple)</h3>
+            <p>Keeps the original intact, smaller than WAV, plays everywhere. The best balance of quality and size.</p>
+          </div>
+          <div class="verdict-card alt">
+            <span class="vc-tag">For convenience</span>
+            <h3>Lossy when you need small</h3>
+            <p>AAC or Opus at a high bitrate is very space-efficient and good enough on the go. Just don't mistake it for lossless.</p>
+          </div>
+        </div>
+
+        <hr class="rule" />
+
+        <p>Bottom line: the whole jungle of extensions really comes down to three questions — is it compressed, does that compression lose data, and can your device read it. Understand the three groups and you can organize your own library. Read <a href="/en/synq/guides/flac-wav-alac-aiff" style="color:var(--accent)">FLAC vs WAV vs ALAC vs AIFF</a> to pick a storage format, and <a href="/en/synq/guides/fake-lossless" style="color:var(--accent)">is FLAC really lossless</a> so you're not fooled by a label.</p>
+
+        <div class="cta-box">
+          <h3>A library full of formats? Play them all in one app</h3>
+          <div class="dl-apps">
+            <div class="dl-app">
+              <div class="dl-head">
+                <span class="ic synq"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="af4" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.35"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="#0a0d10"/><circle cx="60" cy="60" r="46" fill="url(#af4)"/><path d="M60 18a42 42 0 1 0 30 71.5A34 34 0 0 1 60 18Z" fill="#FF6B35"/><path d="M52 48l22 12-22 12V48Z" fill="#0a0d10"/></svg></span>
+                <span class="nm">Synq</span>
+              </div>
+              <span class="dl-desc">FLAC/ALAC/WAV/AIFF + DSD bit-perfect, MP3/AAC/Opus/OGG/WMA, AutoEQ for 6,000+ headphones, NAS/cloud.</span>
+              <div class="cta-row">
+                <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
+                <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
+              </div>
+            </div>
+            <div class="dl-app">
+              <div class="dl-head">
+                <img class="ic" src="/store/musiccheck_icon.png" alt="Music Check" width="38" height="38" />
+                <span class="nm">Music Check</span>
+              </div>
+              <span class="dl-desc">A ".lossless" extension isn't proof — spectrum + cutoff analysis on-device, private.</span>
+              <div class="cta-row">
+                <a class="store-btn appstore" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
+                <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <p class="news-all"><a class="btn" href="/en/synq/guides"><span data-lang-block="en">← All articles</span></a></p>
+      </div></div>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/en/synq/guides/verify-quality"><span class="news-date"><span data-lang-block="en">Verify · Music Check</span></span><h3><span data-lang-block="en">Verifying music quality: how people fake it, and why nothing catches 100%</span></h3></a></li><li><a href="/en/synq/guides/mqa"><span class="news-date"><span data-lang-block="en">MQA · Controversy</span></span><h3><span data-lang-block="en">Is MQA dead? Why the audiophile community turned on it</span></h3></a></li><li><a href="/en/synq/guides/dsd"><span class="news-date"><span data-lang-block="en">DSD · Science</span></span><h3><span data-lang-block="en">What is DSD? DSD64/128/256, DoP vs native — is it better than PCM?</span></h3></a></li></ol></section>
+  </article>
+</main>
+<!--sq:footer-->
+<footer class="sq-footer" data-theme="light">
+  <div class="sq-foot">
+    <div class="sq-col sq-about">
+      <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+      <p><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
+    </div>
+    <div class="sq-col"><h2><span data-lang-block="en">Products</span></h2><ul><li><a href="/en/kagezan"><span data-lang-block="en">Kagezan</span></a></li><li><a href="/en/kagezan/news"><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/en/synq"><span data-lang-block="en">Synq</span></a></li><li><a href="/en/synqtag"><span data-lang-block="en">SynqTag</span></a></li><li><a href="/en/music-check"><span data-lang-block="en">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Synq</span></h2><ul><li><a href="/en/synq/guides"><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="en">Get Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="en">Delete account</span></a></li></ul></div>
+  </div>
+  <p class="sq-legal">© 2026 SYNQ Studio</p>
+</footer>
+<!--/sq:footer-->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

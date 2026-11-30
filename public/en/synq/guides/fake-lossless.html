@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Is that FLAC you downloaded really lossless? - Synq</title>
+  <meta name="description" content="A lot of &quot;lossless&quot; files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.synqstudio.cloud/en/synq/guides/fake-lossless" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/fake-lossless" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/fake-lossless" />
+  <meta property="og:url" content="https://www.synqstudio.cloud/en/synq/guides/fake-lossless" />
+  <meta property="og:title" content="Is that FLAC you downloaded really lossless? - Synq" />
+  <meta property="og:description" content="A lot of &quot;lossless&quot; files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent." />
+  <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Synq Studio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Is that FLAC you downloaded really lossless? - Synq" />
+  <meta name="twitter:description" content="A lot of &quot;lossless&quot; files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent." />
+  <meta name="twitter:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta name="theme-color" content="#f5f5f3" />
+  <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
+  <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.synqstudio.cloud/#organization",
+   "name": "Synq Studio",
+   "alternateName": "SYNQ Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.synqstudio.cloud/logo-mark.svg",
+    "width": 120,
+    "height": 120
+   },
+   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "sameAs": [
+    "https://www.youtube.com/@tastreamer2766"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support.synq@gmail.com",
+    "availableLanguage": [
+     "English",
+     "Vietnamese"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.synqstudio.cloud/#website",
+   "name": "Synq Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "inLanguage": [
+    "en",
+    "vi"
+   ],
+   "publisher": {
+    "@id": "https://www.synqstudio.cloud/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.synqstudio.cloud/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Synq",
+     "item": "https://www.synqstudio.cloud/en/synq"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Guides",
+     "item": "https://www.synqstudio.cloud/en/synq/guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Is that FLAC you downloaded really lossless?",
+     "item": "https://www.synqstudio.cloud/en/synq/guides/fake-lossless"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
+  <script src="/chrome.js" defer></script>
+  <script src="/site.js" defer></script>
+  <script src="/legal.js" defer></script>
+</head>
+<body class="studio news">
+<!--sq:header-->
+<a class="sq-skip" href="#main-content"><span data-lang-block="en">Skip to content</span></a>
+<header class="sq-header" data-theme="light">
+  <div class="sq-bar">
+    <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/en/#products"><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="en">Support</span></a></nav>
+    <div class="sq-tools">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" data-lang="en" href="/en/synq/guides/fake-lossless" hreflang="en" lang="en" aria-label="EN English" aria-current="true">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synq/guides/fake-lossless" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt">VI</a>
+      </div>
+      <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<!--/sq:header-->
+<main id="main-content">
+  <article class="news-post wrap">
+    <p class="news-back"><a href="/en/synq">Synq</a> / <a href="/en/synq/guides"><span data-lang-block="en">Guides</span></a></p>
+    <div class="news-text">
+        <p class="news-date"><span data-lang-block="en">Discussion · Lossless listening · About an 8-minute read · For people who collect music</span></p>
+        
+        <h1 class="display" data-lang-block="en">Is that FLAC you downloaded really lossless?</h1>
+        <p class="art-lede" data-lang-block="en">A lot of "lossless" files out there are just MP3 re-encoded back to FLAC. How to spot them in a couple of minutes — and the traps that make you convict the innocent.</p>
+        
+        <div class="news-body" data-lang-block="en">
+        <p>One evening I downloaded a full FLAC album from an artist I love — nearly 400MB, clearly labelled "FLAC 16bit/44.1kHz". Through a decent pair of headphones something felt off: the cymbals, the breath in the vocals, all a bit thin and grainy. Not as open as the CD I remembered. At first I blamed the headphones, or my mood. Then I opened the file up and looked — the whole album turned out to be MP3 that someone had decoded and re-encoded into FLAC.</p>
+        <p>That's <strong>fake lossless</strong>. And once you know how to look, you start seeing it everywhere — in random download links, in a few subscription "hi-res" libraries, even in music you copied off friends years ago.</p>
+
+        <figure class="shot">
+          <img src="/synq/guides/img/synq-nowplaying-specs.png" width="900" height="1780" loading="lazy" alt="Synq's Now Playing screen showing file specs: FLAC, LOSSLESS, 44.1kHz, 16-bit, 1005 kbps" />
+          <figcaption>Synq shows a file's real specs right as it plays: FLAC · LOSSLESS · 44.1kHz · 16-bit · bitrate · size.</figcaption>
+        </figure>
+
+        <h2 id="s1-en">Why this nonsense happens</h2>
+        <p>FLAC is a lossless format — but it's only honest about the <em>input</em> it's given. Hand it an MP3 at 128kbps that's already been decoded, and it will faithfully wrap up that 128kbps quality into a big file ending in <code class="inline">.flac</code>. You pay the money, and the disk space, for a lossless-sized file, but the sound is still lossy. No magic brings back what MP3 threw away in the first place.</p>
+        <p>People do it out of laziness — gathering music from all sorts of messy sources and "tidying" everything into FLAC to look uniform — or to deliberately pass off junk as the real thing.</p>
+
+        <h2 id="s2-en">The fingerprint every lossy codec leaves</h2>
+        <p>Here's the good part. Lossy codecs like MP3 and AAC all use the same trick to save space: they <strong>chop off the high frequencies</strong> the ear struggles to hear. And they cut sharply — a flat horizontal wall.</p>
+        <ul>
+          <li>MP3 320kbps usually cuts around <strong>20kHz</strong></li>
+          <li>MP3 256 / 192kbps around <strong>19kHz</strong></li>
+          <li>MP3 128kbps cuts early, around <strong>16kHz</strong></li>
+          <li>AAC varies by encoder, but still leaves its own cut</li>
+        </ul>
+        <p>A genuine lossless file from a CD (44.1kHz), on the other hand, carries energy right up to nearly <strong>22kHz</strong> — the format's physical ceiling — and fades out naturally, speckled and uneven. No flat wall anywhere.</p>
+        <p>So the test is this: <strong>look at the track's spectrogram</strong>. One glance is usually enough.</p>
+
+        <figure>
+          <svg viewBox="0 0 820 380" role="img" aria-label="Spectrogram comparison: real lossless carries energy up to nearly 22kHz and fades naturally; fake lossless is chopped off by a hard flat line at 16kHz">
+            <defs>
+              <linearGradient id="realE2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.95"/><stop offset="45%" stop-color="#FF6B35" stop-opacity="0.5"/><stop offset="80%" stop-color="#FF6B35" stop-opacity="0.16"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0.04"/></linearGradient>
+              <linearGradient id="fakeE2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.95"/><stop offset="70%" stop-color="#FF6B35" stop-opacity="0.55"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0.4"/></linearGradient>
+            </defs>
+            <text x="30" y="34" fill="#FF6B35" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="1">REAL LOSSLESS</text>
+            <text x="452" y="34" fill="#f5a524" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="1">FAKE LOSSLESS (from MP3)</text>
+            <rect x="30" y="50" width="360" height="270" rx="10" fill="#05080a" stroke="#243038"/>
+            <rect x="30" y="70" width="360" height="250" fill="url(#realE2)"/>
+            <g fill="#FF6B35" opacity="0.5"><rect x="60" y="74" width="10" height="3"/><rect x="120" y="80" width="12" height="3"/><rect x="200" y="72" width="9" height="3"/><rect x="270" y="82" width="11" height="3"/><rect x="330" y="76" width="10" height="3"/><rect x="95" y="88" width="14" height="3"/><rect x="240" y="90" width="10" height="3"/><rect x="160" y="86" width="9" height="3"/></g>
+            <text x="210" y="308" fill="#7c8b96" font-family="sans-serif" font-size="12" text-anchor="middle">time →</text>
+            <rect x="452" y="50" width="338" height="270" rx="10" fill="#05080a" stroke="#243038"/>
+            <rect x="452" y="167" width="338" height="153" fill="url(#fakeE2)"/>
+            <line x1="452" y1="167" x2="790" y2="167" stroke="#f5a524" stroke-width="2.5"/>
+            <text x="621" y="110" fill="#3a4750" font-family="sans-serif" font-size="12" text-anchor="middle">(nothing above this line)</text>
+            <text x="621" y="308" fill="#7c8b96" font-family="sans-serif" font-size="12" text-anchor="middle">time →</text>
+            <text x="783" y="158" fill="#f5a524" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="end">wall at ~16kHz ↓</text>
+            <text x="16" y="74" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="end">22k</text>
+            <text x="16" y="175" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="end">16k</text>
+            <text x="16" y="316" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="end">0</text>
+            <text x="18" y="352" fill="#7c8b96" font-family="sans-serif" font-size="12">Vertical = frequency (kHz) · brighter = more energy</text>
+          </svg>
+          <figcaption>Left: energy runs up to nearly 22kHz and fades naturally. Right: chopped off by a hard flat line at 16kHz — the classic sign of an MP3 wearing a FLAC costume.</figcaption>
+        </figure>
+
+        <h2 id="s3-en">Check it yourself in 5 minutes</h2>
+        <p>You don't need golden ears, just your eyes. The quickest way is <strong>Spek</strong> — a free spectral analyzer; drag a file in and it draws the spectrogram. foobar2000, Audacity, or Spectro on Mac have the same thing built in.</p>
+        <ol class="steps">
+          <li>Download and open <strong>Spek</strong> (free, on Windows/macOS/Linux).</li>
+          <li>Drag the track you want to check into the window. Give it a second to draw.</li>
+          <li>Look at the vertical axis (frequency in kHz) and check the top:</li>
+        </ol>
+        <div class="verdict">
+          <div class="verdict-card good"><span class="vc-tag">Probably real</span><h3>Runs up near 22kHz, fading</h3><p>The spectrum climbs naturally toward the ceiling, thinning out, speckled and uneven. No hard horizontal line.</p></div>
+          <div class="verdict-card bad"><span class="vc-tag">Fake lossless</span><h3>Chopped off by a flat line</h3><p>Cut flat at 16 / 19 / 20kHz, black above. That's MP3/AAC in a FLAC costume.</p></div>
+        </div>
+        <p>Do it a few times and you'll spot it instantly. That "brick wall" is unmistakable.</p>
+
+        <h2 id="s4-en">Don't convict too fast — traps to know</h2>
+        <p>This is what separates people who actually know from people who just finished reading a how-to.</p>
+        <h3>1. Missing highs doesn't always mean fake</h3>
+        <p>Some old recordings, acoustic sessions, or analog masters from decades ago <strong>genuinely</strong> have little energy above 20kHz — the instruments, the room, the tape of the era. The difference is in <em>how</em> it fades: a natural rolloff slopes off gently and blurrily; a codec's signature is a <strong>flat, decisive wall sitting at the same height across the whole track</strong>. Look at enough of them and you'll tell the artificial cut from the natural fade.</p>
+        <h3>2. Fake hi-res is even nastier</h3>
+        <p>You see a file labelled "24bit/96kHz" or "24/192" and assume you've struck gold. But plenty of these are just CD 16/44.1 (or worse, MP3) <strong>upsampled</strong> to make the numbers look impressive. A real 96kHz recording carries energy past 30–40kHz; an upsampled one is empty above ~22kHz, or just a faint band of noise. Again — the spectrogram gives it away.</p>
+        <h3>3. For CD rips, there's something surer than eyeballing</h3>
+        <p>Check your rip against the <strong>AccurateRip / CUETools</strong> database: it compares your rip's checksum against thousands of other people who ripped the same disc. A match all but guarantees a clean, bit-accurate rip.</p>
+        <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>To be fair: the spectrogram is <strong>strong evidence</strong>, not a courtroom verdict. Stack several signals together — the cut, an odd file size, a shady source — and then you can be confident.</span></div>
+
+        <h2 id="s5-en">So it's fake — now what?</h2>
+        <p>Honestly: whether your ears can tell a real FLAC from a re-encoded MP3 320 depends on the track, the gear and the ears — plenty of people flunk a blind test. But the point isn't really "does it sound better." The point is that you're <strong>keeping a collection you believe is the real thing</strong>, spending disk space on lossless-sized files, when what you're holding is a copy that was trimmed down who-knows-when. For anyone who likes to collect properly, that stings.</p>
+        <p>Once you know, you can filter your sources: which libraries are which, who shares things properly, and which places are all fakes. That alone can change your whole music shelf.</p>
+
+        <hr class="rule" />
+
+        <p>Honestly, dragging every track into Spek is fine for a couple of albums, but a whole library of a few thousand songs? No thanks. So in <strong>Synq</strong> I built in a <strong>Verify</strong> button: it reads the file's spectrogram, looks for that tell-tale cut, and tells you whether it's "genuinely lossless" or "likely rebuilt from lossy" — right on your phone, no copying to a computer. No magic; the same principle as above, just doing the eye-straining part for you.</p>
+
+        <figure class="shot">
+          <img src="/synq/guides/img/synq-library-lossless.png" width="900" height="1780" loading="lazy" alt="Synq's library with a LOSSLESS badge on every track" />
+          <figcaption>Every track carries a lossless badge in the library — so you always know what you're actually playing.</figcaption>
+        </figure>
+
+        <p>And if you'd rather look yourself, fire up Spek. The point is that from today, before you trust that <code class="inline">.flac</code> extension, you take one look at the spectrogram first. Try it now: take the "lossless" track you trust most and check it — the result might surprise you.</p>
+
+        <div class="cta-box">
+          <h3>Rather not check by hand? Let Synq do it.</h3>
+          <p style="color:var(--text-secondary)">A lossless player with AutoEQ for 6,000+ headphones — plus a Verify button that tells you which files are genuinely lossless, right on your phone.</p>
+          <div class="cta-row">
+            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
+            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
+          </div>
+        </div>
+      </div>
+        <p class="news-all"><a class="btn" href="/en/synq/guides"><span data-lang-block="en">← All articles</span></a></p>
+      </div>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/synq/guides/nas-setup"><span class="news-date"><span data-lang-block="en"></span></span><h3><span data-lang-block="en">Play your whole NAS/PC music library through Synq — anywhere</span></h3></a></li><li><a href="/en/synq/guides/read-spectrum"><span class="news-date"><span data-lang-block="en">Guide · Beginners</span></span><h3><span data-lang-block="en">Reading a music spectrum, for beginners: a reference only</span></h3></a></li><li><a href="/en/synq/guides/first-dac-dongle"><span class="news-date"><span data-lang-block="en">Guide · Gear</span></span><h3><span data-lang-block="en">Choosing your first DAC dongle: what specs to look at</span></h3></a></li></ol></section>
+  </article>
+</main>
+<!--sq:footer-->
+<footer class="sq-footer" data-theme="light">
+  <div class="sq-foot">
+    <div class="sq-col sq-about">
+      <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+      <p><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
+    </div>
+    <div class="sq-col"><h2><span data-lang-block="en">Products</span></h2><ul><li><a href="/en/kagezan"><span data-lang-block="en">Kagezan</span></a></li><li><a href="/en/kagezan/news"><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/en/synq"><span data-lang-block="en">Synq</span></a></li><li><a href="/en/synqtag"><span data-lang-block="en">SynqTag</span></a></li><li><a href="/en/music-check"><span data-lang-block="en">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Synq</span></h2><ul><li><a href="/en/synq/guides"><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="en">Get Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="en">Delete account</span></a></li></ul></div>
+  </div>
+  <p class="sq-legal">© 2026 SYNQ Studio</p>
+</footer>
+<!--/sq:footer-->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

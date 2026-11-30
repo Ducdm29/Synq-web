@@ -5,9 +5,11 @@ from chrome import header, footer
 EMAIL = "support.synq@gmail.com"
 UPDATED_VI = "13/11/2026"
 UPDATED_EN = "13 November 2026"
-# Store links: paste the approved URLs here to switch the badges on (empty = "Coming soon" everywhere).
+# Store links: paste the approved URLs here to switch the badges on. Empty = that platform is "coming soon"
+# (seo.store_status words every state: none, Play only, App Store only, both). Used by /kagezan, the news pages,
+# the home page, JSON-LD sameAs and llms.txt. The store-linked legal/support pages do not read these.
 APP_STORE = ""
-PLAY = ""
+PLAY = "https://play.google.com/store/apps/details?id=com.dots111.shadowblade"
 
 def updated():
     return f'''    <div class="last-updated" role="note">

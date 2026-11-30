@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,14 +7,18 @@
   <meta name="description" content="SynqTag sửa tên bài, nghệ sĩ, album, ảnh bìa và lời — ghi thẳng vào file nhạc gốc của bạn. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy hoàn toàn trên máy. iOS &amp; Android." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://www.synqstudio.cloud/synqtag" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synqtag" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synqtag" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synqtag" />
   <meta property="og:url" content="https://www.synqstudio.cloud/synqtag" />
   <meta property="og:title" content="SynqTag — Sửa thông tin bài hát, ghi thẳng vào file" />
   <meta property="og:description" content="SynqTag sửa tên bài, nghệ sĩ, album, ảnh bìa và lời — ghi thẳng vào file nhạc gốc của bạn. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy hoàn toàn trên máy. iOS &amp; Android." />
   <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta http-equiv="content-language" content="vi" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SynqTag — Sửa thông tin bài hát, ghi thẳng vào file" />
   <meta name="twitter:description" content="SynqTag sửa tên bài, nghệ sĩ, album, ảnh bìa và lời — ghi thẳng vào file nhạc gốc của bạn. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy hoàn toàn trên máy. iOS &amp; Android." />
@@ -40,7 +44,7 @@
     "width": 120,
     "height": 120
    },
-   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "description": "Synq Studio là một studio nhỏ làm game và app nghe nhạc: Kagezan, game hành động samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless.",
    "sameAs": [
     "https://www.youtube.com/@tastreamer2766"
    ],
@@ -73,7 +77,7 @@
     {
      "@type": "ListItem",
      "position": 1,
-     "name": "Home",
+     "name": "Trang chủ",
      "item": "https://www.synqstudio.cloud/"
     },
     {
@@ -89,45 +93,46 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Can SynqTag damage my music files?",
+     "name": "SynqTag có làm hỏng file nhạc của tôi không?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The app never writes into your original. It stages a copy, writes the tags there, reads it back to verify they really landed, and only then does the copy replace the original. If anything fails at any step your file is untouched. It also warns you before saving when a file format cannot hold one of the fields."
+      "text": "App không ghi thẳng vào file gốc. Nó chép ra một bản tạm, ghi tag vào bản đó, đọc lại để kiểm chứng tag có thật sự nằm trong file không, rồi bản tạm mới thay thế bản gốc. Hỏng ở bất kỳ bước nào thì file của bạn còn nguyên. App cũng báo trước khi lưu nếu định dạng file không chứa được một trường nào đó."
      }
     },
     {
      "@type": "Question",
-     "name": "Which formats are supported?",
+     "name": "Hỗ trợ định dạng nào?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. Each container holds a different set of fields, and the app tells you up front which ones a given format cannot keep."
+      "text": "MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. Mỗi định dạng chứa được những trường khác nhau — app nói trước cho bạn biết trường nào định dạng đó không giữ được."
      }
     },
     {
      "@type": "Question",
-     "name": "I don't see any songs in the app",
+     "name": "Tôi không thấy bài hát nào trong app",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "That is by design: SynqTag does not scan your device. You tap Add files and pick exactly the files you want to edit. The app is granted access to those files only, and holds no permission over the rest of your storage."
+      "text": "Đúng như thiết kế: SynqTag không tự quét máy bạn. Bạn bấm Thêm file và tự chọn đúng những file muốn sửa. App chỉ có quyền đụng vào đúng những file đó, không có quyền nào với phần còn lại của máy."
      }
     },
     {
      "@type": "Question",
-     "name": "I bought Pro but still see adverts",
+     "name": "Tôi đã mua Pro nhưng app vẫn hiện quảng cáo",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Go to Settings → Restore purchases . The purchase is tied to your App Store or Google account, so a new device or a reinstall only needs a restore — never a second payment."
+      "text": "Vào Cài đặt → Khôi phục giao dịch . Giao dịch gắn với tài khoản App Store hoặc Google của bạn, nên máy mới hay cài lại chỉ cần khôi phục là được, không phải mua lại."
      }
     },
     {
      "@type": "Question",
-     "name": "Still stuck?",
+     "name": "Còn vướng gì khác?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Email us at support.synq@gmail.com . Telling us the file format and the device you are on gets you a much faster answer. SynqTag's privacy policy is here ."
+      "text": "Gửi email cho chúng tôi ở support.synq@gmail.com . Nói rõ định dạng file và máy bạn đang dùng thì chúng tôi trả lời nhanh hơn nhiều. Chính sách riêng tư của SynqTag ở đây ."
      }
     }
-   ]
+   ],
+   "inLanguage": "vi"
   },
   {
    "@type": [
@@ -136,7 +141,7 @@
    ],
    "@id": "https://www.synqstudio.cloud/synqtag#app",
    "name": "SynqTag",
-   "description": "SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.",
+   "description": "SynqTag sửa tên bài, nghệ sĩ, album, ảnh bìa và lời — ghi thẳng vào file nhạc gốc của bạn. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy hoàn toàn trên máy. iOS & Android.",
    "url": "https://www.synqstudio.cloud/synqtag",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "iOS, Android",
@@ -176,16 +181,15 @@
 </head>
 <body class="studio product">
 <!--sq:header-->
-<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
+<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span></a>
 <header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products" aria-current="page"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="Chính"><a href="/#products" aria-current="page"><span data-lang-block="vi">Sản phẩm</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span></a></nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      <div class="lang-toggle" role="group" aria-label="Ngôn ngữ">
+        <a class="lang-btn" data-lang="en" href="/en/synqtag" hreflang="en" lang="en" aria-label="EN English">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synqtag" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt" aria-current="true">VI</a>
       </div>
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
@@ -199,8 +203,8 @@
     <div>
       <span class="crumb"><a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag</span>
       <h1 class="display" data-lang-block="vi">Sửa thông tin bài hát, ghi thẳng vào file</h1>
-      <h1 class="display" data-lang-block="en">Edit your song details, straight into the file</h1>
-      <p class="lede" data-lang-block="vi">Không lưu riêng trong app, mà sửa thật file nhạc của bạn — để mọi trình nghe nhạc khác đều thấy. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy trên máy, không quét thư viện của bạn.</p><p class="lede" data-lang-block="en">Not saved separately inside the app, but written into your music files themselves — so every other player sees them too. With batch editing and online cover-art and lyrics lookup. Runs on-device and never scans your library.</p>
+      
+      <p class="lede" data-lang-block="vi">Không lưu riêng trong app, mà sửa thật file nhạc của bạn — để mọi trình nghe nhạc khác đều thấy. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy trên máy, không quét thư viện của bạn.</p>
       <div class="hero-cta"><a class="btn" href="https://apps.apple.com/vn/app/synqtag-edit-songs-metadata/id6816595732" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.synqmusic.tagsmith" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div>
       
     </div>
@@ -208,22 +212,22 @@
   </div>
   </section>
   
-  <section class="wrap pf-sec"><div class="pillars"><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">Ghi vào chính file</span><span data-lang-block="en">Written into the file</span></h2><p data-lang-block="vi">Tên bài, nghệ sĩ, album, album artist, thể loại, năm, số track và đĩa, lời, ảnh bìa nhúng — sửa xong là nằm trong file.</p><p data-lang-block="en">Title, artist, album, album artist, genre, year, track and disc numbers, lyrics and embedded cover art — saved inside the file itself.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Sửa hàng loạt</span><span data-lang-block="en">Batch editing</span></h2><p data-lang-block="vi">Chọn nhiều bài rồi đặt album, nghệ sĩ hay thể loại cho cả nhóm trong một lần.</p><p data-lang-block="en">Select several songs and set the album, artist or genre for the whole group at once.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Tra ảnh bìa &amp; lời</span><span data-lang-block="en">Cover art &amp; lyrics</span></h2><p data-lang-block="vi">Tìm ảnh bìa và lời bài hát trên mạng rồi gắn thẳng vào file, ngay trong màn hình sửa.</p><p data-lang-block="en">Look up artwork and lyrics online and attach them to the file, right from the editing screen.</p></div><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">An toàn cho file của bạn</span><span data-lang-block="en">Safe with your files</span></h2><p data-lang-block="vi">Không bao giờ ghi thẳng vào bản gốc: ghi ra bản tạm, đọc lại kiểm chứng, rồi mới thay thế. Hỏng ở bất kỳ bước nào thì file còn nguyên từng byte.</p><p data-lang-block="en">Never writes into the original directly: it stages a copy, reads it back to verify, and only then replaces the file. If anything fails, your file is untouched, byte for byte.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Nhiều định dạng</span><span data-lang-block="en">Many formats</span></h2><p data-lang-block="vi">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. App báo trước trường nào định dạng đó không giữ được.</p><p data-lang-block="en">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. The app warns up front about any field a given format can't keep.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Riêng tư, bạn kiểm soát</span><span data-lang-block="en">Private, you're in control</span></h2><p data-lang-block="vi">App không quét máy bạn. Bạn tự chọn đúng file muốn sửa; app chỉ đụng vào những file đó. Mọi thao tác chạy trên máy.</p><p data-lang-block="en">The app never scans your device. You pick exactly the files to edit; it touches only those. Everything runs on-device.</p></div></div></section>
-  <section class="wrap pf-sec" aria-label="Free to try, Pro when you do more"><h2 class="display h2" data-lang-block="vi">Miễn phí để thử, Pro khi cần làm nhiều</h2><h2 class="display h2" data-lang-block="en">Free to try, Pro when you do more</h2><div class="plans"><div class="plan"><h3><span data-lang-block="vi">Miễn phí</span><span data-lang-block="en">Free</span></h3><ul><li><span data-lang-block="vi">Sửa 1 file mỗi lần</span><span data-lang-block="en">Edit one file at a time</span></li><li><span data-lang-block="vi">5 lượt tra ảnh bìa &amp; lời online</span><span data-lang-block="en">5 online cover-art &amp; lyrics lookups</span></li><li><span data-lang-block="vi">Gõ lời tay &amp; chọn ảnh từ máy: không giới hạn</span><span data-lang-block="en">Typing lyrics &amp; picking local art: unlimited</span></li></ul></div><div class="plan pro"><h3><span data-lang-block="vi">SynqTag Pro — mua 1 lần, dùng mãi</span><span data-lang-block="en">SynqTag Pro — one-time, yours forever</span></h3><ul><li><span data-lang-block="vi">Sửa hàng loạt không giới hạn số file</span><span data-lang-block="en">Batch editing with no file limit</span></li><li><span data-lang-block="vi">Tra ảnh bìa &amp; lời online không giới hạn</span><span data-lang-block="en">Unlimited online cover-art &amp; lyrics lookups</span></li><li><span data-lang-block="vi">Gỡ toàn bộ quảng cáo</span><span data-lang-block="en">Removes every advert</span></li></ul></div></div></section><section class="wrap pf-sec" aria-label="Support"><h2 class="display h2" data-lang-block="vi">Hỗ trợ</h2><h2 class="display h2" data-lang-block="en">Support</h2><div class="lg-body pf-faq"><details class="fq-item" id="faq-1"><summary><span class="fq-q"><span data-lang-block="vi">SynqTag có làm hỏng file nhạc của tôi không?</span><span data-lang-block="en">Can SynqTag damage my music files?</span></span><a class="lg-anchor" href="#faq-1" aria-label="Liên kết tới câu hỏi này / Link to this question">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">App không ghi thẳng vào file gốc. Nó chép ra một bản tạm, ghi tag vào bản đó, <em>đọc lại để kiểm chứng</em> tag có thật sự nằm trong file không, rồi bản tạm mới thay thế bản gốc. Hỏng ở bất kỳ bước nào thì file của bạn còn nguyên. App cũng báo trước khi lưu nếu định dạng file không chứa được một trường nào đó.</p><p data-lang-block="en">The app never writes into your original. It stages a copy, writes the tags there, <em>reads it back to verify</em> they really landed, and only then does the copy replace the original. If anything fails at any step your file is untouched. It also warns you before saving when a file format cannot hold one of the fields.</p></div></div></details><details class="fq-item" id="faq-2"><summary><span class="fq-q"><span data-lang-block="vi">Hỗ trợ định dạng nào?</span><span data-lang-block="en">Which formats are supported?</span></span><a class="lg-anchor" href="#faq-2" aria-label="Liên kết tới câu hỏi này / Link to this question">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. Mỗi định dạng chứa được những trường khác nhau — app nói trước cho bạn biết trường nào định dạng đó không giữ được.</p><p data-lang-block="en">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE and DSF. Each container holds a different set of fields, and the app tells you up front which ones a given format cannot keep.</p></div></div></details><details class="fq-item" id="faq-3"><summary><span class="fq-q"><span data-lang-block="vi">Tôi không thấy bài hát nào trong app</span><span data-lang-block="en">I don't see any songs in the app</span></span><a class="lg-anchor" href="#faq-3" aria-label="Liên kết tới câu hỏi này / Link to this question">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Đúng như thiết kế: SynqTag không tự quét máy bạn. Bạn bấm <strong>Thêm file</strong> và tự chọn đúng những file muốn sửa. App chỉ có quyền đụng vào đúng những file đó, không có quyền nào với phần còn lại của máy.</p><p data-lang-block="en">That is by design: SynqTag does not scan your device. You tap <strong>Add files</strong> and pick exactly the files you want to edit. The app is granted access to those files only, and holds no permission over the rest of your storage.</p></div></div></details><details class="fq-item" id="faq-4"><summary><span class="fq-q"><span data-lang-block="vi">Tôi đã mua Pro nhưng app vẫn hiện quảng cáo</span><span data-lang-block="en">I bought Pro but still see adverts</span></span><a class="lg-anchor" href="#faq-4" aria-label="Liên kết tới câu hỏi này / Link to this question">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Vào <strong>Cài đặt → Khôi phục giao dịch</strong>. Giao dịch gắn với tài khoản App Store hoặc Google của bạn, nên máy mới hay cài lại chỉ cần khôi phục là được, không phải mua lại.</p><p data-lang-block="en">Go to <strong>Settings → Restore purchases</strong>. The purchase is tied to your App Store or Google account, so a new device or a reinstall only needs a restore — never a second payment.</p></div></div></details><details class="fq-item" id="faq-5"><summary><span class="fq-q"><span data-lang-block="vi">Còn vướng gì khác?</span><span data-lang-block="en">Still stuck?</span></span><a class="lg-anchor" href="#faq-5" aria-label="Liên kết tới câu hỏi này / Link to this question">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Gửi email cho chúng tôi ở <a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>. Nói rõ định dạng file và máy bạn đang dùng thì chúng tôi trả lời nhanh hơn nhiều. Chính sách riêng tư của SynqTag ở <a href="/synqtag-privacy">đây</a>.</p><p data-lang-block="en">Email us at <a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>. Telling us the file format and the device you are on gets you a much faster answer. SynqTag's privacy policy is <a href="/synqtag-privacy">here</a>.</p></div></div></details></div></section>
-  <section class="sh-cta"><div class="wrap"><h2 class="display" data-lang-block="vi">Sửa tag cho gọn.</h2><h2 class="display" data-lang-block="en">Tidy up your tags.</h2>
-      <div><div class="stores"><a class="btn" href="https://apps.apple.com/vn/app/synqtag-edit-songs-metadata/id6816595732" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.synqmusic.tagsmith" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div><p class="sec-sub" data-lang-block="vi">Tải miễn phí, thử với một file trước.</p><p class="sec-sub" data-lang-block="en">Free to download. Try it on one file first.</p><p class="sec-sub"><a href="/synqtag-privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a> · <a href="/support"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></p></div></div></section>
+  <section class="wrap pf-sec"><div class="pillars"><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">Ghi vào chính file</span></h2><p data-lang-block="vi">Tên bài, nghệ sĩ, album, album artist, thể loại, năm, số track và đĩa, lời, ảnh bìa nhúng — sửa xong là nằm trong file.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Sửa hàng loạt</span></h2><p data-lang-block="vi">Chọn nhiều bài rồi đặt album, nghệ sĩ hay thể loại cho cả nhóm trong một lần.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Tra ảnh bìa &amp; lời</span></h2><p data-lang-block="vi">Tìm ảnh bìa và lời bài hát trên mạng rồi gắn thẳng vào file, ngay trong màn hình sửa.</p></div><div class="pillar" data-r style="--d:0.00s"><h2><span data-lang-block="vi">An toàn cho file của bạn</span></h2><p data-lang-block="vi">Không bao giờ ghi thẳng vào bản gốc: ghi ra bản tạm, đọc lại kiểm chứng, rồi mới thay thế. Hỏng ở bất kỳ bước nào thì file còn nguyên từng byte.</p></div><div class="pillar" data-r style="--d:0.08s"><h2><span data-lang-block="vi">Nhiều định dạng</span></h2><p data-lang-block="vi">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. App báo trước trường nào định dạng đó không giữ được.</p></div><div class="pillar" data-r style="--d:0.16s"><h2><span data-lang-block="vi">Riêng tư, bạn kiểm soát</span></h2><p data-lang-block="vi">App không quét máy bạn. Bạn tự chọn đúng file muốn sửa; app chỉ đụng vào những file đó. Mọi thao tác chạy trên máy.</p></div></div></section>
+  <section class="wrap pf-sec" aria-label="Free to try, Pro when you do more"><h2 class="display h2" data-lang-block="vi">Miễn phí để thử, Pro khi cần làm nhiều</h2><div class="plans"><div class="plan"><h3><span data-lang-block="vi">Miễn phí</span></h3><ul><li><span data-lang-block="vi">Sửa 1 file mỗi lần</span></li><li><span data-lang-block="vi">5 lượt tra ảnh bìa &amp; lời online</span></li><li><span data-lang-block="vi">Gõ lời tay &amp; chọn ảnh từ máy: không giới hạn</span></li></ul></div><div class="plan pro"><h3><span data-lang-block="vi">SynqTag Pro — mua 1 lần, dùng mãi</span></h3><ul><li><span data-lang-block="vi">Sửa hàng loạt không giới hạn số file</span></li><li><span data-lang-block="vi">Tra ảnh bìa &amp; lời online không giới hạn</span></li><li><span data-lang-block="vi">Gỡ toàn bộ quảng cáo</span></li></ul></div></div></section><section class="wrap pf-sec" aria-label="Support"><h2 class="display h2" data-lang-block="vi">Hỗ trợ</h2><div class="lg-body pf-faq"><details class="fq-item" id="faq-1"><summary><span class="fq-q"><span data-lang-block="vi">SynqTag có làm hỏng file nhạc của tôi không?</span></span><a class="lg-anchor" href="#faq-1" aria-label="Liên kết tới câu hỏi này">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">App không ghi thẳng vào file gốc. Nó chép ra một bản tạm, ghi tag vào bản đó, <em>đọc lại để kiểm chứng</em> tag có thật sự nằm trong file không, rồi bản tạm mới thay thế bản gốc. Hỏng ở bất kỳ bước nào thì file của bạn còn nguyên. App cũng báo trước khi lưu nếu định dạng file không chứa được một trường nào đó.</p></div></div></details><details class="fq-item" id="faq-2"><summary><span class="fq-q"><span data-lang-block="vi">Hỗ trợ định dạng nào?</span></span><a class="lg-anchor" href="#faq-2" aria-label="Liên kết tới câu hỏi này">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">MP3, FLAC, M4A/AAC, WAV, AIFF, OGG, APE và DSF. Mỗi định dạng chứa được những trường khác nhau — app nói trước cho bạn biết trường nào định dạng đó không giữ được.</p></div></div></details><details class="fq-item" id="faq-3"><summary><span class="fq-q"><span data-lang-block="vi">Tôi không thấy bài hát nào trong app</span></span><a class="lg-anchor" href="#faq-3" aria-label="Liên kết tới câu hỏi này">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Đúng như thiết kế: SynqTag không tự quét máy bạn. Bạn bấm <strong>Thêm file</strong> và tự chọn đúng những file muốn sửa. App chỉ có quyền đụng vào đúng những file đó, không có quyền nào với phần còn lại của máy.</p></div></div></details><details class="fq-item" id="faq-4"><summary><span class="fq-q"><span data-lang-block="vi">Tôi đã mua Pro nhưng app vẫn hiện quảng cáo</span></span><a class="lg-anchor" href="#faq-4" aria-label="Liên kết tới câu hỏi này">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Vào <strong>Cài đặt → Khôi phục giao dịch</strong>. Giao dịch gắn với tài khoản App Store hoặc Google của bạn, nên máy mới hay cài lại chỉ cần khôi phục là được, không phải mua lại.</p></div></div></details><details class="fq-item" id="faq-5"><summary><span class="fq-q"><span data-lang-block="vi">Còn vướng gì khác?</span></span><a class="lg-anchor" href="#faq-5" aria-label="Liên kết tới câu hỏi này">#</a><i class="fq-chev" aria-hidden="true"></i></summary><div class="fq-a"><div class="fq-a-in"><p data-lang-block="vi">Gửi email cho chúng tôi ở <a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>. Nói rõ định dạng file và máy bạn đang dùng thì chúng tôi trả lời nhanh hơn nhiều. Chính sách riêng tư của SynqTag ở <a href="/synqtag-privacy">đây</a>.</p></div></div></details></div></section>
+  <section class="sh-cta"><div class="wrap"><h2 class="display" data-lang-block="vi">Sửa tag cho gọn.</h2>
+      <div><div class="stores"><a class="btn" href="https://apps.apple.com/vn/app/synqtag-edit-songs-metadata/id6816595732" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.synqmusic.tagsmith" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div><p class="sec-sub" data-lang-block="vi">Tải miễn phí, thử với một file trước.</p><p class="sec-sub"><a href="/synqtag-privacy"><span data-lang-block="vi">Quyền riêng tư</span></a> · <a href="/support"><span data-lang-block="vi">Hỗ trợ</span></a></p></div></div></section>
 </main>
 <!--sq:footer-->
 <footer class="sq-footer" data-theme="light">
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span></p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span><span data-lang-block="en">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span><span data-lang-block="en">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span><span data-lang-block="en">Music Check</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span><span data-lang-block="en">Get Synq</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span><span data-lang-block="en">Delete account</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span></a></li></ul></div>
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>

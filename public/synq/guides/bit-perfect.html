@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,14 +7,18 @@
   <meta name="description" content="Cắm DAC xịn vào điện thoại mà vẫn thấy nhạc 'thường thường'? Rất có thể máy đang âm thầm resample lại nhạc của bạn. Giải thích bit-perfect bằng ngôn ngữ người thường — nó sửa cái gì, khi nào nghe ra khác, khi nào chỉ là ảo giác." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/bit-perfect" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
   <meta property="og:url" content="https://www.synqstudio.cloud/synq/guides/bit-perfect" />
   <meta property="og:title" content="Bit-perfect là gì, và có đáng để bạn quan tâm không? - Synq" />
   <meta property="og:description" content="Cắm DAC xịn vào điện thoại mà vẫn thấy nhạc 'thường thường'? Rất có thể máy đang âm thầm resample lại nhạc của bạn. Giải thích bit-perfect bằng ngôn ngữ người thường — nó sửa cái gì, khi nào nghe ra khác, khi nào chỉ là ảo giác." />
   <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta http-equiv="content-language" content="vi" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bit-perfect là gì, và có đáng để bạn quan tâm không? - Synq" />
   <meta name="twitter:description" content="Cắm DAC xịn vào điện thoại mà vẫn thấy nhạc 'thường thường'? Rất có thể máy đang âm thầm resample lại nhạc của bạn. Giải thích bit-perfect bằng ngôn ngữ người thường — nó sửa cái gì, khi nào nghe ra khác, khi nào chỉ là ảo giác." />
@@ -40,7 +44,7 @@
     "width": 120,
     "height": 120
    },
-   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "description": "Synq Studio là một studio nhỏ làm game và app nghe nhạc: Kagezan, game hành động samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless.",
    "sameAs": [
     "https://www.youtube.com/@tastreamer2766"
    ],
@@ -73,7 +77,7 @@
     {
      "@type": "ListItem",
      "position": 1,
-     "name": "Home",
+     "name": "Trang chủ",
      "item": "https://www.synqstudio.cloud/"
     },
     {
@@ -85,7 +89,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Guides",
+     "name": "Bài viết",
      "item": "https://www.synqstudio.cloud/synq/guides"
     },
     {
@@ -106,16 +110,15 @@
 </head>
 <body class="studio news">
 <!--sq:header-->
-<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
+<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span></a>
 <header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="Chính"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span></a></nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      <div class="lang-toggle" role="group" aria-label="Ngôn ngữ">
+        <a class="lang-btn" data-lang="en" href="/en/synq/guides/bit-perfect" hreflang="en" lang="en" aria-label="EN English">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synq/guides/bit-perfect" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt" aria-current="true">VI</a>
       </div>
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
@@ -124,12 +127,12 @@
 <!--/sq:header-->
 <main id="main-content">
   <article class="news-post wrap">
-    <p class="news-back"><a href="/synq">Synq</a> / <a href="/synq/guides"><span data-lang-block="vi">Bài viết</span><span data-lang-block="en">Guides</span></a></p>
-    <div class="lg-grid"><aside class="lg-toc"><details class="lg-toc-d" open><summary><span data-lang-block="vi">Mục lục</span><span data-lang-block="en">Contents</span></summary><nav aria-label="Mục lục / Contents"><ol data-lang-block="vi"><li><a href="#s1" data-toc="s1">Bit-perfect, hiểu đơn giản</a></li><li><a href="#s2" data-toc="s2">Kẻ phá đám: cái "bàn trộn" trong máy</a></li><li><a href="#s3" data-toc="s3">Vậy bit-perfect sửa được cái gì</a></li><li><a href="#s4" data-toc="s4">Nghe có thật sự khác không? Thành thật nhé</a></li><li><a href="#s5" data-toc="s5">Vì sao trên Android nó lại khó đến vậy</a></li><li><a href="#s6" data-toc="s6">Làm sao biết mình đang bit-perfect thật?</a></li></ol><ol data-lang-block="en"><li><a href="#s1-en" data-toc="s1-en">Bit-perfect, in plain terms</a></li><li><a href="#s2-en" data-toc="s2-en">The culprit: the mixer inside your phone</a></li><li><a href="#s3-en" data-toc="s3-en">So what does bit-perfect actually fix</a></li><li><a href="#s4-en" data-toc="s4-en">Will you actually hear a difference? Straight answer</a></li><li><a href="#s5-en" data-toc="s5-en">Why this is so hard on Android</a></li><li><a href="#s6-en" data-toc="s6-en">How do you know it's really bit-perfect?</a></li></ol></nav></details></aside><script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script><div class="news-text art-wide">
-        <p class="news-date"><span data-lang-block="vi">Thảo luận · Bit-perfect · Đọc khoảng 7 phút · Cho người mới cắm DAC lần đầu</span><span data-lang-block="en">Threads · Bit-perfect · About a 7-minute read · For first-time DAC owners</span></p>
+    <p class="news-back"><a href="/synq">Synq</a> / <a href="/synq/guides"><span data-lang-block="vi">Bài viết</span></a></p>
+    <div class="lg-grid"><aside class="lg-toc"><details class="lg-toc-d" open><summary><span data-lang-block="vi">Mục lục</span></summary><nav aria-label="Mục lục"><ol data-lang-block="vi"><li><a href="#s1" data-toc="s1">Bit-perfect, hiểu đơn giản</a></li><li><a href="#s2" data-toc="s2">Kẻ phá đám: cái "bàn trộn" trong máy</a></li><li><a href="#s3" data-toc="s3">Vậy bit-perfect sửa được cái gì</a></li><li><a href="#s4" data-toc="s4">Nghe có thật sự khác không? Thành thật nhé</a></li><li><a href="#s5" data-toc="s5">Vì sao trên Android nó lại khó đến vậy</a></li><li><a href="#s6" data-toc="s6">Làm sao biết mình đang bit-perfect thật?</a></li></ol></nav></details></aside><script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script><div class="news-text art-wide">
+        <p class="news-date"><span data-lang-block="vi">Thảo luận · Bit-perfect · Đọc khoảng 7 phút · Cho người mới cắm DAC lần đầu</span></p>
         <h1 class="display" data-lang-block="vi">Bit-perfect là gì, và có đáng để bạn quan tâm không?</h1>
-        <h1 class="display" data-lang-block="en">What "bit-perfect" actually means — and whether you should care</h1>
-        <p class="art-lede" data-lang-block="vi">Cắm cái DAC xịn vào điện thoại mà nhạc vẫn nghe "thường thường"? Rất có thể máy đang âm thầm chỉnh sửa nhạc của bạn trước khi nó kịp ra tới DAC. Nói thẳng thắn về bit-perfect — không tô vẽ.</p><p class="art-lede" data-lang-block="en">Plugged a nice DAC into your phone and the music still sounds… ordinary? Odds are your phone is quietly reworking the audio before it ever reaches the DAC. A plain-English take on bit-perfect — no hype.</p>
+        
+        <p class="art-lede" data-lang-block="vi">Cắm cái DAC xịn vào điện thoại mà nhạc vẫn nghe "thường thường"? Rất có thể máy đang âm thầm chỉnh sửa nhạc của bạn trước khi nó kịp ra tới DAC. Nói thẳng thắn về bit-perfect — không tô vẽ.</p>
         <div class="news-body" data-lang-block="vi">
         <p>Lần đầu tôi cắm cái DAC USB nhỏ xíu vào điện thoại, tôi đã chờ một khoảnh khắc "wow". Tai nghe tử tế, DAC rời hẳn hoi, file FLAC 24-bit đàng hoàng — đáng lẽ phải khác chứ. Nghe xong tôi hơi cụt hứng: nó… y như cắm thẳng vào điện thoại, chỉ to hơn một chút. Mãi sau tôi mới hiểu tại sao. Cái điện thoại đang <em>âm thầm nghiền lại</em> toàn bộ nhạc của tôi trước khi nó kịp chạm tới DAC. Và đó là lúc tôi biết tới hai chữ <strong>bit-perfect</strong>.</p>
         <p>Nếu bạn cũng vừa mua một con dongle DAC, hoặc đang phân vân "cái nút Bit-Perfect / Purist trong app kia có tác dụng gì", thì bài này dành cho bạn. Tôi sẽ cố nói bằng tiếng người, và quan trọng hơn: nói luôn cả những lúc nó <em>không</em> tạo ra khác biệt, để bạn khỏi tốn tiền oan.</p>
@@ -252,128 +255,10 @@
           </div>
         </div>
       </div>
-        <div class="news-body" data-lang-block="en">
-        <p>The first time I plugged a tiny USB DAC into my phone, I was waiting for a "wow" moment. Decent headphones, a proper outboard DAC, an honest 24-bit FLAC — surely this would sound different. It didn't, really. It sounded like the phone jack, just louder. It took me a while to understand why: the phone was <em>quietly grinding up</em> all my music before it ever reached the DAC. That's when I learned the phrase <strong>bit-perfect</strong>.</p>
-        <p>If you've just bought a little DAC dongle, or you're wondering what that "Bit-Perfect / Purist" toggle in an app actually does, this is for you. I'll try to keep it human — and, more importantly, I'll be honest about when it makes <em>no</em> difference at all, so you don't waste money chasing ghosts.</p>
-
-        <h2 id="s1-en">Bit-perfect, in plain terms</h2>
-        <p>No frills: bit-perfect means the ones and zeros inside your music file arrive at the DAC <strong>exactly as they are</strong> — nothing added, nothing removed, nothing "improved" along the way. The DAC gets precisely what the mastering engineer bounced out. Sounds obvious, right? Here's the twist: <strong>by default, your phone doesn't do this.</strong></p>
-        <p>The DAC (Digital-to-Analog Converter) is the chip that turns those numbers into the electrical signal your headphones play. You want it to receive the original, not a version that's been quietly edited by the operating system. But the OS has its own reasons to meddle.</p>
-
-        <h2 id="s2-en">The culprit: the mixer inside your phone</h2>
-        <p>A phone is a multitasker. It has to blend your music with the Messenger ping, the keyboard clicks, alarms, the screenshot "click"… To mix several sources at once, the OS forces everything to <strong>one fixed sample rate</strong> — on most Android devices that's 48kHz.</p>
-        <p>The problem: CDs and the vast majority of lossless music are <strong>44.1kHz</strong>. So every time you press play, the phone has to convert 44.1 to 48 — engineers call it <em>resampling</em> (SRC). That conversion is never perfectly transparent, and if the phone's resampler is sloppy, what you lose is a bit of air up top, a narrower soundstage, a flatter sound than the original. Got a 96kHz hi-res file? It also gets dragged down to 48kHz — so much for paying extra for hi-res.</p>
-        <p>And there's more. On the way through, the system may also:</p>
-        <ul>
-          <li>Change the volume by <strong>multiplying numbers</strong> — digital volume cuts throw away resolution, especially at low levels.</li>
-          <li>Apply the manufacturer's <strong>"enhancements"</strong>: fake loudness, bass boost, "surround"… nice on the phone speaker, but things you never asked for.</li>
-        </ul>
-        <p>Bottom line: the file you treasure passes through several hands before it reaches the DAC. Bit-perfect is simply <em>switching all those hands off</em>.</p>
-
-        <figure>
-          <svg viewBox="0 0 820 380" role="img" aria-label="Signal-path diagram: the normal path runs through the system mixer and resamples to 48kHz; the bit-perfect path sends the file straight to the DAC at its native rate">
-            <defs>
-              <marker id="ah2" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#7c8b96"/></marker>
-              <marker id="ahA2" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#FF6B35"/></marker>
-            </defs>
-            <text x="30" y="40" fill="#f5a524" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="1">NORMAL PATH</text>
-            <rect x="30" y="54" width="150" height="58" rx="10" fill="#05080a" stroke="#243038"/>
-            <text x="105" y="80" fill="#e6edf2" font-family="sans-serif" font-size="13" text-anchor="middle" font-weight="bold">Music file</text>
-            <text x="105" y="99" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="middle">FLAC 44.1kHz</text>
-            <line x1="180" y1="83" x2="236" y2="83" stroke="#7c8b96" stroke-width="2" marker-end="url(#ah2)"/>
-            <rect x="240" y="54" width="230" height="58" rx="10" fill="#1a1206" stroke="#7a5a1e"/>
-            <text x="355" y="78" fill="#f5a524" font-family="sans-serif" font-size="13" text-anchor="middle" font-weight="bold">System mixer</text>
-            <text x="355" y="98" fill="#b98a3c" font-family="sans-serif" font-size="11" text-anchor="middle">resample → 48kHz · volume · effects</text>
-            <line x1="470" y1="83" x2="526" y2="83" stroke="#7c8b96" stroke-width="2" marker-end="url(#ah2)"/>
-            <rect x="530" y="54" width="180" height="58" rx="10" fill="#05080a" stroke="#243038"/>
-            <text x="620" y="80" fill="#e6edf2" font-family="sans-serif" font-size="13" text-anchor="middle" font-weight="bold">DAC</text>
-            <text x="620" y="99" fill="#b98a3c" font-family="sans-serif" font-size="11" text-anchor="middle">gets altered 48kHz</text>
-
-            <line x1="60" y1="150" x2="760" y2="150" stroke="#243038" stroke-width="1" stroke-dasharray="4 5"/>
-
-            <text x="30" y="210" fill="#FF6B35" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="1">BIT-PERFECT</text>
-            <rect x="30" y="224" width="150" height="58" rx="10" fill="#05080a" stroke="#243038"/>
-            <text x="105" y="250" fill="#e6edf2" font-family="sans-serif" font-size="13" text-anchor="middle" font-weight="bold">Music file</text>
-            <text x="105" y="269" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="middle">FLAC 44.1kHz</text>
-            <line x1="180" y1="253" x2="526" y2="253" stroke="#FF6B35" stroke-width="2.5" marker-end="url(#ahA2)"/>
-            <text x="353" y="244" fill="#FF6B35" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold">straight through · exclusive</text>
-            <text x="353" y="274" fill="#3a4750" font-family="sans-serif" font-size="11" text-anchor="middle">no mixing · no resample · bits untouched</text>
-            <rect x="530" y="224" width="180" height="58" rx="10" fill="#04140f" stroke="#2f6a5c"/>
-            <text x="620" y="250" fill="#e6edf2" font-family="sans-serif" font-size="13" text-anchor="middle" font-weight="bold">DAC</text>
-            <text x="620" y="269" fill="#FF6B35" font-family="sans-serif" font-size="11" text-anchor="middle">locks to native 44.1kHz</text>
-
-            <text x="30" y="330" fill="#7c8b96" font-family="sans-serif" font-size="12">Bit-perfect bypasses the OS mixer so the DAC gets the original and sets its own</text>
-            <text x="30" y="352" fill="#7c8b96" font-family="sans-serif" font-size="12">sample rate per track.</text>
-          </svg>
-          <figcaption>Normal path: the file goes through the mixer, gets resampled to 48kHz, then reaches the DAC. Bit-perfect: the file goes straight through and the DAC locks to the native rate.</figcaption>
-        </figure>
-
-        <h2 id="s3-en">So what does bit-perfect actually fix</h2>
-        <p>Three things, really — and all three are about <em>removing</em> steps, not adding them:</p>
-        <ul>
-          <li><strong>No resampling:</strong> the app takes the DAC in exclusive mode and tells it to switch <em>sample rate per track</em> — a 44.1 track plays at 44.1, a 96k track at 96k. No conversion in the middle.</li>
-          <li><strong>No digital volume math:</strong> volume goes back to the DAC (a hardware knob, or its native level), so nothing gets thrown away when you turn it down.</li>
-          <li><strong>No system effects:</strong> no fake anything, no "enhancement", no notifications mixed in.</li>
-        </ul>
-        <p>In other words: you hear the actual master, not the version your phone thought you wanted.</p>
-
-        <div class="callout">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
-          <div><strong>One honest line:</strong> bit-perfect isn't a "sounds better" button, it's a "sounds correct" button. It won't rescue a bad recording, it won't turn MP3 into hi-res, and over <em>Bluetooth</em> it's basically meaningless — Bluetooth re-compresses the signal anyway. It only earns its keep with a <strong>wired DAC/dongle</strong>.</div>
-        </div>
-
-        <h2 id="s4-en">Will you actually hear a difference? Straight answer</h2>
-        <p>The honest answer is: <strong>it depends</strong>. On the DAC, the headphones, the recording — and on whether your particular phone's resampler is any good.</p>
-        <p>Sometimes you flip it on and go "oh" immediately — more open highs, more natural cymbals, instruments a touch more separated. Sometimes you'd swear it's identical. Both are normal. Phones with a good resampler show a small difference; phones with a sloppy one make bit-perfect an obvious, welcome improvement. Hi-res material (88.2/96kHz and up) is usually where it's easiest to hear, simply because that's where the "dragged down to 48kHz" damage is worst.</p>
-        <p>Here's what I want you to remember: ignore the "life-changing audio" marketing. Think of bit-perfect as <em>cleaning a window</em>. A dirty window looks obviously better once cleaned; a window that was already clean won't change much — but at least you know for sure you're looking through clear glass, not through dust someone smeared on for you.</p>
-
-        <div class="verdict">
-          <div class="verdict-card good">
-            <span class="vc-tag">Worth it when</span>
-            <h3>You use a wired DAC/dongle</h3>
-            <p>Playing FLAC/hi-res through a USB DAC or a headphone jack. This is where bit-perfect genuinely matters.</p>
-          </div>
-          <div class="verdict-card bad">
-            <span class="vc-tag">Don't expect much when</span>
-            <h3>You're on Bluetooth / phone speaker</h3>
-            <p>Bluetooth already re-compresses; the phone speaker is too small to reveal the difference. Bit-perfect here is nearly invisible.</p>
-          </div>
-        </div>
-
-        <h2 id="s5-en">Why this is so hard on Android</h2>
-        <p>On a computer it's easy: Windows has WASAPI exclusive, pros have ASIO — the app grabs the DAC, done. On Android it's a much bigger pain. For years, getting true bit-perfect over USB essentially meant <strong>rooting your phone</strong>, or using a handful of specialist apps that know how to wrestle USB control away from the OS. Regular users were mostly left out.</p>
-        <p>That's exactly why, when I built <strong>Synq</strong>, I put in a dedicated <strong>USB Audio driver</strong> — it talks to the DAC directly, <strong>no root required</strong>. Turn on <strong>Purist / Bit-Perfect</strong> and the app takes the DAC in exclusive mode, matches each track's native rate, and pushes the bits straight out, bypassing Android's mixer. (One small default I set: on bit-perfect, volume starts at a safe ~50%, because a lot of dongles have no hardware knob and jumping to 100% is instantly painful.)</p>
-
-        <figure class="shot">
-          <img src="/synq/guides/img/synq-nowplaying-specs.png" width="900" height="1780" loading="lazy" alt="Synq's Now Playing showing the file's specs: FLAC, LOSSLESS, 44.1kHz, 16-bit" />
-          <figcaption>Synq shows the playing track's sample rate up front. Bit-perfect means the DAC gets exactly this number — not silently bumped to 48kHz.</figcaption>
-        </figure>
-
-        <h2 id="s6-en">How do you know it's really bit-perfect?</h2>
-        <p>Don't just trust the toggle. These are the signs the bits are truly going straight through:</p>
-        <ol class="steps">
-          <li><strong>The displayed sample rate changes per track.</strong> Play a 44.1kHz track, then jump to a 96kHz one — if the number follows (and, on a DAC with a light/screen, the light changes too), you're good. If it's always stuck at 48kHz, you're being resampled.</li>
-          <li><strong>The DAC reports the native rate.</strong> Many DACs/dongles have an LED that changes colour by rate, or a tiny screen showing 44.1 / 96 / 192. That colour/number should match the file.</li>
-          <li><strong>The DAC owns the volume.</strong> In true bit-perfect mode, volume is usually handed to the DAC (or a hardware knob on the dongle) rather than adjusted in software.</li>
-        </ol>
-
-        <hr class="rule" />
-
-        <p>One more thing, so you don't get the wrong idea: bit-perfect only guarantees a <em>clean path</em>, not a clean <em>source</em>. If your FLAC is secretly an MP3 re-encoded backwards (more common than you'd think), bit-perfect will faithfully deliver… that MP3, straight to the DAC. Garbage in, garbage out — just very honestly transported.</p>
-        <p>If you're curious whether your files are the real thing, I wrote a whole piece on <a href="/synq/guides/fake-lossless" style="color:var(--accent)">how to spot fake lossless</a> — read it alongside this one for the full set.</p>
-
-        <div class="cta-box">
-          <h3>Want bit-perfect without rooting your phone?</h3>
-          <p style="color:var(--text-secondary)">Synq ships its own USB Audio driver: plug in a DAC/dongle, turn on Purist, and the app grabs the DAC and matches each track's native rate — on both Android and iPhone, no root needed.</p>
-          <div class="cta-row">
-            <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
-            <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
-          </div>
-        </div>
-      </div>
-        <p class="news-all"><a class="btn" href="/synq/guides"><span data-lang-block="vi">← Tất cả bài viết</span><span data-lang-block="en">← All articles</span></a></p>
+        
+        <p class="news-all"><a class="btn" href="/synq/guides"><span data-lang-block="vi">← Tất cả bài viết</span></a></p>
       </div></div>
-    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="vi">Đọc tiếp</span><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/synq/guides/dongle-vs-dac"><span class="news-date"><span data-lang-block="vi">Thiết bị · DAC</span><span data-lang-block="en">Gear · DAC</span></span><h3><span data-lang-block="vi">Dongle hay DAC để bàn? Chọn sao cho khỏi phí tiền</span><span data-lang-block="en">Dongle or desktop DAC? How to choose without overspending</span></h3></a></li><li><a href="/synq/guides/fake-lossless"><span class="news-date"><span data-lang-block="vi">Lossless · Mẹo</span><span data-lang-block="en">Lossless · Tips</span></span><h3><span data-lang-block="vi">Cái FLAC bạn tải về có thật là lossless không?</span><span data-lang-block="en">Is that FLAC you downloaded really lossless?</span></h3></a></li><li><a href="/synq/guides/nas-setup"><span class="news-date"><span data-lang-block="vi"></span><span data-lang-block="en"></span></span><h3><span data-lang-block="vi">Nghe cả kho nhạc ở NAS/máy tính qua Synq — mọi lúc, mọi nơi</span><span data-lang-block="en">Play your whole NAS/PC music library through Synq — anywhere</span></h3></a></li></ol></section>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="vi">Đọc tiếp</span></h2><ol class="news-list"><li><a href="/synq/guides/dongle-vs-dac"><span class="news-date"><span data-lang-block="vi">Thiết bị · DAC</span></span><h3><span data-lang-block="vi">Dongle hay DAC để bàn? Chọn sao cho khỏi phí tiền</span></h3></a></li><li><a href="/synq/guides/fake-lossless"><span class="news-date"><span data-lang-block="vi">Lossless · Mẹo</span></span><h3><span data-lang-block="vi">Cái FLAC bạn tải về có thật là lossless không?</span></h3></a></li><li><a href="/synq/guides/nas-setup"><span class="news-date"><span data-lang-block="vi"></span></span><h3><span data-lang-block="vi">Nghe cả kho nhạc ở NAS/máy tính qua Synq — mọi lúc, mọi nơi</span></h3></a></li></ol></section>
   </article>
 </main>
 <!--sq:footer-->
@@ -381,12 +266,12 @@
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span></p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span><span data-lang-block="en">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span><span data-lang-block="en">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span><span data-lang-block="en">Music Check</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span><span data-lang-block="en">Get Synq</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span><span data-lang-block="en">Delete account</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span></a></li></ul></div>
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>

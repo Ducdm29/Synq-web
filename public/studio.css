@@ -639,3 +639,7 @@ html.anim .hero-row { animation: fade 1s var(--e) .45s both; }
 .kz-fact dd { margin: 8px 0 0; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; max-width: 26ch; text-wrap: pretty; }
 @media (max-width: 1023px) { .kz-facts { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 599px) { .kz-facts { grid-template-columns: 1fr; } .kz-fact dd { max-width: none; } }
+/* Kagezan store buttons on the news list and under each post (tools/kagezan/news.py store_block) */
+.news-stores { margin-top: 28px; }
+.news-stores .kz-stores { align-items: center; }
+.news-head .news-stores { margin-top: 24px; }

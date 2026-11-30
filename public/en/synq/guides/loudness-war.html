@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loudness War &amp; Dynamic Range: why modern music sounds fatiguing - Synq</title>
+  <meta name="description" content="Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.synqstudio.cloud/en/synq/guides/loudness-war" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/synq/guides/loudness-war" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/synq/guides/loudness-war" />
+  <meta property="og:url" content="https://www.synqstudio.cloud/en/synq/guides/loudness-war" />
+  <meta property="og:title" content="Loudness War &amp; Dynamic Range: why modern music sounds fatiguing - Synq" />
+  <meta property="og:description" content="Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram." />
+  <meta property="og:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Synq Studio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Loudness War &amp; Dynamic Range: why modern music sounds fatiguing - Synq" />
+  <meta name="twitter:description" content="Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram." />
+  <meta name="twitter:image" content="https://www.synqstudio.cloud/store/Synq_play_feature_1024x500.png" />
+  <meta name="theme-color" content="#f5f5f3" />
+  <link rel="icon" type="image/svg+xml" href="/logo-mark.svg" />
+  <link rel="preload" href="/fonts/bvp-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/chrome.css" />
+  <link rel="stylesheet" href="/studio.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.synqstudio.cloud/#organization",
+   "name": "Synq Studio",
+   "alternateName": "SYNQ Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.synqstudio.cloud/logo-mark.svg",
+    "width": 120,
+    "height": 120
+   },
+   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "sameAs": [
+    "https://www.youtube.com/@tastreamer2766"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support.synq@gmail.com",
+    "availableLanguage": [
+     "English",
+     "Vietnamese"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.synqstudio.cloud/#website",
+   "name": "Synq Studio",
+   "url": "https://www.synqstudio.cloud/",
+   "inLanguage": [
+    "en",
+    "vi"
+   ],
+   "publisher": {
+    "@id": "https://www.synqstudio.cloud/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.synqstudio.cloud/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Synq",
+     "item": "https://www.synqstudio.cloud/en/synq"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Guides",
+     "item": "https://www.synqstudio.cloud/en/synq/guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Loudness War & Dynamic Range: why modern music sounds fatiguing",
+     "item": "https://www.synqstudio.cloud/en/synq/guides/loudness-war"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.className+=' anim';}</script>
+  <script src="/chrome.js" defer></script>
+  <script src="/site.js" defer></script>
+  <script src="/legal.js" defer></script>
+</head>
+<body class="studio news">
+<!--sq:header-->
+<a class="sq-skip" href="#main-content"><span data-lang-block="en">Skip to content</span></a>
+<header class="sq-header" data-theme="light">
+  <div class="sq-bar">
+    <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/en/#products"><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="en">Support</span></a></nav>
+    <div class="sq-tools">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" data-lang="en" href="/en/synq/guides/loudness-war" hreflang="en" lang="en" aria-label="EN English" aria-current="true">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/synq/guides/loudness-war" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt">VI</a>
+      </div>
+      <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<!--/sq:header-->
+<main id="main-content">
+  <article class="news-post wrap">
+    <p class="news-back"><a href="/en/synq">Synq</a> / <a href="/en/synq/guides"><span data-lang-block="en">Guides</span></a></p>
+    <div class="lg-grid"><aside class="lg-toc"><details class="lg-toc-d" open><summary><span data-lang-block="en">Contents</span></summary><nav aria-label="Contents"><ol data-lang-block="en"><li><a href="#s1-en" data-toc="s1-en">What the loudness war is</a></li><li><a href="#s2-en" data-toc="s2-en">What dynamic range is, and why it fatigues</a></li><li><a href="#s3-en" data-toc="s3-en">How to read DR (and related numbers)</a></li><li><a href="#s4-en" data-toc="s4-en">Good news: the war is cooling</a></li><li><a href="#s5-en" data-toc="s5-en">What to do for less fatigue</a></li><li><a href="#s6-en" data-toc="s6-en">Bottom line</a></li></ol></nav></details></aside><script>if(window.matchMedia&&matchMedia("(max-width:1023px)").matches)document.querySelector(".lg-toc-d").open=false;</script><div class="news-text art-wide">
+        <p class="news-date"><span data-lang-block="en">Threads · Mastering · 8 min read · Waveform diagram + DR table</span></p>
+        
+        <h1 class="display" data-lang-block="en">Loudness War & Dynamic Range: why modern music sounds fatiguing</h1>
+        <p class="art-lede" data-lang-block="en">Some tracks sound loud and "full" yet tire your ears within minutes. Usually it isn't your headphones or the file — it's how the track was mastered. Here's dynamic range, the loudness war, and how to read the numbers.</p>
+        
+        <div class="news-body" data-lang-block="en">
+        <p>Ever open a new playlist, crank it up because you're excited, and fifteen minutes later your ears feel clogged and you want a break — while an old album plays comfortably for an hour? Many blame their headphones or a bad file, but the real culprit usually lives in the <strong>mastering</strong>, and it has a name: the loudness war.</p>
+
+        <h2 id="s1-en">What the loudness war is</h2>
+        <p>Since the 1990s, masters started competing to be <strong>louder</strong>. The commercial logic: a louder track stands out on radio and in playlists, and feels instantly "big." The method is heavy compression plus limiting, sometimes outright clipping, to push everything up against the ceiling.</p>
+        <p>The price is <strong>dynamic range</strong> — the gap between the loudest and quietest parts — squashed nearly flat. The music loses its quiet moments, its accents, its natural "breathing." Loud-all-the-way-through feels full for a few seconds but grows flat and tiring.</p>
+
+        <h2 id="s2-en">What dynamic range is, and why it fatigues</h2>
+        <p><strong>Dynamic range (DR)</strong> is the difference between the biggest and smallest parts of a track. High DR means a drum hit that jumps out of the mix, a section that pulls back then bursts — the ear gets rest and surprise. Low DR means everything is pressed into a wall of volume with no contrast.</p>
+        <p>Human ears perceive music through <em>change</em>. When every note is equally loud, the brain works continuously at a high level with no breaks, plus distortion from clipping — that's the recipe for fatigue. The paradox: a crushed master sounds "loud and impressive" at first, yet it's exactly what makes you want to stop early.</p>
+
+        <figure>
+          <svg viewBox="0 0 820 292" role="img" aria-label="Waveform comparison: a dynamic master has bars of varied heights; a crushed master has bars nearly all the same height, filled to the ceiling">
+            <text x="32" y="28" fill="#FF6B35" font-family="sans-serif" font-size="13" font-weight="bold">Dynamic (high DR)</text>
+            <rect x="32" y="36" width="366" height="218" rx="6" fill="#0b1013" stroke="#3a4750"/>
+            <line x1="32" y1="145" x2="398" y2="145" stroke="#22303a" stroke-width="1"/>
+            <g fill="#FF6B35">
+              <rect x="40" y="115" width="20" height="60" rx="2"/>
+              <rect x="65" y="85" width="20" height="120" rx="2"/>
+              <rect x="90" y="123" width="20" height="44" rx="2"/>
+              <rect x="115" y="65" width="20" height="160" rx="2"/>
+              <rect x="140" y="100" width="20" height="90" rx="2"/>
+              <rect x="165" y="55" width="20" height="180" rx="2"/>
+              <rect x="190" y="117" width="20" height="56" rx="2"/>
+              <rect x="215" y="75" width="20" height="140" rx="2"/>
+              <rect x="240" y="95" width="20" height="100" rx="2"/>
+              <rect x="265" y="50" width="20" height="190" rx="2"/>
+              <rect x="290" y="110" width="20" height="70" rx="2"/>
+              <rect x="315" y="70" width="20" height="150" rx="2"/>
+              <rect x="340" y="105" width="20" height="80" rx="2"/>
+              <rect x="365" y="60" width="20" height="170" rx="2"/>
+            </g>
+
+            <text x="442" y="28" fill="#f5a524" font-family="sans-serif" font-size="13" font-weight="bold">Crushed (low DR)</text>
+            <rect x="442" y="36" width="366" height="218" rx="6" fill="#0b1013" stroke="#3a4750"/>
+            <line x1="442" y1="145" x2="808" y2="145" stroke="#22303a" stroke-width="1"/>
+            <g fill="#f5a524">
+              <rect x="450" y="49" width="20" height="192" rx="2"/>
+              <rect x="475" y="46" width="20" height="198" rx="2"/>
+              <rect x="500" y="50" width="20" height="190" rx="2"/>
+              <rect x="525" y="47" width="20" height="196" rx="2"/>
+              <rect x="550" y="48" width="20" height="194" rx="2"/>
+              <rect x="575" y="46" width="20" height="198" rx="2"/>
+              <rect x="600" y="49" width="20" height="192" rx="2"/>
+              <rect x="625" y="47" width="20" height="196" rx="2"/>
+              <rect x="650" y="50" width="20" height="190" rx="2"/>
+              <rect x="675" y="46" width="20" height="198" rx="2"/>
+              <rect x="700" y="48" width="20" height="194" rx="2"/>
+              <rect x="725" y="49" width="20" height="192" rx="2"/>
+              <rect x="750" y="47" width="20" height="196" rx="2"/>
+              <rect x="775" y="48" width="20" height="194" rx="2"/>
+            </g>
+            <text x="420" y="278" fill="#7c8b96" font-family="sans-serif" font-size="11" text-anchor="middle">Same song, two masters. The right one is the classic "sausage" waveform of the loudness war.</text>
+          </svg>
+          <figcaption>The dynamic master has clear peaks and dips; the crushed one fills almost to the ceiling, losing all contrast.</figcaption>
+        </figure>
+
+        <h2 id="s3-en">How to read DR (and related numbers)</h2>
+        <p>You don't need to be an audio engineer — just a few numbers:</p>
+        <ul>
+          <li><strong>The DR value</strong> (from a DR meter, a foobar2000 plugin, or the Dynamic Range Database): higher is more open. DR6 is crushed; DR12+ is rich with breathing room.</li>
+          <li><strong>LUFS</strong> (integrated loudness): a measure of perceived loudness. Streaming services normalize around <code class="inline">-14 LUFS</code>; a loudness-war master is often much louder than that.</li>
+          <li><strong>True peak / clipping</strong>: if peaks constantly hit or exceed 0 dBFS, the master has been clipped — a sign of over-compression.</li>
+          <li><strong>Look at the waveform</strong>: the fastest tell. A dense "sausage" from start to end is low DR; visible peaks and troughs mean it's still dynamic.</li>
+        </ul>
+
+        <div class="table-wrap">
+          <table class="cmp">
+            <thead><tr><th>DR value</th><th>How it feels</th><th>Common in</th></tr></thead>
+            <tbody>
+              <tr><td class="fmt">DR5–6</td><td class="warn">Crushed, fatigues fast</td><td>much loudness-war pop/rock/EDM</td></tr>
+              <tr><td class="fmt">DR8–9</td><td>Average, acceptable</td><td>many modern releases</td></tr>
+              <tr><td class="fmt">DR11–12</td><td class="good">Open, breathes</td><td>good masters, many remasters</td></tr>
+              <tr><td class="fmt">DR13+</td><td class="good">Very dynamic, natural</td><td>jazz, classical, good acoustic</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="s4-en">Good news: the war is cooling</h2>
+        <p>Now that streaming is the main way people listen, platforms <strong>normalize loudness</strong> (pulling every track to the same LUFS when normalization is on). That kills the "louder = stands out" advantage — a crushed master pulled down to everyone else's level just sounds flat and distorted. As a result many recent masters are more open than before. But the loudness war's legacy still fills music libraries, so knowing how to spot it is well worth it.</p>
+
+        <h2 id="s5-en">What to do for less fatigue</h2>
+        <ul>
+          <li><strong>Turn on loudness normalization</strong> for mixed-source playlists — no more jarring jumps between tracks.</li>
+          <li><strong>Seek a better master</strong>: many albums have remasters or alternate releases with different DR; check the Dynamic Range Database before buying/downloading.</li>
+          <li><strong>Listen a little quieter</strong>: crushed masters get more tiring the louder they go; dropping a few notches helps a lot.</li>
+          <li><strong>Know what you're hearing</strong>: use tools that show the specs so you don't confuse the two things below.</li>
+        </ul>
+
+        <div class="callout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          <div><strong>Don't confuse two things:</strong> <em>format</em> quality (lossless or not) and <em>master</em> quality (high or low DR) are entirely separate axes. A pristine 24-bit FLAC can still be a crushed DR6 master. Music Check tells you whether a file is <a href="/en/synq/guides/verify-quality" style="color:var(--accent)">genuinely lossless</a>; DR tells you how it was mastered. Great sound needs both.</div>
+        </div>
+
+        <h2 id="s6-en">Bottom line</h2>
+        <div class="verdict">
+          <div class="verdict-card good">
+            <span class="vc-tag">Do</span>
+            <h3>Pick a good-DR master + normalize</h3>
+            <p>Favor open masters (DR11+) and let the platform level the loudness. This is what actually decides whether listening is fatiguing.</p>
+          </div>
+          <div class="verdict-card alt">
+            <span class="vc-tag">Don't confuse</span>
+            <h3>Hi-res can't fix a crushed master</h3>
+            <p>Buying a 24-bit file won't cure fatigue if the master was squashed flat. Format and mastering are two different things.</p>
+          </div>
+        </div>
+
+        <hr class="rule" />
+
+        <p>Bottom line: if modern music tires your ears, it's probably not your headphones but how it was mastered. Understanding dynamic range and reading a few numbers helps you pick versions that sound better — and keeps you from confusing "a good file" with "a good master." Read more in <a href="/en/synq/guides/verify-quality" style="color:var(--accent)">verifying music quality</a> and <a href="/en/synq/guides/hi-res-vs-cd" style="color:var(--accent)">hi-res vs CD</a>.</p>
+
+        <div class="cta-box">
+          <h3>Know exactly what you're listening to</h3>
+          <div class="dl-apps">
+            <div class="dl-app">
+              <div class="dl-head">
+                <span class="ic synq"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="lw4" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FF6B35" stop-opacity="0.35"/><stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="#0a0d10"/><circle cx="60" cy="60" r="46" fill="url(#lw4)"/><path d="M60 18a42 42 0 1 0 30 71.5A34 34 0 0 1 60 18Z" fill="#FF6B35"/><path d="M52 48l22 12-22 12V48Z" fill="#0a0d10"/></svg></span>
+                <span class="nm">Synq</span>
+              </div>
+              <span class="dl-desc">Bit-perfect lossless player, shows real specs (format/sample rate/bit-depth), AutoEQ for 6,000+ headphones, NAS/cloud.</span>
+              <div class="cta-row">
+                <a class="store-btn appstore" href="https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
+                <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.synqmusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
+              </div>
+            </div>
+            <div class="dl-app">
+              <div class="dl-head">
+                <img class="ic" src="/store/musiccheck_icon.png" alt="Music Check" width="38" height="38" />
+                <span class="nm">Music Check</span>
+              </div>
+              <span class="dl-desc">Confirm a file is genuine lossless — so you judge the real master, not a fake compressed copy.</span>
+              <div class="cta-row">
+                <a class="store-btn appstore" href="https://apps.apple.com/vn/app/music-check/id6800414074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Store</span></a>
+                <a class="store-btn playstore" href="https://play.google.com/store/apps/details?id=com.verifymusic.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg><span>Google Play</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        <p class="news-all"><a class="btn" href="/en/synq/guides"><span data-lang-block="en">← All articles</span></a></p>
+      </div></div>
+    <section class="art-related" aria-labelledby="rel-h"><h2 id="rel-h"><span data-lang-block="en">Keep reading</span></h2><ol class="news-list"><li><a href="/en/synq/guides/audio-formats"><span class="news-date"><span data-lang-block="en">Formats · Overview</span></span><h3><span data-lang-block="en">Audio file formats: lossy, lossless, DSD — the full breakdown</span></h3></a></li><li><a href="/en/synq/guides/verify-quality"><span class="news-date"><span data-lang-block="en">Verify · Music Check</span></span><h3><span data-lang-block="en">Verifying music quality: how people fake it, and why nothing catches 100%</span></h3></a></li><li><a href="/en/synq/guides/mqa"><span class="news-date"><span data-lang-block="en">MQA · Controversy</span></span><h3><span data-lang-block="en">Is MQA dead? Why the audiophile community turned on it</span></h3></a></li></ol></section>
+  </article>
+</main>
+<!--sq:footer-->
+<footer class="sq-footer" data-theme="light">
+  <div class="sq-foot">
+    <div class="sq-col sq-about">
+      <a class="sq-brand" href="/en/"><b>SYNQ</b> <span>Studio</span></a>
+      <p><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
+    </div>
+    <div class="sq-col"><h2><span data-lang-block="en">Products</span></h2><ul><li><a href="/en/kagezan"><span data-lang-block="en">Kagezan</span></a></li><li><a href="/en/kagezan/news"><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/en/synq"><span data-lang-block="en">Synq</span></a></li><li><a href="/en/synqtag"><span data-lang-block="en">SynqTag</span></a></li><li><a href="/en/music-check"><span data-lang-block="en">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Synq</span></h2><ul><li><a href="/en/synq/guides"><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="en">Get Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="en">Delete account</span></a></li></ul></div>
+  </div>
+  <p class="sq-legal">© 2026 SYNQ Studio</p>
+</footer>
+<!--/sq:footer-->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

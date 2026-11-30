@@ -4,7 +4,7 @@
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from chrome import header, footer
-import seo
+import seo, i18n
 
 PUB = os.path.join(os.path.dirname(__file__), '..', 'public')
 SITE = seo.SITE   # https://www.synqstudio.cloud (the apex redirects to www)
@@ -18,10 +18,16 @@ APPSTORE = 'https://apps.apple.com/vn/app/synq-hires-offline-music/id6782488036'
 PLAY = 'https://play.google.com/store/apps/details?id=com.synqmusic.app'
 
 def head(title, desc, path, body_class, preload=True, og=seo.OG_DEFAULT, icon='/favicon.svg', scripts=('site.js', 'dots.js'),
-         ld=None, og_type='website', og_alt=None, extra_head='', noindex=False, crumb_title=None):
+         ld=None, og_type='website', og_alt=None, extra_head='', noindex=False, crumb_title=None, lang=None, alternates=True):
     """ld: extra JSON-LD nodes for this page (Organization + WebSite + an automatic BreadcrumbList are always added).
-    extra_head: raw meta tags (article:published_time ...).  noindex: for the 404 page (no canonical, no JSON-LD)."""
+    extra_head: raw meta tags (article:published_time ...).  noindex: for the 404 page (no canonical, no JSON-LD).
+    lang: None = the old bilingual page (lang="en", JS toggle); 'vi' / 'en' = one language of a split page (tools/i18n.py).
+      path is always the Vietnamese path; the English URL is /en + path. title, desc, og_alt, crumb_title may be (vi, en) pairs.
+    alternates: False for a page that exists in one language only (no hreflang)."""
     import html as _h
+    L = lang or 'en'
+    title, desc, og_alt, crumb_title = (i18n.pick(x, L) for x in (title, desc, og_alt, crumb_title))
+    url_path = i18n.path_for(path, lang) if lang else path
     itype = 'image/svg+xml' if icon.endswith('.svg') else 'image/png'
     js = ''.join('\n  <script src="/%s" defer></script>' % s for s in scripts)
     if noindex:
@@ -29,12 +35,22 @@ def head(title, desc, path, body_class, preload=True, og=seo.OG_DEFAULT, icon='/
         jsonld = ''
     else:
         seo_head = (f'  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />\n'
-                    f'  <link rel="canonical" href="{SITE}{path}" />\n'
-                    f'  <meta property="og:url" content="{SITE}{path}" />\n')
-        jsonld = seo.script([seo.auto_breadcrumb(path, _h.unescape(crumb_title or title))] + list(ld or []))
+                    f'  <link rel="canonical" href="{SITE}{url_path}" />\n')
+        if lang and alternates:
+            seo_head += ''.join(f'  <link rel="alternate" hreflang="{h}" href="{SITE}{p}" />\n'
+                                for h, p in (('vi', path), ('en', i18n.en_path(path)), ('x-default', path)))
+        seo_head += f'  <meta property="og:url" content="{SITE}{url_path}" />\n'
+        jsonld = seo.script([seo.auto_breadcrumb(path, _h.unescape(crumb_title or title), lang)] + list(ld or []), lang)
     alt = f'  <meta property="og:image:alt" content="{og_alt}" />\n  <meta name="twitter:image:alt" content="{og_alt}" />\n' if og_alt else ''
+    if lang:
+        other = 'en' if lang == 'vi' else 'vi'
+        locale = f'  <meta property="og:locale" content="{i18n.OG_LOCALE[lang]}" />\n'
+        if alternates: locale += f'  <meta property="og:locale:alternate" content="{i18n.OG_LOCALE[other]}" />\n'
+        locale += f'  <meta http-equiv="content-language" content="{lang}" />\n'
+    else:
+        locale = '  <meta property="og:locale" content="en_US" />\n  <meta property="og:locale:alternate" content="vi_VN" />\n'
     return f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="{L}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -45,9 +61,7 @@ def head(title, desc, path, body_class, preload=True, og=seo.OG_DEFAULT, icon='/
   <meta property="og:image" content="{SITE}{og}" />
 {alt}  <meta property="og:type" content="{og_type}" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
-  <meta name="twitter:card" content="summary_large_image" />
+{locale}  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{title}" />
   <meta name="twitter:description" content="{desc}" />
   <meta name="twitter:image" content="{SITE}{og}" />
@@ -83,7 +97,12 @@ def read_guides():
     return out
 
 # ------------------------------------------------------------ HOME
-def home():
+def home(lang=None):
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kagezan'))
+    import common                     # Kagezan store links: buttons + status wording follow them
+    from templates import store_buttons
+    kz_short = (seo.store_status(common.APP_STORE, common.PLAY, 'vi'), seo.store_status(common.APP_STORE, common.PLAY, 'en'))
+    kz_stores = store_buttons(common.APP_STORE or None, common.PLAY or None)
     def cell(shape, tag, name, line, href, btn, extra=''):
         return f"""<a class="cell" href="{href}" data-shape="{shape}" data-r aria-label="{name}">
         <div class="cell-in">
@@ -94,7 +113,7 @@ def home():
         </div>
       </a>"""
     cells = ''.join([
-        cell('pad', ('Game', 'Game'), 'Kagezan', ('Game samurai gạt đòn. Sắp ra mắt.', 'A samurai parry game. Coming soon.'), '/kagezan', ('Xem game', 'See the game')),
+        cell('pad', ('Game', 'Game'), 'Kagezan', ('Game samurai gạt đòn. ' + kz_short[0].split(' · ')[0] + '.', 'A samurai parry game. ' + kz_short[1].split(' · ')[0] + '.'), '/kagezan', ('Xem game', 'See the game')),
         cell('note', ('Nghe nhạc', 'Music player'), 'Synq', ('Nghe nhạc lossless, tự chỉnh theo tai nghe của bạn.', 'Lossless music, tuned to your headphones.'), '/synq', ('Xem Synq', 'See Synq')),
         cell('tag', ('Công cụ', 'Tool'), 'SynqTag', ('Sửa tên bài, ảnh bìa và lời ngay trong file nhạc.', 'Fix song titles, covers and lyrics right inside the file.'), '/synqtag', ('Xem SynqTag', 'See SynqTag')),
         cell('lens', ('Công cụ', 'Tool'), 'Music Check', ('Xem file nhạc là lossless thật hay MP3 đội lốt.', 'Check if a file is real lossless or a disguised MP3.'), '/music-check', ('Xem Music Check', 'See Music Check')),
@@ -129,8 +148,8 @@ def home():
         <div data-r style="--d:.1s">
           {t('Game samurai xoay quanh đòn gạt. Đọc nhịp kiếm của đối thủ, gạt đúng lúc, rồi kết liễu khi thế địch vỡ. Chơi offline trên iPhone, iPad và Android. 15+ chương, mỗi chương một trùm.',
              'A samurai game built around the parry. Read the other swordsman’s rhythm, deflect on time, finish them when their posture breaks. Plays offline on iPhone, iPad and Android. 15+ chapters, each with its own boss.', 'p')}
-          <div class="btns"><a class="btn accent" href="/kagezan">{t('Trang Kagezan', 'Kagezan page')}{ARROW}</a></div>
-          {t('Sắp ra mắt trên App Store và Google Play', 'Coming soon to the App Store and Google Play', 'p', 'feat-soon')}
+          <div class="btns"><a class="btn accent" href="/kagezan">{t('Trang Kagezan', 'Kagezan page')}{ARROW}</a>{kz_stores}</div>
+          {t(*kz_short, 'p', 'feat-soon')}
         </div>
       </div>
     </div>
@@ -181,9 +200,10 @@ def home():
 
 {footer('light')}
 """
-    return head('SYNQ Studio - Make Every Day More Playful',
-                'SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check.',
-                '/', 'studio') + body + TAIL
+    return head(('SYNQ Studio – Thêm vui mỗi ngày', 'SYNQ Studio - Make Every Day More Playful'),
+                ('SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check.',
+                 'SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check.'),
+                '/', 'studio', lang=lang) + body + TAIL
 
 
 # ------------------------------------------------------------ HELP
@@ -227,7 +247,7 @@ def help_page():
     return head('Help - SYNQ Studio', 'Support, privacy, terms and account deletion for Kagezan, Synq, SynqTag and Music Check, plus how to reach SYNQ Studio.', '/help', 'studio') + body + TAIL
 
 # ------------------------------------------------------------ SYNQ HUB
-def guides_index(gs):
+def guides_index(gs, lang=None):
     rows = ''.join("""<li data-r><a href="%s"><span class="news-date">%s</span><h2>%s</h2>%s%s</a></li>""" % (
         x['href'], t(x['tag_vi'], x['tag_en']), t(x['h_vi'], x['h_en'], 'span'), t(x['p_vi'], x['p_en'], 'p'), ARROW) for x in gs)
     body = f"""{header('light')}
@@ -243,27 +263,27 @@ def guides_index(gs):
 
 {footer('light')}
 """
-    return head('Synq articles & guides - lossless audio, DACs, NAS',
-                'Articles and step-by-step guides for listening to lossless music: formats, DACs, NAS setup, reading a spectrum and more.',
-                '/synq/guides', 'studio news', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg', scripts=('site.js',)) + body + TAIL
+    return head(('Bài viết &amp; hướng dẫn Synq – nhạc lossless, DAC, NAS', 'Synq articles & guides - lossless audio, DACs, NAS'),
+                ('Bài viết và hướng dẫn từng bước để nghe nhạc lossless: định dạng file, chọn DAC, cài NAS, đọc phổ và nhiều nữa.',
+                 'Articles and step-by-step guides for listening to lossless music: formats, DACs, NAS setup, reading a spectrum and more.'),
+                '/synq/guides', 'studio news', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg', scripts=('site.js',), lang=lang) + body + TAIL
 
 if __name__ == '__main__':
     gs = read_guides()
     assert len(gs) >= 19, len(gs)
-    open(os.path.join(PUB, 'index.html'), 'w', encoding='utf-8').write(home())
+    import pages, guides
+    for lang in i18n.LANGS:          # split pages: Vietnamese on the old URL, English under /en (tools/i18n.py)
+        i18n.write(PUB, 'index.html', lang, home(lang))
+        i18n.write(PUB, 'synq/index.html', lang, pages.synq_hub(gs, lang))
+        i18n.write(PUB, 'synqtag.html', lang, pages.synqtag_page(lang))
+        i18n.write(PUB, 'music-check.html', lang, pages.music_check_page(lang))
+        i18n.write(PUB, 'synq/guides.html', lang, guides_index(gs, lang))
     open(os.path.join(PUB, 'help.html'), 'w', encoding='utf-8').write(help_page())
-    import pages
     open(os.path.join(PUB, 'get.html'), 'w', encoding='utf-8').write(pages.get_page())
     open(os.path.join(PUB, 'changelog.html'), 'w', encoding='utf-8').write(pages.changelog_page())
     open(os.path.join(PUB, '404.html'), 'w', encoding='utf-8').write(pages.not_found_page())
-    os.makedirs(os.path.join(PUB, 'synq'), exist_ok=True)
-    open(os.path.join(PUB, 'synq/index.html'), 'w', encoding='utf-8').write(pages.synq_hub(gs))
-    open(os.path.join(PUB, 'synqtag.html'), 'w', encoding='utf-8').write(pages.synqtag_page())
-    open(os.path.join(PUB, 'music-check.html'), 'w', encoding='utf-8').write(pages.music_check_page())
-    open(os.path.join(PUB, 'synq/guides.html'), 'w', encoding='utf-8').write(guides_index(gs))
     import synq_pages
     synq_pages.build(PUB)
-    import guides
     print('guides', guides.build())
     print('built', len(gs), 'guides')
     import seo_build

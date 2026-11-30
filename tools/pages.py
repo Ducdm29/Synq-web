@@ -1,5 +1,5 @@
 """Small standalone pages built on the shared chrome: /get and /changelog."""
-import os, sys
+import os, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from chrome import header, footer
 from build_pages import head, t, ARROW, TAIL, APPSTORE, PLAY
@@ -84,7 +84,7 @@ def _features(d):
     return [(_pair(f['h']), _pair(f['p'])) for f in d['features']]
 
 
-def synqtag_page():
+def synqtag_page(lang=None):
     d = _load('synqtag')
     sub = ('Không lưu riêng trong app, mà sửa thật file nhạc của bạn — để mọi trình nghe nhạc khác đều thấy. Có sửa hàng loạt và tra ảnh bìa, lời bài hát online. Chạy trên máy, không quét thư viện của bạn.',
            'Not saved separately inside the app, but written into your music files themselves — so every other player sees them too. With batch editing and online cover-art and lyrics lookup. Runs on-device and never scans your library.')
@@ -107,26 +107,26 @@ def synqtag_page():
 """ % (ST_IOS, ST_PLAY)
     stores = store_buttons(ST_IOS, ST_PLAY)
     dl = '<p class="sec-sub" style="margin:0 0 14px">%s</p>' % t(*_pair(d['dl']))
-    page = product_page('synqtag', d['title'], d['desc'], 'synqtag', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag',
+    page = product_page('synqtag', (d['title'], 'SynqTag – Edit song details, written straight into the file'), (d['desc'], seo.PRODUCT_DESC['/synqtag']), 'synqtag', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / SynqTag',
                         _pair(d['h1']), sub, stores, '<img class="appicon" src="/store/synqtag_icon.png" width="300" height="300" alt="SynqTag" decoding="async" fetchpriority="high" />',
                         features=_features(d), sections=sections, shape=('tag', 1.45),
-                        ld=[seo.software_app('/synqtag', 'SynqTag', seo.PRODUCT_DESC['/synqtag'], 'MultimediaApplication', [ST_IOS, ST_PLAY], '/store/synqtag_icon.png')],
+                        ld=[seo.software_app('/synqtag', 'SynqTag', html.unescape(d['desc']) if lang == 'vi' else seo.PRODUCT_DESC['/synqtag'], 'MultimediaApplication', [ST_IOS, ST_PLAY], '/store/synqtag_icon.png', lang)], lang=lang,
                         cta=dict(h2=('Sửa tag cho gọn.', 'Tidy up your tags.'), buttons=stores,
                                  sub=('Tải miễn phí, thử với một file trước.', 'Free to download. Try it on one file first.'),
                                  links='<p class="sec-sub"><a href="/synqtag-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
     return page.replace('<script src="/chrome.js" defer>', redirect + '<script src="/chrome.js" defer>', 1)
 
 
-def music_check_page():
+def music_check_page(lang=None):
     d = _load('music-check')
     sub = ('Music Check phân tích file nhạc trên máy bạn và nói thật: lossless xịn, hay chỉ là đồ up-scale từ MP3. Kèm một player nghe nhạc local đơn giản.',
            'Music Check analyses the files on your device and tells you the truth: genuine lossless, or just an upscale from MP3. Plus a simple local music player.')
     stores = store_buttons(MC_IOS, MC_PLAY, ids=('mc-appstore', 'mc-playstore'))
     note = '<p class="sec-sub" id="mc-redirect" aria-live="polite" style="min-height:1.2em;margin-top:16px"></p>'
-    page = product_page('music-check', d['title'], d['desc'], 'music-check', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / Music Check',
+    page = product_page('music-check', (d['title'], 'Music Check – Is your music really lossless?'), (d['desc'], seo.PRODUCT_DESC['/music-check']), 'music-check', '<a href="/">SYNQ Studio</a> / <a href="/synq">Synq</a> / Music Check',
                         _pair(d['h1']), sub, stores, '<img src="/img/musiccheck-phone.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" />',
                         features=_features(d), hero_note=note, shape=('lens', 1.2),
-                        ld=[seo.software_app('/music-check', 'Music Check', seo.PRODUCT_DESC['/music-check'], 'MultimediaApplication', [MC_IOS, MC_PLAY], '/store/musiccheck_icon.png')],
+                        ld=[seo.software_app('/music-check', 'Music Check', html.unescape(d['desc']) if lang == 'vi' else seo.PRODUCT_DESC['/music-check'], 'MultimediaApplication', [MC_IOS, MC_PLAY], '/store/musiccheck_icon.png', lang)], lang=lang,
                         cta=dict(h2=('Kiểm tra thử một bài.', 'Check one file.'), buttons=stores,
                                  sub=('Tải miễn phí, không cần tài khoản.', 'Free to download, no account needed.'),
                                  links='<p class="sec-sub"><a href="/music-check-privacy">%s</a> · <a href="/support">%s</a></p>' % (t('Quyền riêng tư', 'Privacy'), t('Hỗ trợ', 'Support'))))
@@ -152,7 +152,7 @@ def music_check_page():
     return page.replace('<script defer src="/_vercel', script + '<script defer src="/_vercel', 1)
 
 
-def synq_hub(gs):
+def synq_hub(gs, lang=None):
     from build_pages import APPSTORE, PLAY
     rows = [
         (False, ('Chỉnh theo tai nghe của bạn', 'Tuned to your headphones'),
@@ -181,14 +181,16 @@ def synq_hub(gs):
         t('Thêm từ Synq', 'More from Synq'), t('Có gì mới', 'What is new'), t('Nhật ký cập nhật của Synq.', 'Release notes for Synq.', 'span'),
         t('Sửa thẻ nhạc ngay trong file.', 'Edit song tags inside the file.', 'span'), t('Xem file có phải lossless thật.', 'Check if a file is real lossless.', 'span'))
     stores = store_buttons(APPSTORE, PLAY)
-    return product_page('synq', 'Synq - Lossless music player, tuned to your headphones', 'Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android. Plus articles and guides on lossless music.',
+    return product_page('synq', ('Synq – App nghe nhạc lossless, chỉnh theo tai nghe của bạn', 'Synq - Lossless music player, tuned to your headphones'),
+                        ('Synq là app nghe nhạc phát lossless đúng như file gốc, có AutoEQ cho hơn 6.000 tai nghe, lời bài hát đồng bộ và thư viện gọn gàng. iOS và Android. Kèm bài viết về nhạc lossless.',
+                         'Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android. Plus articles and guides on lossless music.'),
                         'synq', '<a href="/">SYNQ Studio</a> / Synq',
                         ('Synq: nhạc lossless, chỉnh theo tai bạn.', 'Synq: lossless music, tuned to you.'),
                         ('Synq là app nghe nhạc phát lossless đúng như file gốc. Có AutoEQ cho hơn 6.000 tai nghe, lời đồng bộ theo bài và thư viện gọn gàng.',
                          'Synq is a music player that plays lossless exactly as the file is. It has AutoEQ for 6,000+ headphones, synced lyrics and a tidy library.'),
                         stores, '<img src="/img/synq-phone-1.webp" width="520" height="1128" alt="" decoding="async" fetchpriority="high" /><img src="/img/synq-phone-3.webp" width="520" height="1128" alt="" decoding="async" />',
                         rows=rows, sections=guides + more, shape=('note', 1.3, .58),
-                        ld=[seo.software_app('/synq', 'Synq', seo.PRODUCT_DESC['/synq'], 'MultimediaApplication', [APPSTORE, PLAY], '/logo-mark.svg')],
+                        ld=[seo.software_app('/synq', 'Synq', seo.PRODUCT_DESC_VI['/synq'] if lang == 'vi' else seo.PRODUCT_DESC['/synq'], 'MultimediaApplication', [APPSTORE, PLAY], '/logo-mark.svg', lang)], lang=lang,
                         cta=dict(h2=('Thử nghe xem.', 'Give it a listen.'), buttons=stores,
                                  sub=('Tải miễn phí. Nghe nhạc có sẵn trong máy thì không cần tài khoản.', 'Free to download. Playing your own files needs no account.'),
                                  links='<p class="sec-sub"><a href="/support">%s</a> · <a href="/privacy">%s</a></p>' % (t('Hỗ trợ', 'Support'), t('Quyền riêng tư', 'Privacy'))))

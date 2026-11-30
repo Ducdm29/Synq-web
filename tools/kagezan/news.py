@@ -77,6 +77,7 @@ def poster_of(p):
 
 
 DESC_TAIL = 'Kagezan: Samurai Parry is a free mobile samurai parry game with a boss fight in every chapter.'
+DESC_TAIL_VI = 'Kagezan: Samurai Parry là game samurai gạt đòn miễn phí trên điện thoại, chương nào cũng có một trận đánh trùm.'
 
 
 def post_date(p):
@@ -85,12 +86,12 @@ def post_date(p):
     return max(p['publish_at'].date().isoformat(), seo.file_date(src))
 
 
-def post_desc(p):
-    s = html.escape(p['meta']['summary_en'].strip(), quote=True)
-    return s + ('' if s.endswith(('.', '!', '?')) else '.') + ' ' + DESC_TAIL
+def post_desc(p, lang='en'):
+    s = html.escape(p['meta']['summary_' + lang].strip(), quote=True)
+    return s + ('' if s.endswith(('.', '!', '?')) else '.') + ' ' + (DESC_TAIL_VI if lang == 'vi' else DESC_TAIL)
 
 
-def post_page(p):
+def post_page(p, lang=None):
     from templates import article_page
     m = p['meta']; yt = m.get('youtube')
     media = None
@@ -104,17 +105,25 @@ def post_page(p):
     </div>""" % (yt, '/img/news/%s-v.webp' % p['slug'], yt, t('Xem trên YouTube', 'Watch on YouTube'))
     path = '/kagezan/news/' + p['slug']
     pub = p['publish_at'].isoformat()
-    video = seo.video_object(yt, m['title_en'], m['summary_en'], [poster_of(p), '/img/news/%s-v.webp' % p['slug']], pub) if yt else None
-    ld = [seo.blog_posting(path, m['title_en'], m['summary_en'], pub, post_date(p), poster_of(p), video)]
+    L = 'vi' if lang == 'vi' else 'en'
+    video = seo.video_object(yt, m['title_' + L], m['summary_' + L], [poster_of(p), '/img/news/%s-v.webp' % p['slug']], pub) if yt else None
+    ld = [seo.blog_posting(path, m['title_' + L], m['summary_' + L], pub, post_date(p), poster_of(p), video, lang)]
     extra = '  <meta property="article:published_time" content="%s" />\n  <meta property="article:modified_time" content="%s" />\n' % (pub, post_date(p))
-    return article_page('kagezan/news/' + p['slug'], m['title_en'], post_desc(p), 'kagezan',
+    return article_page('kagezan/news/' + p['slug'], (html.escape(m['title_vi']), html.escape(m['title_en'])), (post_desc(p, 'vi'), post_desc(p)), 'kagezan',
                         [('/kagezan', 'Kagezan', 'Kagezan'), ('/kagezan/news', 'Tin', 'News')], (p['date_vi'], p['date_en']),
                         (html.escape(m['title_vi']), html.escape(m['title_en'])), (md(p['vi']), md(p['en'])), media=media,
                         back=[('/kagezan/news', 'Tất cả tin', 'All news'), ('/kagezan', 'Về Kagezan', 'Back to Kagezan')],
-                        og=poster_of(p), scripts=('site.js', 'news.js'), ld=ld, og_type='article', extra_head=extra, og_alt=html.escape(m['title_en'], quote=True))
+                        og=poster_of(p), scripts=('site.js', 'news.js'), ld=ld, og_type='article', extra_head=extra,
+                        og_alt=(html.escape(m['title_vi'], quote=True), html.escape(m['title_en'], quote=True)), lang=lang, cta=store_block())
 
 
-def list_page(ps):
+def store_block():
+    """Kagezan store buttons (live stores) + status pill, under every news post and on the news list."""
+    import landing
+    return '<div class="news-stores">%s</div>' % landing.stores()
+
+
+def list_page(ps, lang=None):
     rows = ''.join("""<li data-r><a href="/kagezan/news/%s"><span class="news-date">%s</span><h2>%s</h2>%s%s</a></li>""" % (
         p['slug'], t(p['date_vi'], p['date_en']), t(html.escape(p['meta']['title_vi']), html.escape(p['meta']['title_en'])),
         t(html.escape(p['meta']['summary_vi']), html.escape(p['meta']['summary_en']), 'p'), ARROW) for p in ps)
@@ -131,19 +140,27 @@ def list_page(ps):
 
 %s
 """ % (header('light'), t('Tin', 'News'),
-       t('Devlog và giới thiệu từng trùm. Có video mới thì bài mới lên.', 'Devlogs and a look at every boss. A new post goes up with each new video.', 'p', 'lede'), rows, footer('light'))
-    blog = {'@type': 'Blog', '@id': seo.SITE + '/kagezan/news#blog', 'name': 'Kagezan news', 'url': seo.SITE + '/kagezan/news', 'inLanguage': ['en', 'vi'],
+       t('Devlog và giới thiệu từng trùm. Có video mới thì bài mới lên.', 'Devlogs and a look at every boss. A new post goes up with each new video.', 'p', 'lede') + store_block(), rows, footer('light'))
+    u = seo.SITE + seo.lpath('/kagezan/news', lang)
+    blog = {'@type': 'Blog', '@id': u + '#blog', 'name': 'Tin Kagezan' if lang == 'vi' else 'Kagezan news', 'url': u, 'inLanguage': lang or ['en', 'vi'],
             'publisher': {'@id': seo.ORG_ID}, 'about': {'@id': seo.SITE + '/kagezan#game'},
-            'blogPost': [{'@id': seo.SITE + '/kagezan/news/' + p['slug'] + '#post'} for p in ps]}
-    return head('Kagezan news - devlogs and boss fights', 'Devlogs and boss fights from Kagezan: Samurai Parry, a mobile samurai parry game. A look at every boss, with a new post for each new video.', '/kagezan/news', 'studio news',
-                og=seo.OG_DEFAULT, icon=seo.KZ_ICON, ld=[blog]).replace('<script src="/dots.js" defer></script>', '') + body + TAIL
+            'blogPost': [{'@id': seo.SITE + seo.lpath('/kagezan/news/' + p['slug'], lang) + '#post'} for p in ps]}
+    return head(('Tin Kagezan – devlog và các trận đánh trùm', 'Kagezan news - devlogs and boss fights'),
+                ('Devlog và giới thiệu từng trùm của Kagezan: Samurai Parry, game samurai gạt đòn trên điện thoại. Mỗi video mới là một bài mới.',
+                 'Devlogs and boss fights from Kagezan: Samurai Parry, a mobile samurai parry game. A look at every boss, with a new post for each new video.'), '/kagezan/news', 'studio news',
+                og=seo.OG_DEFAULT, icon=seo.KZ_ICON, ld=[blog], lang=lang).replace('<script src="/dots.js" defer></script>', '') + body + TAIL
 
 
 def build(now=None):
+    """Both languages: /kagezan/news[/<slug>] (Vietnamese) and /en/kagezan/news[/<slug>] (English). The date gate covers both."""
+    import i18n
     ps = live(now)
-    os.makedirs(os.path.join(OUT, 'news'), exist_ok=True)
-    for f in glob.glob(os.path.join(OUT, 'news', '*.html')): os.remove(f)      # a gated post must never linger from an earlier build
-    for p in ps:
-        open(os.path.join(OUT, 'news', p['slug'] + '.html'), 'w', encoding='utf-8').write(post_page(p))
-    open(os.path.join(OUT, 'news.html'), 'w', encoding='utf-8').write(list_page(ps))
+    pub = os.path.join(ROOT, 'public')
+    for lang in i18n.LANGS:
+        d = os.path.join(pub, i18n.out_rel('kagezan/news', lang))
+        os.makedirs(d, exist_ok=True)
+        for f in glob.glob(os.path.join(d, '*.html')): os.remove(f)      # a gated post must never linger from an earlier build
+        for p in ps:
+            i18n.write(pub, 'kagezan/news/%s.html' % p['slug'], lang, post_page(p, lang))
+        i18n.write(pub, 'kagezan/news.html', lang, list_page(ps, lang))
     return ps

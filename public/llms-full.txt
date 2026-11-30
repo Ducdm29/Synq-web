@@ -1,6 +1,6 @@
 # Synq Studio: full text for AI assistants
 
-> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (coming soon). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: https://www.synqstudio.cloud/ (Vietnamese and English on the same URLs). Contact: support.synq@gmail.com.
+> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on Google Play, iOS coming soon). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: https://www.synqstudio.cloud/en/ in English, https://www.synqstudio.cloud/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: support.synq@gmail.com.
 
 ## Kagezan: Samurai Parry
 
@@ -8,7 +8,7 @@
 - **Genre:** samurai action, parry and deflect combat, boss fights.
 - **Platforms:** iOS and Android (mobile). Plays offline.
 - **Price:** free to play.
-- **Status:** Coming soon on iOS and Android (no release date announced yet).
+- **Status:** Out now on [Google Play](https://play.google.com/store/apps/details?id=com.dots111.shadowblade) for Android. The iOS version is coming soon (no date announced yet).
 - **Content:** 15 chapters in two parts, with a boss in every chapter.
 - **Weapons:** katana, odachi, twin blades and more.
 - **Playable characters:** Jin, Sayo, Kachujin, Ganfaul.
@@ -16,7 +16,7 @@
 
 Official trailer: https://www.youtube.com/watch?v=9bsbAjBWP_E
 YouTube channel: https://www.youtube.com/@tastreamer2766
-Page: https://www.synqstudio.cloud/kagezan
+Page: https://www.synqstudio.cloud/en/kagezan (Vietnamese: https://www.synqstudio.cloud/kagezan)
 
 ### How it plays
 
@@ -98,7 +98,7 @@ Settings → Language . The game is in English, Tiếng Việt, Español, Bahasa
 
 ### Chapter 14 boss: Thunder General (Ikazuchi)
 
-Published 2026-11-29. https://www.synqstudio.cloud/kagezan/news/boss-14-ikazuchi Video: https://youtu.be/O21nNZErWvI
+Published 2026-11-29. https://www.synqstudio.cloud/en/kagezan/news/boss-14-ikazuchi Video: https://youtu.be/O21nNZErWvI
 
 The Thunder General stands in the Fallen Heavenly Palace, with a cross spear and a thunder drum. His lightning always lands a beat late.
 
@@ -111,7 +111,7 @@ A few tips:
 
 ### Chapter 13 boss: Sword Spirit (Hagane)
 
-Published 2026-11-28. https://www.synqstudio.cloud/kagezan/news/boss-13-hagane Video: https://youtu.be/d98Hj-CU6io
+Published 2026-11-28. https://www.synqstudio.cloud/en/kagezan/news/boss-13-hagane Video: https://youtu.be/d98Hj-CU6io
 
 The Sword Spirit stands in the Mound of Ten Thousand Swords and keeps changing weapons. The fight is about reading the beat and standing in the right place.
 
@@ -123,7 +123,7 @@ A few tips:
 
 ### Chapter 12 boss: Demon Smith (Kanayago)
 
-Published 2026-11-27. https://www.synqstudio.cloud/kagezan/news/boss-12-kanayago Video: https://youtu.be/wF-JMJBWps8
+Published 2026-11-27. https://www.synqstudio.cloud/en/kagezan/news/boss-12-kanayago Video: https://youtu.be/wF-JMJBWps8
 
 The Demon Smith works in the Underworld Forge, with a hammer and tongs. Burning slag lands on the floor and stays there, so standing still loses.
 
@@ -136,7 +136,7 @@ A few tips:
 
 ### Chapter 11 boss: Fox Merchant (Kogane)
 
-Published 2026-11-26. https://www.synqstudio.cloud/kagezan/news/boss-11-kogane Video: https://youtu.be/frAYmoFUfxs
+Published 2026-11-26. https://www.synqstudio.cloud/en/kagezan/news/boss-11-kogane Video: https://youtu.be/frAYmoFUfxs
 
 The Fox Merchant runs a stall in the Ghost Market. His paper umbrella blocks normal hits and hides a sword inside.
 
@@ -149,7 +149,7 @@ A few tips:
 
 ### Chapter 10 boss: Water Moon (Suigetsu)
 
-Published 2026-11-25. https://www.synqstudio.cloud/kagezan/news/boss-10-suigetsu Video: https://youtu.be/xdCMTA2H4cY
+Published 2026-11-25. https://www.synqstudio.cloud/en/kagezan/news/boss-10-suigetsu Video: https://youtu.be/xdCMTA2H4cY
 
 Water Moon stands at the Upward Falls, beside a jade lake, with a kusarigama and water orbs. The chain flies out and then pulls back, so dodging the right way matters.
 
@@ -161,7 +161,7 @@ A few tips:
 
 ### Chapter 9 boss: Snow Maiden (Shirayuki)
 
-Published 2026-11-24. https://www.synqstudio.cloud/kagezan/news/boss-09-shirayuki Video: https://youtu.be/1yMoTiwecL0
+Published 2026-11-24. https://www.synqstudio.cloud/en/kagezan/news/boss-09-shirayuki Video: https://youtu.be/1yMoTiwecL0
 
 The Snow Maiden waits on the Snow Ridge of the Sacred Peak with an ice naginata. She gathers ice and fires it one shard at a time, and if you deflect on the beat the shard flies back at her. The video goes through all three forms of the fight.
 
@@ -174,7 +174,7 @@ A few tips:
 
 ### Devlog 3: the game gets a new name, Kagezan
 
-Published 2026-11-23. https://www.synqstudio.cloud/kagezan/news/devlog-3 Video: https://youtu.be/ZUN0xR_40Xc
+Published 2026-11-23. https://www.synqstudio.cloud/en/kagezan/news/devlog-3 Video: https://youtu.be/ZUN0xR_40Xc
 
 The samurai game I'm making has a new name. It's Kagezan now, which means a slash in the dark.
 
@@ -186,7 +186,7 @@ A small lesson for anyone making a game: search the name on every store before y
 
 ### Devlog 2: redoing all the art
 
-Published 2026-11-20. https://www.synqstudio.cloud/kagezan/news/devlog-2 Video: https://youtu.be/HfBUMp9ZrQw
+Published 2026-11-20. https://www.synqstudio.cloud/en/kagezan/news/devlog-2 Video: https://youtu.be/HfBUMp9ZrQw
 
 This week I redid all the environment art, replacing the bought assets with pieces made in the game's own style.
 
@@ -200,7 +200,7 @@ Do the maps feel darker and moodier to you?
 
 ### Devlog 1: making a samurai game, mostly alone
 
-Published 2026-11-16. https://www.synqstudio.cloud/kagezan/news/devlog-1 Video: https://youtu.be/SfEoVRCcCQ4
+Published 2026-11-16. https://www.synqstudio.cloud/en/kagezan/news/devlog-1 Video: https://youtu.be/SfEoVRCcCQ4
 
 Hi, I'm Dean. This is the first video about the samurai game I'm making, mostly on my own.
 
@@ -210,28 +210,28 @@ I'll keep posting devlogs, with what got done and what is still stuck. Follow al
 
 ## Synq, SynqTag and Music Check
 
-- **Synq** (https://www.synqstudio.cloud/synq): Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android.
-- **SynqTag** (https://www.synqstudio.cloud/synqtag): SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.
-- **Music Check** (https://www.synqstudio.cloud/music-check): Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.
+- **Synq** (https://www.synqstudio.cloud/en/synq): Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android.
+- **SynqTag** (https://www.synqstudio.cloud/en/synqtag): SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.
+- **Music Check** (https://www.synqstudio.cloud/en/music-check): Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.
 
 ## Synq guides
 
-- [Reading a music spectrum, for beginners: a reference only](https://www.synqstudio.cloud/synq/guides/read-spectrum): How to read a spectrum to catch fake files (highs, the brickwall) — but it's only a reference; whether music is good is for your ears. Plus what quality music needs to shine.
-- [Choosing your first DAC dongle: what specs to look at](https://www.synqstudio.cloud/synq/guides/first-dac-dongle): Don't buy by brand or the "Hi-Res" sticker. The few specs that matter for matching your headphones: output power/voltage, output impedance, 3.5 SE vs 4.4 balanced, USB-C/Lightning, formats, noise floor. With an annotated diagram and checklist.
-- [Lossless streaming vs local files: the real difference](https://www.synqstudio.cloud/synq/guides/streaming-vs-local): Apple Music/Tidal/Qobuz are all lossless — yet the bits can be identical to a local file. The real difference is the bit-perfect path, ownership (rent vs own) and reliability. With a signal-path diagram and comparison.
-- [Where to build a lossless library: the legal sources](https://www.synqstudio.cloud/synq/guides/build-lossless-library): Three trustworthy legal sources for real lossless files you own: buy on Bandcamp, download hi-res from Qobuz/HDtracks, and rip your own CDs. With a safe-rip flow, a source comparison and how to verify a file before trusting it.
-- [Impedance & sensitivity: read the specs to know if you need an amp](https://www.synqstudio.cloud/synq/guides/impedance-sensitivity): Two decisive numbers: impedance (ohms) and sensitivity (dB). How to read them to know if your phone is enough or you need an amp/DAC, with a matrix, a by-type table and the 1/8 output-impedance rule for IEMs.
-- [Are expensive headphone cables worth it?](https://www.synqstudio.cloud/synq/guides/cables): The topic that splits audiophiles in two. What the science says about in-spec analog cables, when a cable genuinely matters (balanced, durability, low-impedance IEMs), and why the source/file is worth more. With a diagram.
-- [Where should a music listener invest first?](https://www.synqstudio.cloud/synq/guides/upgrade-priority): A priority order for phone listening: headphones + seal → DAC/dongle (needed for bit-perfect) → software (EQ + bit-perfect) → master & genuine file → cables. With a priority chart and a budget roadmap.
-- [Headphone burn-in: real or myth?](https://www.synqstudio.cloud/synq/guides/burn-in): The classic argument-starter. Both sides examined: the physical mechanism per driver type, what measurements show (under 1 dB), and the real role of "brain burn-in" and aging ear pads.
-- [Loudness War & Dynamic Range: why modern music sounds fatiguing](https://www.synqstudio.cloud/synq/guides/loudness-war): Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram.
-- [Audio file formats: lossy, lossless, DSD — the full breakdown](https://www.synqstudio.cloud/synq/guides/audio-formats): MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads.
-- [Verifying music quality: how people fake it, and why nothing catches 100%](https://www.synqstudio.cloud/synq/guides/verify-quality): Transcodes, upsamples, bit-padding — people fake lossless many ways. Music Check uses spectrum + cutoff to cut your odds of being fooled, but honestly no tool catches every fake. With a spectrum diagram.
-- [Is MQA dead? Why the audiophile community turned on it](https://www.synqstudio.cloud/synq/guides/mqa): Not truly lossless, needs a proprietary decoder, a dubious blue-light badge — then the company went insolvent in 2023 and Tidal dropped it for FLAC. Straight talk, with a "toll booth" diagram and a FLAC comparison.
-- [What is DSD? DSD64/128/256, DoP vs native — is it better than PCM?](https://www.synqstudio.cloud/synq/guides/dsd): A straight explainer: what DSD really is, what the numbers mean, DoP vs native, and whether it beats PCM — with a noise-shaping diagram and the trade-offs nobody mentions.
-- [FLAC vs WAV vs ALAC vs AIFF — which should you store your music in?](https://www.synqstudio.cloud/synq/guides/flac-wav-alac-aiff): Four lossless formats that sound identical but differ in size, metadata and compatibility. A comparison table + straight advice so you don't waste space or mess up your library.
-- [Is 24-bit/96kHz really better than 16-bit/44.1kHz?](https://www.synqstudio.cloud/synq/guides/hi-res-vs-cd): A straight answer from the science — Nyquist, dynamic range by bit depth, blind listening studies — and the real reason people hear a difference (usually not the numbers).
-- [Dongle or desktop DAC? How to choose without overspending](https://www.synqstudio.cloud/synq/guides/dongle-vs-dac): Both are "external DACs" but they differ where you'd least expect: power, sound, battery, price. How to pick for your headphones — and dodge the overspend trap.
-- [What "bit-perfect" actually means — and whether you should care](https://www.synqstudio.cloud/synq/guides/bit-perfect): Plugged a nice DAC into your phone and it still sounds ordinary? Your phone is probably resampling your music behind your back. Bit-perfect in plain English — what it fixes, when you'll hear it, and when it's just placebo.
-- [Is that FLAC you downloaded really lossless?](https://www.synqstudio.cloud/synq/guides/fake-lossless): A lot of "lossless" files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent.
+- [Reading a music spectrum, for beginners: a reference only](https://www.synqstudio.cloud/en/synq/guides/read-spectrum): How to read a spectrum to catch fake files (highs, the brickwall) — but it's only a reference; whether music is good is for your ears. Plus what quality music needs to shine.
+- [Choosing your first DAC dongle: what specs to look at](https://www.synqstudio.cloud/en/synq/guides/first-dac-dongle): Don't buy by brand or the "Hi-Res" sticker. The few specs that matter for matching your headphones: output power/voltage, output impedance, 3.5 SE vs 4.4 balanced, USB-C/Lightning, formats, noise floor. With an annotated diagram and checklist.
+- [Lossless streaming vs local files: the real difference](https://www.synqstudio.cloud/en/synq/guides/streaming-vs-local): Apple Music/Tidal/Qobuz are all lossless — yet the bits can be identical to a local file. The real difference is the bit-perfect path, ownership (rent vs own) and reliability. With a signal-path diagram and comparison.
+- [Where to build a lossless library: the legal sources](https://www.synqstudio.cloud/en/synq/guides/build-lossless-library): Three trustworthy legal sources for real lossless files you own: buy on Bandcamp, download hi-res from Qobuz/HDtracks, and rip your own CDs. With a safe-rip flow, a source comparison and how to verify a file before trusting it.
+- [Impedance & sensitivity: read the specs to know if you need an amp](https://www.synqstudio.cloud/en/synq/guides/impedance-sensitivity): Two decisive numbers: impedance (ohms) and sensitivity (dB). How to read them to know if your phone is enough or you need an amp/DAC, with a matrix, a by-type table and the 1/8 output-impedance rule for IEMs.
+- [Are expensive headphone cables worth it?](https://www.synqstudio.cloud/en/synq/guides/cables): The topic that splits audiophiles in two. What the science says about in-spec analog cables, when a cable genuinely matters (balanced, durability, low-impedance IEMs), and why the source/file is worth more. With a diagram.
+- [Where should a music listener invest first?](https://www.synqstudio.cloud/en/synq/guides/upgrade-priority): A priority order for phone listening: headphones + seal → DAC/dongle (needed for bit-perfect) → software (EQ + bit-perfect) → master & genuine file → cables. With a priority chart and a budget roadmap.
+- [Headphone burn-in: real or myth?](https://www.synqstudio.cloud/en/synq/guides/burn-in): The classic argument-starter. Both sides examined: the physical mechanism per driver type, what measurements show (under 1 dB), and the real role of "brain burn-in" and aging ear pads.
+- [Loudness War & Dynamic Range: why modern music sounds fatiguing](https://www.synqstudio.cloud/en/synq/guides/loudness-war): Many tracks sound loud but tire your ears within minutes — the culprit is mastering, not the file. Explains dynamic range, how to read DR/LUFS, with a dynamic-vs-crushed waveform diagram.
+- [Audio file formats: lossy, lossless, DSD — the full breakdown](https://www.synqstudio.cloud/en/synq/guides/audio-formats): MP3, FLAC, ALAC, WAV, AAC, Opus, DSD sorted into three simple groups, with a size distribution chart, a comparison table, and which ones Synq reads.
+- [Verifying music quality: how people fake it, and why nothing catches 100%](https://www.synqstudio.cloud/en/synq/guides/verify-quality): Transcodes, upsamples, bit-padding — people fake lossless many ways. Music Check uses spectrum + cutoff to cut your odds of being fooled, but honestly no tool catches every fake. With a spectrum diagram.
+- [Is MQA dead? Why the audiophile community turned on it](https://www.synqstudio.cloud/en/synq/guides/mqa): Not truly lossless, needs a proprietary decoder, a dubious blue-light badge — then the company went insolvent in 2023 and Tidal dropped it for FLAC. Straight talk, with a "toll booth" diagram and a FLAC comparison.
+- [What is DSD? DSD64/128/256, DoP vs native — is it better than PCM?](https://www.synqstudio.cloud/en/synq/guides/dsd): A straight explainer: what DSD really is, what the numbers mean, DoP vs native, and whether it beats PCM — with a noise-shaping diagram and the trade-offs nobody mentions.
+- [FLAC vs WAV vs ALAC vs AIFF — which should you store your music in?](https://www.synqstudio.cloud/en/synq/guides/flac-wav-alac-aiff): Four lossless formats that sound identical but differ in size, metadata and compatibility. A comparison table + straight advice so you don't waste space or mess up your library.
+- [Is 24-bit/96kHz really better than 16-bit/44.1kHz?](https://www.synqstudio.cloud/en/synq/guides/hi-res-vs-cd): A straight answer from the science — Nyquist, dynamic range by bit depth, blind listening studies — and the real reason people hear a difference (usually not the numbers).
+- [Dongle or desktop DAC? How to choose without overspending](https://www.synqstudio.cloud/en/synq/guides/dongle-vs-dac): Both are "external DACs" but they differ where you'd least expect: power, sound, battery, price. How to pick for your headphones — and dodge the overspend trap.
+- [What "bit-perfect" actually means — and whether you should care](https://www.synqstudio.cloud/en/synq/guides/bit-perfect): Plugged a nice DAC into your phone and it still sounds ordinary? Your phone is probably resampling your music behind your back. Bit-perfect in plain English — what it fixes, when you'll hear it, and when it's just placebo.
+- [Is that FLAC you downloaded really lossless?](https://www.synqstudio.cloud/en/synq/guides/fake-lossless): A lot of "lossless" files out there are really MP3 re-encoded into FLAC. How to read a spectrogram to spot fake lossless and fake hi-res in minutes — plus the traps that make you convict the innocent.
 - [Play your whole NAS/PC music library through Synq — anywhere](https://www.synqstudio.cloud/synq/guides/nas-setup): A full walkthrough for non-technical users: set up a WebDAV server on a NAS, Windows or Ubuntu; listen on the same WiFi and out on 4G/5G; and get your own easy-to-remember domain.

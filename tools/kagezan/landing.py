@@ -111,14 +111,18 @@ def boss_gallery():
     return cards
 
 
+def status_pill():
+    """the availability pill, e.g. "Đã có trên Google Play · iOS sắp có" (seo.store_status words every state)"""
+    return '<span class="pill">%s</span>' % t(seo.store_status(APP_STORE, PLAY, 'vi'), seo.store_status(APP_STORE, PLAY, 'en'))
+
+
 def stores():
-    """Store badges once the links exist, otherwise the Coming soon pill."""
-    if APP_STORE or PLAY:
-        out = ""
-        if APP_STORE: out += '<a class="btn" href="%s" target="_blank" rel="noopener">App Store</a>' % APP_STORE
-        if PLAY: out += '<a class="btn ghost" href="%s" target="_blank" rel="noopener">Google Play</a>' % PLAY
-        return '<div class="kz-stores">%s</div>' % out
-    return '<span class="pill">%s</span>' % t("Sắp ra mắt trên iOS &amp; Android", "Coming soon on iOS &amp; Android")
+    """Store buttons for the stores that are live, plus the status pill while one platform is still coming."""
+    from templates import store_buttons
+    btns = store_buttons(APP_STORE or None, PLAY or None)
+    pill = '' if (APP_STORE and PLAY) else status_pill()
+    if not btns: return pill
+    return '<div class="kz-stores">%s%s</div>' % (btns, pill)
 
 
 def clip(name, alt):
@@ -138,7 +142,7 @@ GLANCE = [
     ("Thể loại", "Genre", "Hành động samurai: đối kháng gạt đòn, đánh trùm.", "Samurai action: parry and deflect combat, boss fights."),
     ("Nền tảng", "Platforms", "iOS và Android, chơi trên điện thoại, chơi được offline.", "iOS and Android, on your phone, plays offline."),
     ("Giá", "Price", "Miễn phí.", "Free to play."),
-    ("Trạng thái", "Status", "Sắp ra mắt trên iOS &amp; Android.", "Coming soon on iOS &amp; Android."),
+    ("Trạng thái", "Status", seo.store_status(APP_STORE, PLAY, "vi", "sentence"), seo.store_status(APP_STORE, PLAY, "en", "sentence")),
     ("Nội dung", "Content", "15 chương chia hai phần, mỗi chương một trùm.", "15 chapters in two parts, a boss in every chapter."),
     ("Cơ chế chính", "Core mechanic", "Gạt đúng lúc để không bị trúng đòn và làm vỡ thế của địch, rồi kết liễu.", "Deflect on time to take no hit and break the enemy's posture, then finish them."),
     ("Vũ khí", "Weapons", "Katana, odachi, song đao và còn nhiều nữa.", "Katana, odachi, twin blades and more."),
@@ -147,14 +151,23 @@ GLANCE = [
 ]
 
 
-TITLE = "Kagezan: Samurai Parry – mobile samurai action game (iOS &amp; Android)"
-DESC = ("Kagezan is a free-to-play mobile samurai action game built on the parry. Deflect, break posture, finish: "
-        "15 chapters, a boss fight in each. Coming soon on iOS &amp; Android.")
+# (vi, en): /kagezan is Vietnamese, /en/kagezan English (tools/i18n.py). Each written natively, not translated word for word.
+TITLE = ("Kagezan: Samurai Parry – game hành động samurai gạt đỡ trên điện thoại (iOS &amp; Android)",
+         "Kagezan: Samurai Parry – mobile samurai action game (iOS &amp; Android)")
+DESC = ("Kagezan là game hành động samurai miễn phí trên điện thoại, xoay quanh đòn gạt. Gạt đúng lúc, phá thế, kết liễu: "
+        "15 chương, chương nào cũng có một trận đánh trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
+        "Kagezan is a free-to-play mobile samurai action game built on the parry. Deflect, break posture, finish: "
+        "15 chapters, a boss fight in each. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"))
+OG_ALT = ("Kagezan: Samurai Parry, game samurai gạt đòn trên điện thoại", "Kagezan: Samurai Parry, a mobile samurai parry game")
 
 
-def page_node():
-    return {"@type": "WebPage", "@id": seo.SITE + "/kagezan#page", "url": seo.SITE + "/kagezan", "name": "Kagezan: Samurai Parry - mobile samurai action game (iOS & Android)",
-            "isPartOf": {"@id": seo.WEBSITE_ID}, "about": {"@id": seo.SITE + "/kagezan#game"}, "inLanguage": ["en", "vi"],
+def page_node(lang=None):
+    import html as _h
+    L = lang or "en"
+    url = seo.SITE + seo.lpath("/kagezan", lang)
+    return {"@type": "WebPage", "@id": url + "#page", "url": url, "name": _h.unescape(TITLE[0] if L == "vi" else TITLE[1]),
+            "description": _h.unescape(DESC[0] if L == "vi" else DESC[1]),
+            "isPartOf": {"@id": seo.WEBSITE_ID}, "about": {"@id": seo.SITE + "/kagezan#game"}, "inLanguage": lang or ["en", "vi"],
             "primaryImageOfPage": {"@type": "ImageObject", "url": seo.SITE + seo.OG_DEFAULT}}
 
 
@@ -166,12 +179,12 @@ def glance():
     <dl class="kz-facts">%s</dl>
   </section>""" % (
         t("Kagezan trong một cái nhìn", "Kagezan at a glance"),
-        t("Kagezan: Samurai Parry là game samurai hành động miễn phí trên điện thoại, xoay quanh đòn gạt. Bạn đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 15 chương, chương nào cũng có một trùm. Sắp ra mắt trên iOS và Android.",
-          "Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. You read the enemy's rhythm, deflect at the right instant, break their posture and finish them, across 15 chapters with a boss fight in every one. Coming soon on iOS and Android.", "p", "kz-glance-lead"),
+        t("Kagezan: Samurai Parry là game samurai hành động miễn phí trên điện thoại, xoay quanh đòn gạt. Bạn đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 15 chương, chương nào cũng có một trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
+          "Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. You read the enemy's rhythm, deflect at the right instant, break their posture and finish them, across 15 chapters with a boss fight in every one. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"), "p", "kz-glance-lead"),
         rows)
 
 
-def build():
+def build(lang=None):
     POSTS[:] = newsmod.landing_posts(newsmod.live()[:3])
     news = ""
     if POSTS:
@@ -264,7 +277,7 @@ def build():
         boss_lede=t("Mỗi chương một trùm, mỗi trùm một nhịp riêng.", "One boss per chapter, each with its own rhythm.", "p", "lede"),
         free=t("Chơi miễn phí, không cần xem quảng cáo.", "Free to play, no ads required."),
         l_support=t("Hỗ trợ", "Support"), l_privacy=t("Quyền riêng tư", "Privacy"), l_terms=t("Điều khoản", "Terms"), l_delete=t("Xoá tài khoản", "Delete account"))
-    page = head(TITLE, DESC, "/kagezan", "studio kz", og=seo.OG_DEFAULT, icon=seo.KZ_ICON, ld=[seo.kagezan_game(APP_STORE, PLAY), page_node()],
-                og_alt="Kagezan: Samurai Parry, a mobile samurai parry game")
+    page = head(TITLE, DESC, "/kagezan", "studio kz", og=seo.OG_DEFAULT, icon=seo.KZ_ICON, ld=[seo.kagezan_game(APP_STORE, PLAY, lang=lang), page_node(lang)],
+                og_alt=OG_ALT, lang=lang)
     page = page.replace('<script src="/dots.js" defer></script>', '<script src="/dots.js" defer></script>\n  <script src="/kz.js" defer></script>')
     return page + body + TAIL

@@ -73,3 +73,12 @@ html[lang="en"] .sq-header .lang-btn[data-lang="en"], html[lang="vi"] .sq-header
 html:lang(vi) h1, html:lang(vi) h2, html:lang(vi) h3 { letter-spacing: 0; }
 html:lang(vi) h1 { line-height: 1.22; }
 html:lang(vi) h2 { line-height: 1.2; }
+
+/* "English version" hint on Vietnamese split pages (chrome.js hint()) */
+.sq-langhint { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 60; display: inline-flex; align-items: center; gap: 4px;
+  background: var(--c-btn, #111); color: var(--c-btn-ink, #fff); border-radius: 999px; padding: 4px 4px 4px 16px;
+  font: 600 13px/1 'Be Vietnam Pro', 'BVP Fallback', system-ui, sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.18); max-width: calc(100vw - 32px); }
+.sq-langhint a { color: inherit; text-decoration: none; padding: 8px 0; }
+.sq-langhint a:hover { text-decoration: underline; }
+.sq-langhint button { all: unset; cursor: pointer; width: 30px; height: 30px; border-radius: 999px; text-align: center; font-size: 18px; line-height: 30px; opacity: .75; }
+.sq-langhint button:hover, .sq-langhint button:focus-visible { opacity: 1; outline: 2px solid currentColor; outline-offset: -2px; }

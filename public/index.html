@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SYNQ Studio - Make Every Day More Playful</title>
-  <meta name="description" content="SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check." />
+  <title>SYNQ Studio – Thêm vui mỗi ngày</title>
+  <meta name="description" content="SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://www.synqstudio.cloud/" />
+  <link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/" />
+  <link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/" />
   <meta property="og:url" content="https://www.synqstudio.cloud/" />
-  <meta property="og:title" content="SYNQ Studio - Make Every Day More Playful" />
-  <meta property="og:description" content="SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check." />
+  <meta property="og:title" content="SYNQ Studio – Thêm vui mỗi ngày" />
+  <meta property="og:description" content="SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check." />
   <meta property="og:image" content="https://www.synqstudio.cloud/img/kagezan-og.jpg" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Synq Studio" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta http-equiv="content-language" content="vi" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SYNQ Studio - Make Every Day More Playful" />
-  <meta name="twitter:description" content="SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check." />
+  <meta name="twitter:title" content="SYNQ Studio – Thêm vui mỗi ngày" />
+  <meta name="twitter:description" content="SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check." />
   <meta name="twitter:image" content="https://www.synqstudio.cloud/img/kagezan-og.jpg" />
   <meta name="theme-color" content="#f5f5f3" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -40,7 +44,7 @@
     "width": 120,
     "height": 120
    },
-   "description": "Synq Studio is a small studio making games and music apps: Kagezan, a mobile samurai parry action game, and Synq, a lossless music player.",
+   "description": "Synq Studio là một studio nhỏ làm game và app nghe nhạc: Kagezan, game hành động samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless.",
    "sameAs": [
     "https://www.youtube.com/@tastreamer2766"
    ],
@@ -77,16 +81,15 @@
 </head>
 <body class="studio">
 <!--sq:header-->
-<script>var l=null;try{l=localStorage.getItem('synq-lang')}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^vi/i.test(n)?'vi':'en'}document.documentElement.lang=l;</script>
-<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span><span data-lang-block="en">Skip to content</span></a>
+<a class="sq-skip" href="#main-content"><span data-lang-block="vi">Bỏ qua điều hướng</span></a>
 <header class="sq-header" data-theme="light">
   <div class="sq-bar">
     <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-    <nav class="sq-nav" id="sq-nav" aria-label="Main"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></a></nav>
+    <nav class="sq-nav" id="sq-nav" aria-label="Chính"><a href="/#products"><span data-lang-block="vi">Sản phẩm</span></a><a href="/help"><span data-lang-block="vi">Hỗ trợ</span></a></nav>
     <div class="sq-tools">
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-label="EN English" lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="vi" aria-label="VI Tiếng Việt" lang="vi">VI</button>
+      <div class="lang-toggle" role="group" aria-label="Ngôn ngữ">
+        <a class="lang-btn" data-lang="en" href="/en/" hreflang="en" lang="en" aria-label="EN English">EN</a>
+        <a class="lang-btn" data-lang="vi" href="/" hreflang="vi" lang="vi" aria-label="VI Tiếng Việt" aria-current="true">VI</a>
       </div>
       <button type="button" class="sq-menu" aria-expanded="false" aria-controls="sq-nav" aria-label="Menu"><i></i><i></i></button>
     </div>
@@ -99,12 +102,12 @@
     <canvas class="hero-fx" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
       <h1 class="display" data-lang-block="vi"><span class="ln" style="--i:0"><span>Thêm vui</span></span><span class="ln" style="--i:1"><span>mỗi ngày.</span></span></h1>
-      <h1 class="display" data-lang-block="en"><span class="ln" style="--i:0"><span>Make Every Day</span></span><span class="ln" style="--i:1"><span>More Playful</span></span></h1>
+      
       <div class="hero-row">
-        <p class="lede" data-lang-block="vi">Bọn mình là SYNQ Studio, một studio nhỏ làm app và game.</p><p class="lede" data-lang-block="en">We are SYNQ Studio, a small studio making apps and games.</p>
+        <p class="lede" data-lang-block="vi">Bọn mình là SYNQ Studio, một studio nhỏ làm app và game.</p>
         <div class="hero-cta">
-          <a class="btn accent" href="#kagezan"><span data-lang-block="vi">Xem Kagezan</span><span data-lang-block="en">See Kagezan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn ghost" href="#products"><span data-lang-block="vi">Tất cả sản phẩm</span><span data-lang-block="en">All products</span></a>
+          <a class="btn accent" href="#kagezan"><span data-lang-block="vi">Xem Kagezan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="#products"><span data-lang-block="vi">Tất cả sản phẩm</span></a>
         </div>
       </div>
     </div>
@@ -113,11 +116,11 @@
   <section class="feat" id="kagezan" aria-labelledby="kz-h">
     <div class="wrap">
       <div class="feat-head">
-        <h2 id="kz-h" class="display" data-r>Kagezan<small><span data-lang-block="vi">Gạt kiếm. Phá thế. Kết liễu.</span><span data-lang-block="en">Deflect. Break. Finish.</span></small></h2>
+        <h2 id="kz-h" class="display" data-r>Kagezan<small><span data-lang-block="vi">Gạt kiếm. Phá thế. Kết liễu.</span></small></h2>
         <div data-r style="--d:.1s">
-          <p data-lang-block="vi">Game samurai xoay quanh đòn gạt. Đọc nhịp kiếm của đối thủ, gạt đúng lúc, rồi kết liễu khi thế địch vỡ. Chơi offline trên iPhone, iPad và Android. 15+ chương, mỗi chương một trùm.</p><p data-lang-block="en">A samurai game built around the parry. Read the other swordsman’s rhythm, deflect on time, finish them when their posture breaks. Plays offline on iPhone, iPad and Android. 15+ chapters, each with its own boss.</p>
-          <div class="btns"><a class="btn accent" href="/kagezan"><span data-lang-block="vi">Trang Kagezan</span><span data-lang-block="en">Kagezan page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-          <p class="feat-soon" data-lang-block="vi">Sắp ra mắt trên App Store và Google Play</p><p class="feat-soon" data-lang-block="en">Coming soon to the App Store and Google Play</p>
+          <p data-lang-block="vi">Game samurai xoay quanh đòn gạt. Đọc nhịp kiếm của đối thủ, gạt đúng lúc, rồi kết liễu khi thế địch vỡ. Chơi offline trên iPhone, iPad và Android. 15+ chương, mỗi chương một trùm.</p>
+          <div class="btns"><a class="btn accent" href="/kagezan"><span data-lang-block="vi">Trang Kagezan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.dots111.shadowblade" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>Google Play</a></div>
+          <p class="feat-soon" data-lang-block="vi">Đã có trên Google Play · iOS sắp có</p>
         </div>
       </div>
     </div>
@@ -131,23 +134,23 @@
     </div>
     <div class="wrap">
       <div class="pillars">
-        <div class="pillar" data-r><h3><span data-lang-block="vi">Gạt đúng nhịp</span><span data-lang-block="en">Perfect deflects</span></h3><p data-lang-block="vi">Đỡ đúng lúc lưỡi kiếm chạm tới thì bạn không bị trúng đòn, thế của địch đầy dần. Vỡ thế là kết liễu.</p><p data-lang-block="en">Guard right as the blade lands and you take no hit while their posture fills. Break it and you finish them.</p></div>
-        <div class="pillar" data-r style="--d:.08s"><h3><span data-lang-block="vi">Đòn hiểm phải đọc</span><span data-lang-block="en">Read the big attacks</span></h3><p data-lang-block="vi">Quét thì nhảy, đâm thì phản đòn, túm thì lướt ra. Trùm nào cũng có nhịp riêng.</p><p data-lang-block="en">Jump the sweep, counter the thrust, dash out of the grab. Every boss has its own rhythm.</p></div>
-        <div class="pillar" data-r style="--d:.16s"><h3><span data-lang-block="vi">Đa dạng vũ khí</span><span data-lang-block="en">Many weapons</span></h3><p data-lang-block="vi">Katana, odachi, song đao và còn nhiều nữa. Mỗi loại đánh một kiểu.</p><p data-lang-block="en">Katana, odachi, twin blades and more. Each one plays differently.</p></div>
+        <div class="pillar" data-r><h3><span data-lang-block="vi">Gạt đúng nhịp</span></h3><p data-lang-block="vi">Đỡ đúng lúc lưỡi kiếm chạm tới thì bạn không bị trúng đòn, thế của địch đầy dần. Vỡ thế là kết liễu.</p></div>
+        <div class="pillar" data-r style="--d:.08s"><h3><span data-lang-block="vi">Đòn hiểm phải đọc</span></h3><p data-lang-block="vi">Quét thì nhảy, đâm thì phản đòn, túm thì lướt ra. Trùm nào cũng có nhịp riêng.</p></div>
+        <div class="pillar" data-r style="--d:.16s"><h3><span data-lang-block="vi">Đa dạng vũ khí</span></h3><p data-lang-block="vi">Katana, odachi, song đao và còn nhiều nữa. Mỗi loại đánh một kiểu.</p></div>
       </div>
       <div class="shots"><figure data-r style="--d:0.0s">
         <img data-lang-block="vi" src="/store/shadowblade/vi_01_kurohebi.jpg" alt="Đỡ gạt mọi đòn" width="1280" height="720" loading="lazy" decoding="async" />
-        <img data-lang-block="en" src="/store/shadowblade/en_01_kurohebi.jpg" alt="Deflect every blow" width="1280" height="720" loading="lazy" decoding="async" />
+        
       </figure><figure data-r style="--d:0.08s">
         <img data-lang-block="vi" src="/store/shadowblade/vi_03_renka.jpg" alt="Phản đòn Nhất Thiểm" width="1280" height="720" loading="lazy" decoding="async" />
-        <img data-lang-block="en" src="/store/shadowblade/en_03_renka.jpg" alt="Issen counter" width="1280" height="720" loading="lazy" decoding="async" />
+        
       </figure><figure data-r style="--d:0.16s">
         <img data-lang-block="vi" src="/store/shadowblade/vi_07_gear.jpg" alt="Rèn trang bị" width="1280" height="720" loading="lazy" decoding="async" />
-        <img data-lang-block="en" src="/store/shadowblade/en_07_gear.jpg" alt="Forge your gear" width="1280" height="720" loading="lazy" decoding="async" />
+        
       </figure></div>
       <div class="feat-foot" data-r>
-        <p data-lang-block="vi">Chơi miễn phí, không cần xem quảng cáo.</p><p data-lang-block="en">Free to play, no ads required.</p>
-        <a class="btn accent" href="/kagezan"><span data-lang-block="vi">Khám phá Kagezan</span><span data-lang-block="en">Explore Kagezan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p data-lang-block="vi">Chơi miễn phí, không cần xem quảng cáo.</p>
+        <a class="btn accent" href="/kagezan"><span data-lang-block="vi">Khám phá Kagezan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
@@ -156,34 +159,34 @@
     <canvas class="field-fx" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="products-head">
-        <h2 id="pr-h" class="display h2" data-r><span data-lang-block="vi">Đồ bọn mình làm</span><span data-lang-block="en">What we make</span></h2>
+        <h2 id="pr-h" class="display h2" data-r><span data-lang-block="vi">Đồ bọn mình làm</span></h2>
       </div>
       <div class="cells"><a class="cell" href="/kagezan" data-shape="pad" data-r aria-label="Kagezan">
         <div class="cell-in">
-          <span class="cell-tag" data-lang-block="vi">Game</span><span class="cell-tag" data-lang-block="en">Game</span>
+          <span class="cell-tag" data-lang-block="vi">Game</span>
           <h3>Kagezan</h3>
-          <p data-lang-block="vi">Game samurai gạt đòn. Sắp ra mắt.</p><p data-lang-block="en">A samurai parry game. Coming soon.</p>
+          <p data-lang-block="vi">Game samurai gạt đòn. Đã có trên Google Play.</p>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a><a class="cell" href="/synq" data-shape="note" data-r aria-label="Synq">
         <div class="cell-in">
-          <span class="cell-tag" data-lang-block="vi">Nghe nhạc</span><span class="cell-tag" data-lang-block="en">Music player</span>
+          <span class="cell-tag" data-lang-block="vi">Nghe nhạc</span>
           <h3>Synq</h3>
-          <p data-lang-block="vi">Nghe nhạc lossless, tự chỉnh theo tai nghe của bạn.</p><p data-lang-block="en">Lossless music, tuned to your headphones.</p>
+          <p data-lang-block="vi">Nghe nhạc lossless, tự chỉnh theo tai nghe của bạn.</p>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a><a class="cell" href="/synqtag" data-shape="tag" data-r aria-label="SynqTag">
         <div class="cell-in">
-          <span class="cell-tag" data-lang-block="vi">Công cụ</span><span class="cell-tag" data-lang-block="en">Tool</span>
+          <span class="cell-tag" data-lang-block="vi">Công cụ</span>
           <h3>SynqTag</h3>
-          <p data-lang-block="vi">Sửa tên bài, ảnh bìa và lời ngay trong file nhạc.</p><p data-lang-block="en">Fix song titles, covers and lyrics right inside the file.</p>
+          <p data-lang-block="vi">Sửa tên bài, ảnh bìa và lời ngay trong file nhạc.</p>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a><a class="cell" href="/music-check" data-shape="lens" data-r aria-label="Music Check">
         <div class="cell-in">
-          <span class="cell-tag" data-lang-block="vi">Công cụ</span><span class="cell-tag" data-lang-block="en">Tool</span>
+          <span class="cell-tag" data-lang-block="vi">Công cụ</span>
           <h3>Music Check</h3>
-          <p data-lang-block="vi">Xem file nhạc là lossless thật hay MP3 đội lốt.</p><p data-lang-block="en">Check if a file is real lossless or a disguised MP3.</p>
+          <p data-lang-block="vi">Xem file nhạc là lossless thật hay MP3 đội lốt.</p>
           <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a></div>
@@ -191,13 +194,13 @@
   </section>
 
   <section class="about wrap" id="about" aria-labelledby="ab-h">
-    <h2 id="ab-h" class="sr"><span data-lang-block="vi">Về studio</span><span data-lang-block="en">About the studio</span></h2>
+    <h2 id="ab-h" class="sr"><span data-lang-block="vi">Về studio</span></h2>
     <p class="about-statement" data-words data-lang-block="vi">Bọn mình là studio nhỏ, làm game, làm app, chưa ưng thì sửa, chủ yếu là vui.</p>
-    <p class="about-statement" data-words data-lang-block="en">We are a small studio. We make games and apps, fix what we do not like yet, and mostly have fun.</p>
+    
     <div class="about-cols">
-      <div data-r><h3><span data-lang-block="vi">Liên hệ</span><span data-lang-block="en">Contact</span></h3><p><a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a></p></div>
-      <div data-r style="--d:.08s"><h3><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h3><p><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a><br /><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></p></div>
-      <div data-r style="--d:.16s"><h3><span data-lang-block="vi">Đọc thêm</span><span data-lang-block="en">Read more</span></h3><p><a href="/synq/guides"><span data-lang-block="vi">Bài viết về nhạc lossless</span><span data-lang-block="en">Articles on lossless music</span></a><br /><a href="/changelog"><span data-lang-block="vi">Synq có gì mới</span><span data-lang-block="en">What is new in Synq</span></a></p></div>
+      <div data-r><h3><span data-lang-block="vi">Liên hệ</span></h3><p><a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a></p></div>
+      <div data-r style="--d:.08s"><h3><span data-lang-block="vi">Hỗ trợ</span></h3><p><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a><br /><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></p></div>
+      <div data-r style="--d:.16s"><h3><span data-lang-block="vi">Đọc thêm</span></h3><p><a href="/synq/guides"><span data-lang-block="vi">Bài viết về nhạc lossless</span></a><br /><a href="/changelog"><span data-lang-block="vi">Synq có gì mới</span></a></p></div>
     </div>
   </section>
   <div class="giant" aria-hidden="true">SYNQ</div>
@@ -208,12 +211,12 @@
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span><span data-lang-block="en">A small studio making games and music apps.</span></p>
+      <p><span data-lang-block="vi">Studio nhỏ làm game và app nghe nhạc.</span></p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span><span data-lang-block="en">Products</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span><span data-lang-block="en">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span><span data-lang-block="en">Kagezan news</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span><span data-lang-block="en">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span><span data-lang-block="en">Music Check</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span><span data-lang-block="en">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span><span data-lang-block="en">Articles &amp; guides</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span><span data-lang-block="en">What’s new</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span><span data-lang-block="en">Get Synq</span></a></li></ul></div>
-    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span><span data-lang-block="en">Support</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span><span data-lang-block="en">Help center</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span><span data-lang-block="en">Synq support</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span><span data-lang-block="en">Kagezan support</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span><span data-lang-block="en">Privacy</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span><span data-lang-block="en">Terms</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span><span data-lang-block="en">Delete account</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Sản phẩm</span></h2><ul><li><a href="/kagezan"><span data-lang-block="vi">Kagezan</span></a></li><li><a href="/kagezan/news"><span data-lang-block="vi">Tin Kagezan</span></a></li><li><a href="/synq"><span data-lang-block="vi">Synq</span></a></li><li><a href="/synqtag"><span data-lang-block="vi">SynqTag</span></a></li><li><a href="/music-check"><span data-lang-block="vi">Music Check</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Synq</span></h2><ul><li><a href="/synq/guides"><span data-lang-block="vi">Bài viết &amp; hướng dẫn</span></a></li><li><a href="/changelog"><span data-lang-block="vi">Có gì mới</span></a></li><li><a href="/get"><span data-lang-block="vi">Tải Synq</span></a></li></ul></div>
+    <div class="sq-col"><h2><span data-lang-block="vi">Hỗ trợ</span></h2><ul><li><a href="/help"><span data-lang-block="vi">Trung tâm hỗ trợ</span></a></li><li><a href="/support"><span data-lang-block="vi">Hỗ trợ Synq</span></a></li><li><a href="/kagezan-support"><span data-lang-block="vi">Hỗ trợ Kagezan</span></a></li><li><a href="/privacy"><span data-lang-block="vi">Quyền riêng tư</span></a></li><li><a href="/terms"><span data-lang-block="vi">Điều khoản</span></a></li><li><a href="/delete-account"><span data-lang-block="vi">Xoá tài khoản</span></a></li></ul></div>
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>
