@@ -29,18 +29,44 @@ def slugify(s):
 
 
 # ---------------------------------------------------------------- buttons, pills, store badges
-APPLE_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
-PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.76c.3.17.64.24.99.2l12.79-7.38-2.84-2.84-10.94 10zM.32 1.4A1.5 1.5 0 0 0 0 2.34v19.32c0 .34.11.65.32.94l.06.06 10.82-10.82v-.26L.38 1.34zM20.08 10.3l-2.67-1.54-3.18 3.18 3.18 3.18 2.69-1.55c.77-.44.77-1.83-.02-2.27zM4.17.24l12.79 7.38-2.84 2.84L3.18.47A1.19 1.19 0 0 1 4.17.24z"/></svg>'
+# Official store badges in public/img/badges (artwork unchanged: Apple's marketing toolbox, Google Play's badge page).
+# Both languages go in as data-lang-block <img> pairs inside one <a>; i18n.strip keeps the page's language and the bilingual
+# pages (/get) show the right one through chrome.css. The Play PNGs carry transparent padding that studio.css trims visually
+# (.store-badge.gp img.vi / img.en) so both badges stand at the same height.
+APP_NAMES = (('shadowblade', 'Kagezan'), ('synqtag', 'SynqTag'), ('tagsmith', 'SynqTag'), ('music-check', 'Music Check'),
+             ('verifymusic', 'Music Check'), ('synq-hires', 'Synq'), ('com.synqmusic.app', 'Synq'))
+BADGE_ALT = {'ios': (('Tải %s trên App Store', 'Download %s on the App Store'), ('Tải về trên App Store', 'Download on the App Store')),
+             'play': (('Tải %s trên Google Play', 'Get %s on Google Play'), ('Tải trên Google Play', 'Get it on Google Play'))}
 
 
-def store_buttons(ios=None, play=None, ids=('', ''), icons=True):
-    """App Store (black) and Google Play (soft) pills. Missing links are simply left out."""
-    out = ''
-    if ios:
-        out += '<a class="btn" href="%s" target="_blank" rel="noopener"%s>%sApp Store</a>' % (ios, ' id="%s"' % ids[0] if ids[0] else '', APPLE_ICON if icons else '')
-    if play:
-        out += '<a class="btn ghost" href="%s" target="_blank" rel="noopener"%s>%sGoogle Play</a>' % (play, ' id="%s"' % ids[1] if ids[1] else '', PLAY_ICON if icons else '')
-    return out
+def app_name(url):
+    return next((name for key, name in APP_NAMES if key in url), '')
+
+
+def store_badge(store, url, id='', name=None):
+    """One official badge link. store: 'ios' | 'play'. name: app name for the alt text (default: guessed from the URL)."""
+    name = app_name(url) if name is None else name
+    named, plain = BADGE_ALT[store]
+    alts = [a % name for a in named] if name else list(plain)
+    if store == 'ios':
+        img = '<img data-lang-block="%(l)s" src="/img/badges/app-store-%(l)s.svg" alt="%(a)s" width="120" height="40" decoding="async" />'
+    else:
+        img = '<img data-lang-block="%(l)s" class="%(l)s" src="/img/badges/google-play-%(l)s.png" alt="%(a)s" width="646" height="250" decoding="async" />'
+    imgs = ''.join(img % dict(l=l, a=a) for l, a in zip(('vi', 'en'), alts))
+    return '<a class="store-badge %s" href="%s" target="_blank" rel="noopener"%s>%s</a>' % ('as' if store == 'ios' else 'gp', url, ' id="%s"' % id if id else '', imgs)
+
+
+def store_buttons(ios=None, play=None, ids=('', ''), name=None):
+    """Official App Store and Google Play badges, App Store first. A missing link is simply left out (never a dead badge)."""
+    return (store_badge('ios', ios, ids[0], name) if ios else '') + (store_badge('play', play, ids[1], name) if play else '')
+
+
+STORE_BTN = re.compile(r'<a class="store-btn (appstore|playstore)" href="([^"]+)"[^>]*>.*?</a>', re.S)
+
+
+def badge_store_btns(s):
+    """Hand-made <a class="store-btn appstore|playstore"> buttons (the Synq guide sources) -> official badges, same URLs."""
+    return STORE_BTN.sub(lambda m: store_badge('ios' if m.group(1) == 'appstore' else 'play', m.group(2)), s)
 
 
 def pill(vi, en):

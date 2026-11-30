@@ -102,7 +102,7 @@ def home(lang=None):
     import common                     # Kagezan store links: buttons + status wording follow them
     from templates import store_buttons
     kz_short = (seo.store_status(common.APP_STORE, common.PLAY, 'vi'), seo.store_status(common.APP_STORE, common.PLAY, 'en'))
-    kz_stores = store_buttons(common.APP_STORE or None, common.PLAY or None)
+    kz_stores = store_buttons(common.APP_STORE or None, common.PLAY or None, name='Kagezan')
     def cell(shape, tag, name, line, href, btn, extra=''):
         return f"""<a class="cell" href="{href}" data-shape="{shape}" data-r aria-label="{name}">
         <div class="cell-in">

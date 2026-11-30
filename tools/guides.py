@@ -77,7 +77,7 @@ def related_for(slug, cards, n=3):
 
 
 def build():
-    from templates import article_page
+    from templates import article_page, badge_store_btns
     cards = read_guides()
     os.makedirs(OUT, exist_ok=True)
     count = 0
@@ -100,6 +100,6 @@ def build():
                                 [('/synq', 'Synq', 'Synq'), ('/synq/guides', 'Bài viết', 'Guides')], (g['vi']['meta'], g['en']['meta'] if not mono else g['vi']['meta']),
                                 (g['vi']['h1'], g['en']['h1'] if not mono else None), (pv, pe), summary=(g['vi']['sub'], g['en']['sub'] if not mono else None), mono=mono, toc=toc, related=rel,
                                 back=[('/synq/guides', '← Tất cả bài viết', '← All articles')], og='/store/Synq_play_feature_1024x500.png', lang=lang)
-            i18n.write(os.path.join(ROOT, 'public'), 'synq/guides/%s.html' % slug, lang, page)
+            i18n.write(os.path.join(ROOT, 'public'), 'synq/guides/%s.html' % slug, lang, badge_store_btns(page))
         count += 1
     return count

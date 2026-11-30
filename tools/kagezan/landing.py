@@ -119,7 +119,7 @@ def status_pill():
 def stores():
     """Store buttons for the stores that are live, plus the status pill while one platform is still coming."""
     from templates import store_buttons
-    btns = store_buttons(APP_STORE or None, PLAY or None)
+    btns = store_buttons(APP_STORE or None, PLAY or None, name='Kagezan')
     pill = '' if (APP_STORE and PLAY) else status_pill()
     if not btns: return pill
     return '<div class="kz-stores">%s%s</div>' % (btns, pill)

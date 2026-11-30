@@ -523,6 +523,22 @@ html.anim .hero-row { animation: fade 1s var(--e) .45s both; }
 /* ---- shared small things ---- */
 [hidden] { display: none !important; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+/* Official store badges (tools/templates.py store_badge). Artwork untouched: same height for both, never stretched, no recolour.
+   The Google Play PNGs ship with transparent padding (vi 646x250, badge 646x192 at y29; en badge 564x168 at 41,41),
+   trimmed here with negative margins inside an overflow box so the visible badge is exactly --bh tall, like the App Store SVG.
+   Width and height are both set from the artwork's own ratio, so nothing can stretch it. */
+.store-badge { --bh: 44px; display: inline-block; flex: none; align-self: center; vertical-align: middle; height: var(--bh); overflow: hidden; line-height: 0; text-decoration: none; transition: transform .25s var(--e); }
+.store-badge:hover { transform: translateY(-2px); }
+.store-badge:active { transform: scale(.97); }
+a.store-badge img { display: block; max-width: none; margin: 0; border-radius: 0; box-shadow: none; }
+a.store-badge.as img { width: calc(var(--bh) * 119.66407 / 40); height: var(--bh); }
+a.store-badge.gp img.vi { width: calc(var(--bh) * 646 / 192); height: calc(var(--bh) * 250 / 192); margin: calc(var(--bh) * -29 / 192) 0; }
+a.store-badge.gp img.en { width: calc(var(--bh) * 646 / 168); height: calc(var(--bh) * 250 / 168); margin: calc(var(--bh) * -41 / 168); }
+.store-badge:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.store-badge.detected { outline: 3px solid var(--orange); outline-offset: 4px; }
+.stores, .kz-stores, .hero-cta, .feat-head .btns, .news-body .store-btns, .news-body .cta-row { align-items: center; }
+@media (max-width: 560px) { .store-badge { --bh: 40px; } }
+@media (prefers-reduced-motion: reduce) { .store-badge { transition: none; } }
 .btn svg:first-child:not(:last-child) { width: 18px; height: 18px; }
 .btn.detected { box-shadow: 0 0 0 3px var(--orange); }
 
@@ -613,10 +629,6 @@ html.anim .hero-row { animation: fade 1s var(--e) .45s both; }
 .news-body .cta-box { margin: clamp(48px, 6vw, 80px) 0 24px; padding: 28px 0 0; }
 .news-body .cta-box h3 { margin: 0 0 8px; font-size: clamp(24px, 2.4vw, 32px); font-weight: 600; line-height: 1.25; }
 .news-body .cta-row, .news-body .store-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-.news-body .store-btn { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; white-space: nowrap; background: var(--ink); color: var(--ground); transition: transform .25s var(--e); }
-.news-body .store-btn.playstore { background: var(--soft); color: var(--ink); }
-.news-body .store-btn:hover { transform: translateY(-2px); }
-.news-body .store-btn svg { width: 18px; height: 18px; }
 .news-body .dl-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .news-body .dl-head { display: flex; align-items: center; gap: 12px; }
 .news-body .dl-head .ic, .news-body .dl-head img.ic { width: 44px; height: 44px; border-radius: 12px; object-fit: contain; }
