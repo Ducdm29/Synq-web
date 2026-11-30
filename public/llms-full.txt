@@ -1,6 +1,6 @@
 # Synq Studio: full text for AI assistants
 
-> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on Google Play, iOS coming soon). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: https://www.synqstudio.cloud/en/ in English, https://www.synqstudio.cloud/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: support.synq@gmail.com.
+> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on the App Store and Google Play). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: https://www.synqstudio.cloud/en/ in English, https://www.synqstudio.cloud/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: support.synq@gmail.com.
 
 ## Kagezan: Samurai Parry
 
@@ -8,7 +8,7 @@
 - **Genre:** samurai action, parry and deflect combat, boss fights.
 - **Platforms:** iOS and Android (mobile). Plays offline.
 - **Price:** free to play.
-- **Status:** Out now on [Google Play](https://play.google.com/store/apps/details?id=com.dots111.shadowblade) for Android. The iOS version is coming soon (no date announced yet).
+- **Status:** On [App Store](https://apps.apple.com/app/kagezan-samurai-parry/id6834301595) and [Google Play](https://play.google.com/store/apps/details?id=com.dots111.shadowblade).
 - **Content:** 15 chapters in two parts, with a boss in every chapter.
 - **Weapons:** katana, odachi, twin blades and more.
 - **Playable characters:** Jin, Sayo, Kachujin, Ganfaul.

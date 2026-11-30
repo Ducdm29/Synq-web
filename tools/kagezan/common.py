@@ -8,7 +8,7 @@ UPDATED_EN = "13 November 2026"
 # Store links: paste the approved URLs here to switch the badges on. Empty = that platform is "coming soon"
 # (seo.store_status words every state: none, Play only, App Store only, both). Used by /kagezan, the news pages,
 # the home page, JSON-LD sameAs and llms.txt. The store-linked legal/support pages do not read these.
-APP_STORE = ""
+APP_STORE = "https://apps.apple.com/app/kagezan-samurai-parry/id6834301595"
 PLAY = "https://play.google.com/store/apps/details?id=com.dots111.shadowblade"
 
 def updated():
