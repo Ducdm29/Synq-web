@@ -15,7 +15,7 @@ WEBSITE_ID = SITE + '/#website'
 YOUTUBE = 'https://www.youtube.com/@tastreamer2766'
 EMAIL = 'support.synq@gmail.com'
 TRAILER_ID = '9bsbAjBWP_E'
-TRAILER_UPLOAD_DATE = '2026-11-14'                        # YYYY-MM-DD of the trailer on YouTube; left out of the markup while empty
+TRAILER_UPLOAD_DATE = '2026-11-14T10:51:00+07:00'                      # YYYY-MM-DD of the trailer on YouTube; left out of the markup while empty
 
 # Images. Copies under /img so the markup does not expose the game's old working folder name.
 OG_DEFAULT = '/img/kagezan-og.jpg'              # 1024x500
@@ -117,7 +117,8 @@ def video_object(video_id, name, description, thumbs, upload_date=None, vertical
          'embedUrl': 'https://www.youtube.com/embed/' + video_id,
          'url': 'https://www.youtube.com/watch?v=' + video_id,
          'publisher': {'@id': ORG_ID}, 'isFamilyFriendly': True}
-    if upload_date: d['uploadDate'] = upload_date
+    if upload_date:  # Google wants a full date-time with a timezone (Search Console 2026-12-01)
+        d['uploadDate'] = upload_date if 'T' in upload_date else upload_date + 'T00:00:00+07:00'
     return d
 
 

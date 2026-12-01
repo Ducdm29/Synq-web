@@ -67,6 +67,7 @@ def walk(node, where, ctx):
     if 'VideoObject' in types and 'uploadDate' not in node: warn('%s: VideoObject "%s" has no uploadDate (needed for Google video rich results)' % (where, node.get('name')))
     for k, v in node.items():
         if k in ('datePublished', 'dateModified', 'uploadDate') and not ISO.match(str(v)): err('%s: %s "%s" is not ISO 8601' % (where, k, v))
+        if k == 'uploadDate' and not re.search(r'T\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d|Z)$', str(v)): err('%s: uploadDate "%s" needs a time and timezone' % (where, v))
         if isinstance(v, str) and v.startswith('http'): ctx['urls'].add(v)
         if k == '@id' and isinstance(v, str): ctx['ids'].add(v)
         walk(v, where, ctx)
