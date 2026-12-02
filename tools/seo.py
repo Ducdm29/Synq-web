@@ -14,8 +14,8 @@ ORG_ID = SITE + '/#organization'
 WEBSITE_ID = SITE + '/#website'
 YOUTUBE = 'https://www.youtube.com/@tastreamer2766'
 EMAIL = 'support.synq@gmail.com'
-TRAILER_ID = '9bsbAjBWP_E'
-TRAILER_UPLOAD_DATE = '2026-11-14T10:51:00+07:00'                      # YYYY-MM-DD of the trailer on YouTube; left out of the markup while empty
+TRAILER_ID = 'zWY75PKj-zM'
+TRAILER_UPLOAD_DATE = '2026-12-02T19:01:02+07:00'                      # YYYY-MM-DD of the trailer on YouTube; left out of the markup while empty
 
 # Images. Copies under /img so the markup does not expose the game's old working folder name.
 OG_DEFAULT = '/img/kagezan-og.jpg'              # 1024x500
