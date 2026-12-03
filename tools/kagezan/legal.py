@@ -4,9 +4,9 @@ from common import *
 def privacy():
     b = '    <div class="sb-wrap">\n'
     b += hero("Legal · Kagezan", "Kagezan — Chính sách quyền riêng tư", "Kagezan — Privacy Policy",
-              "Kagezan chơi được hoàn toàn offline. Khi có mạng, game lưu tiến trình lên máy chủ của chúng tôi, đưa điểm lên bảng xếp hạng và gửi thống kê lối chơi để cân bằng game. Quảng cáo có thưởng do Google AdMob cung cấp.",
-              "Kagezan plays fully offline. When online, it stores your progress on our server, puts your scores on the leaderboards and sends gameplay statistics we use to balance the game. Rewarded ads are served by Google AdMob.")
-    b += updated()
+              "Kagezan chơi được hoàn toàn offline. Khi có mạng, game lưu tiến trình lên máy chủ của chúng tôi, đưa điểm lên bảng xếp hạng và gửi thống kê lối chơi để cân bằng game. Quảng cáo có thưởng do Google AdMob cung cấp. Từ bản 1.0.1, game dùng Google Analytics for Firebase để đo số liệu sử dụng ẩn danh.",
+              "Kagezan plays fully offline. When online, it stores your progress on our server, puts your scores on the leaderboards and sends gameplay statistics we use to balance the game. Rewarded ads are served by Google AdMob. From version 1.0.1, the game uses Google Analytics for Firebase for pseudonymous usage analytics.")
+    b += updated("03/12/2026", "3 December 2026")
     b += '    <article>\n'
     b += sec(0, "Phạm vi", "Which app this covers",
              both("p", "Chính sách này áp dụng cho game <strong>Kagezan</strong> (Android <code>com.dots111.shadowblade</code>, iOS <code>com.dots111.shadowblade</code>) do Synq (tài khoản nhà phát triển 111dots) phát hành. Các ứng dụng khác của Synq có chính sách riêng.",
@@ -36,6 +36,20 @@ def privacy():
                    "On iOS, the game asks for tracking permission (App Tracking Transparency). If you decline, the IDFA is not used and ads are not personalised.",
                    "You can reset or limit your advertising id in your phone's settings.",
                    "We do not sell your data. Google's policy: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>."]))
+    b += sec("2b", "Thống kê sử dụng (Google Analytics for Firebase)", "Usage analytics (Google Analytics for Firebase)",
+             both("p", "Từ phiên bản 1.0.1, Kagezan dùng <strong>Google Analytics for Firebase</strong> để biết người chơi đến từ đâu (ví dụ từ link trên trang web của chúng tôi), bao nhiêu người chơi xong phần hướng dẫn và qua các chương đầu, và đơn mua nào đã được xác minh. Firebase nhận:",
+                  "From version 1.0.1, Kagezan uses <strong>Google Analytics for Firebase</strong> to learn where players come from (for example, a link on our website), how many finish the tutorial and the early chapters, and which purchases have been verified. Firebase receives:")
+             + ul(["Một mã cài đặt ngẫu nhiên (app instance id), mất đi khi bạn gỡ game.",
+                   "Các sự kiện trong game: mở game lần đầu, xong hướng dẫn, kết quả trận đánh trùm (chương, trùm, độ khó, số lần thử, thời gian), xem quảng cáo có thưởng, gói đã mua kèm giá và mã giao dịch.",
+                   "Mẫu máy, hệ điều hành, ngôn ngữ, quốc gia ước tính và phiên bản game.",
+                   "Trên Android: nguồn cài đặt từ Google Play (ví dụ “kagezan_link”)."],
+                  ["A random installation id (app instance id) that goes away when you uninstall the game.",
+                   "In-game events: first open, tutorial finished, boss fight results (chapter, boss, difficulty, attempts, duration), rewarded ads watched, and packs bought with their price and transaction id.",
+                   "Device model, OS, language, approximate country and game version.",
+                   "On Android: the Google Play install source (for example “kagezan_link”)."])
+             + both("p", "Firebase <strong>không</strong> nhận tên, email hay mã tài khoản game của bạn, và không nhận mã quảng cáo (AAID hoặc IDFA). Dữ liệu này không dùng để theo dõi bạn qua ứng dụng hoặc trang web khác, và tính năng Google signals đang tắt. Firebase chỉ chạy ở bản phát hành và gửi dữ liệu khi có mạng. Dữ liệu được giữ tối đa 14 tháng. Chính sách của Google: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>.",
+                    "Firebase does <strong>not</strong> receive your name, email or game account id, and it does not receive an advertising id (AAID or IDFA). This data is not used to track you across other apps or websites, and Google signals is turned off. Firebase runs only in release builds and sends data when online. Data is kept for up to 14 months. Google's policy: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>.",
+                    ' style="margin-top: var(--space-4);"'))
     b += sec(3, "Chúng tôi dùng dữ liệu để làm gì", "How we use it",
              ul(["Lưu và khôi phục tiến trình của bạn trên máy khác.", "Xếp hạng và trả thưởng bảng xếp hạng.",
                  "Phát hiện gian lận trên bảng xếp hạng (máy chủ chạy lại trận để kiểm điểm).",
@@ -46,16 +60,18 @@ def privacy():
     b += sec(4, "Đối tác xử lý dữ liệu", "Service providers",
              ul(["<strong>Cloudflare</strong> (Workers, D1): máy chủ và cơ sở dữ liệu của game.", "<strong>Google AdMob</strong>: quảng cáo có thưởng.",
                  "<strong>Google Sign-In</strong> và <strong>Sign in with Apple</strong>: chỉ khi bạn chọn liên kết tài khoản.",
-                 "<strong>Google Play Billing</strong> và <strong>Apple App Store</strong>: xử lý thanh toán khi bạn mua gói trong app."],
+                 "<strong>Google Play Billing</strong> và <strong>Apple App Store</strong>: xử lý thanh toán khi bạn mua gói trong app.",
+                 "<strong>Google Analytics for Firebase</strong>: thống kê sử dụng ẩn danh (từ bản 1.0.1)."],
                 ["<strong>Cloudflare</strong> (Workers, D1): the game's server and database.", "<strong>Google AdMob</strong>: rewarded ads.",
                  "<strong>Google Sign-In</strong> and <strong>Sign in with Apple</strong>: only if you choose to link an account.",
-                 "<strong>Google Play Billing</strong> and <strong>the Apple App Store</strong>: payment for in-app purchases."]))
+                 "<strong>Google Play Billing</strong> and <strong>the Apple App Store</strong>: payment for in-app purchases.",
+                 "<strong>Google Analytics for Firebase</strong>: pseudonymous usage analytics (from version 1.0.1)."]))
     b += sec(5, "Lưu bao lâu", "How long we keep it",
-             both("p", "Thống kê lối chơi thô được xoá sau 30 ngày; chỉ còn số tổng hợp theo ngày, không gắn với người chơi nào. Điểm Boss tuần và Sinh tồn được xoá sau 8 tuần; bản ghi trận được xoá sau 14 ngày. Bản lưu và điểm tổng được giữ tới khi bạn xoá tài khoản. Bản ghi đơn mua được giữ để một đơn không thể cộng hai lần; khi bạn xoá tài khoản, đơn mua không còn gắn với bạn.",
-                  "Raw gameplay statistics are deleted after 30 days; only daily totals remain, not tied to any player. Weekly boss and survival scores are deleted after 8 weeks; fight records after 14 days. Your save and overall scores are kept until you delete your account. Purchase records are kept so a purchase can never pay twice; when you delete your account they are no longer tied to you."))
+             both("p", "Thống kê lối chơi thô được xoá sau 30 ngày; chỉ còn số tổng hợp theo ngày, không gắn với người chơi nào. Điểm Boss tuần và Sinh tồn được xoá sau 8 tuần; bản ghi trận được xoá sau 14 ngày. Bản lưu và điểm tổng được giữ tới khi bạn xoá tài khoản. Bản ghi đơn mua được giữ để một đơn không thể cộng hai lần; khi bạn xoá tài khoản, đơn mua không còn gắn với bạn. Dữ liệu Google Analytics for Firebase được xoá sau 14 tháng.",
+                  "Raw gameplay statistics are deleted after 30 days; only daily totals remain, not tied to any player. Weekly boss and survival scores are deleted after 8 weeks; fight records after 14 days. Your save and overall scores are kept until you delete your account. Purchase records are kept so a purchase can never pay twice; when you delete your account they are no longer tied to you. Google Analytics for Firebase data is deleted after 14 months."))
     b += sec(6, "Quyền của bạn và xoá tài khoản", "Your rights and deleting your account",
-             both("p", "Trong game: <strong>Cài đặt → Tài khoản → Xoá tài khoản</strong> xoá vĩnh viễn trên máy chủ bản lưu, điểm, bản ghi trận và thống kê gắn với tài khoản. Tiến trình trên máy bạn vẫn còn. Bạn cũng có thể yêu cầu xem, sửa hoặc xoá dữ liệu qua email. Xem hướng dẫn tại <a href=\"/kagezan-delete-account\">trang xoá tài khoản</a>.",
-                  "In the game: <strong>Settings → Account → Delete account</strong> permanently deletes, on our server, your save, scores, fight records and the statistics tied to your account. Your progress on your device stays. You can also ask us by email to access, correct or delete your data. See the <a href=\"/kagezan-delete-account\">account deletion page</a>."))
+             both("p", "Trong game: <strong>Cài đặt → Tài khoản → Xoá tài khoản</strong> xoá vĩnh viễn trên máy chủ bản lưu, điểm, bản ghi trận và thống kê gắn với tài khoản. Tiến trình trên máy bạn vẫn còn. Bạn cũng có thể yêu cầu xem, sửa hoặc xoá dữ liệu qua email. Xem hướng dẫn tại <a href=\"/kagezan-delete-account\">trang xoá tài khoản</a>. Dữ liệu Firebase không gắn với tài khoản của bạn nên không xoá theo tài khoản; gỡ game sẽ xoá mã cài đặt, và dữ liệu cũ tự hết hạn sau 14 tháng.",
+                  "In the game: <strong>Settings → Account → Delete account</strong> permanently deletes, on our server, your save, scores, fight records and the statistics tied to your account. Your progress on your device stays. You can also ask us by email to access, correct or delete your data. See the <a href=\"/kagezan-delete-account\">account deletion page</a>. Firebase data is not tied to your account, so it is not removed with your account; uninstalling the game removes the installation id, and older data expires after 14 months."))
     b += sec(7, "Trẻ em", "Children",
              both("p", "Game không nhắm tới trẻ dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ dưới 13 tuổi. Nếu bạn cho rằng chúng tôi có dữ liệu của một trẻ dưới 13 tuổi, hãy gửi email để chúng tôi xoá.",
                   "The game is not directed at children under 13 and we do not knowingly collect data from children under 13. If you believe we hold data from a child under 13, email us and we will delete it."))
