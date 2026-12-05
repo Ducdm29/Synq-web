@@ -9,7 +9,7 @@
 - **Platforms:** iOS and Android (mobile). Plays offline.
 - **Price:** free to play.
 - **Status:** On [App Store](https://apps.apple.com/app/kagezan-samurai-parry/id6834301595) and [Google Play](https://play.google.com/store/apps/details?id=com.dots111.shadowblade).
-- **Content:** 15 chapters in two parts, with a boss in every chapter.
+- **Content:** 20 chapters in three parts, with a boss in every chapter.
 - **Weapons:** katana, odachi, twin blades and more.
 - **Playable characters:** Jin, Sayo, Kachujin, Ganfaul.
 - **Made by:** Synq Studio.

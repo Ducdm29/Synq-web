@@ -143,7 +143,8 @@ GLANCE = [
     ("Nền tảng", "Platforms", "iOS và Android, chơi trên điện thoại, chơi được offline.", "iOS and Android, on your phone, plays offline."),
     ("Giá", "Price", "Miễn phí.", "Free to play."),
     ("Trạng thái", "Status", seo.store_status(APP_STORE, PLAY, "vi", "sentence"), seo.store_status(APP_STORE, PLAY, "en", "sentence")),
-    ("Nội dung", "Content", "15 chương chia hai phần, mỗi chương một trùm.", "15 chapters in two parts, a boss in every chapter."),
+    ("Nội dung", "Content", "20 chương chia ba phần, mỗi chương một trùm.", "20 chapters in three parts, a boss in every chapter."),
+    ("Đồng hành", "Companions", "Linh thú đánh cùng bạn, mỗi con một kỹ năng.", "Spirit Beasts fight beside you, each with its own skill."),
     ("Cơ chế chính", "Core mechanic", "Gạt đúng lúc để không bị trúng đòn và làm vỡ thế của địch, rồi kết liễu.", "Deflect on time to take no hit and break the enemy's posture, then finish them."),
     ("Vũ khí", "Weapons", "Katana, odachi, song đao và còn nhiều nữa.", "Katana, odachi, twin blades and more."),
     ("Nhân vật chơi được", "Playable characters", "Jin, Sayo, Kachujin, Ganfaul.", "Jin, Sayo, Kachujin, Ganfaul."),
@@ -155,9 +156,9 @@ GLANCE = [
 TITLE = ("Kagezan: Samurai Parry – game hành động samurai gạt đỡ trên điện thoại (iOS &amp; Android)",
          "Kagezan: Samurai Parry – mobile samurai action game (iOS &amp; Android)")
 DESC = ("Kagezan là game hành động samurai miễn phí trên điện thoại, xoay quanh đòn gạt. Gạt đúng lúc, phá thế, kết liễu: "
-        "15 chương, chương nào cũng có một trận đánh trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
+        "20 chương, chương nào cũng có một trận đánh trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
         "Kagezan is a free-to-play mobile samurai action game built on the parry. Deflect, break posture, finish: "
-        "15 chapters, a boss fight in each. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"))
+        "20 chapters, a boss fight in each. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"))
 OG_ALT = ("Kagezan: Samurai Parry, game samurai gạt đòn trên điện thoại", "Kagezan: Samurai Parry, a mobile samurai parry game")
 
 
@@ -179,8 +180,8 @@ def glance():
     <dl class="kz-facts">%s</dl>
   </section>""" % (
         t("Kagezan trong một cái nhìn", "Kagezan at a glance"),
-        t("Kagezan: Samurai Parry là game samurai hành động miễn phí trên điện thoại, xoay quanh đòn gạt. Bạn đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 15 chương, chương nào cũng có một trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
-          "Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. You read the enemy's rhythm, deflect at the right instant, break their posture and finish them, across 15 chapters with a boss fight in every one. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"), "p", "kz-glance-lead"),
+        t("Kagezan: Samurai Parry là game samurai hành động miễn phí trên điện thoại, xoay quanh đòn gạt. Bạn đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 20 chương, chương nào cũng có một trùm. " + seo.store_status(APP_STORE, PLAY, "vi", "sentence"),
+          "Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. You read the enemy's rhythm, deflect at the right instant, break their posture and finish them, across 20 chapters with a boss fight in every one. " + seo.store_status(APP_STORE, PLAY, "en", "sentence"), "p", "kz-glance-lead"),
         rows)
 
 

@@ -11,17 +11,17 @@ The website is in Vietnamese and English. English pages live under /en/ (for exa
 - **Platforms:** iOS and Android (mobile). Plays offline.
 - **Price:** free to play.
 - **Status:** On [App Store](https://apps.apple.com/app/kagezan-samurai-parry/id6834301595) and [Google Play](https://play.google.com/store/apps/details?id=com.dots111.shadowblade).
-- **Content:** 15 chapters in two parts, with a boss in every chapter.
+- **Content:** 20 chapters in three parts, with a boss in every chapter.
 - **Weapons:** katana, odachi, twin blades and more.
 - **Playable characters:** Jin, Sayo, Kachujin, Ganfaul.
 - **Made by:** Synq Studio.
 
 Pages about the game:
 
-- [Kagezan: Samurai Parry](https://www.synqstudio.cloud/en/kagezan): the game page: trailer, how it plays, the story, all 15 bosses
+- [Kagezan: Samurai Parry](https://www.synqstudio.cloud/en/kagezan): the game page: trailer, how it plays, the story, the bosses
 - [Kagezan: Samurai Parry, Vietnamese page](https://www.synqstudio.cloud/kagezan): the same page in Vietnamese
 - [Kagezan at a glance](https://www.synqstudio.cloud/en/kagezan#glance): genre, platforms, price, chapters, status
-- [The 15 bosses](https://www.synqstudio.cloud/en/kagezan#bosses)
+- [The bosses](https://www.synqstudio.cloud/en/kagezan#bosses)
 - [The story](https://www.synqstudio.cloud/en/kagezan#story)
 - [Kagezan news](https://www.synqstudio.cloud/en/kagezan/news): devlogs and a look at every boss
 - [Kagezan support and FAQ](https://www.synqstudio.cloud/kagezan-support)

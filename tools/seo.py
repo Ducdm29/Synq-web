@@ -150,8 +150,8 @@ def store_status(app_store, play, lang='en', form='short'):
 
 
 GAME_DESC = {
-    'en': 'Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. Read the enemy, deflect at the right instant, break their posture and finish them across 15 chapters, with a boss fight in every chapter.',
-    'vi': 'Kagezan: Samurai Parry là game hành động samurai miễn phí trên điện thoại, xoay quanh đòn gạt. Đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 15 chương, chương nào cũng có một trận đánh trùm.'}
+    'en': 'Kagezan: Samurai Parry is a free-to-play mobile samurai action game built around the parry. Read the enemy, deflect at the right instant, break their posture and finish them across 20 chapters, with a boss fight in every chapter.',
+    'vi': 'Kagezan: Samurai Parry là game hành động samurai miễn phí trên điện thoại, xoay quanh đòn gạt. Đọc nhịp kiếm của địch, gạt đúng lúc, làm vỡ thế rồi kết liễu, qua 20 chương, chương nào cũng có một trận đánh trùm.'}
 GAME_GENRE = {'en': ['Action', 'Samurai', 'Parry and deflect combat', 'Boss fights'],
               'vi': ['Hành động', 'Samurai', 'Đối kháng gạt đòn', 'Đánh trùm']}
 TRAILER_DESC = {'en': 'Official trailer for Kagezan: Samurai Parry, a mobile samurai parry action game with a boss fight in every chapter.',

@@ -293,7 +293,7 @@ def check_llms():
         if re.search(r'\b(20\d\d-\d\d-\d\d|\d{1,2}/\d{1,2}/20\d\d)\b.{0,40}(release|launch|ra mắt)', s, re.I): err(name + ': looks like a release date')
         for u in set(re.findall(r'\]\((https://[^)\s]+)\)', s)): local_ok(u, name)
         if name == 'llms.txt':
-            for need_s in ('Kagezan', 'iOS and Android', 'free to play', '15 chapters', 'katana, odachi, twin blades', 'youtube.com/@tastreamer2766'):
+            for need_s in ('Kagezan', 'iOS and Android', 'free to play', '20 chapters', 'katana, odachi, twin blades', 'youtube.com/@tastreamer2766'):
                 if need_s not in s: err('llms.txt: missing "%s"' % need_s)
             import news
             for p_ in news.load():
