@@ -203,7 +203,8 @@ def home(lang=None):
     return head(('SYNQ Studio – Thêm vui mỗi ngày', 'SYNQ Studio - Make Every Day More Playful'),
                 ('SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check.',
                  'SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check.'),
-                '/', 'studio', lang=lang) + body + TAIL
+                '/', 'studio', og='/img/studio-og.jpg', og_alt=('SYNQ Studio: Kagezan, Synq, SynqTag và Music Check', 'SYNQ Studio: Kagezan, Synq, SynqTag and Music Check'),
+                lang=lang) + body + TAIL
 
 
 # ------------------------------------------------------------ HELP
