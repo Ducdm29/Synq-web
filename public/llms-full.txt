@@ -96,6 +96,42 @@ Settings → Language . The game is in English, Tiếng Việt, Español, Bahasa
 
 ## Kagezan news (full text)
 
+### Kagezan 1.0.1: Part 3 brings five new chapters and five new bosses
+
+Published 2026-12-06. https://www.synqstudio.cloud/en/kagezan/news/update-101
+
+Kagezan 1.0.1 is out on the App Store and Google Play. The game now has 20 chapters in three parts.
+
+#### Part 3: five new bosses
+
+Each one fights to its own rhythm:
+
+- **Uminari** (chapter 16): traps you in water prisons, dives and bursts back up, and ends with tsunami walls.
+- **Iō** (chapter 17): an old monk who fights with poison and fire. When he lifts the cauldron, he holds a beat before slamming.
+- **Kaede** (chapter 18): the first archer boss, with ten-arrow volleys.
+- **Hayate** (chapter 19): a chained anchor that hits both on the throw and on the pull back, on a tilting deck.
+- **Akane** (chapter 20): glides in, strikes up to eight fan beats in a row, then glides away.
+
+#### Also new
+
+- Spirit Beast companions that fight beside you.
+- Divine-grade gear.
+- A Materials shop.
+
+I will post each Part 3 boss here, with a video of how I made it. If you are still on the old version, update to 1.0.1 to play Part 3.
+
+### Chapter 16 boss: Uminari
+
+Published 2026-12-05. https://www.synqstudio.cloud/en/kagezan/news/boss-16-uminari Video: https://youtu.be/h_J9rij-US8
+
+Uminari opens Part 3. The video shows how I made her: from the original art drawn with Codex, to 3D, then each attack designed one by one.
+
+A few tips:
+
+- When a water ring appears under you, dash out at once. Once you are trapped, you cannot block anything.
+- When she dives, the chain always runs to the end. Each time she bursts up, parry or dash.
+- The tsunami walls are too tall to jump: run into the gap and parry the harpoons.
+
 ### Kagezan is out now: redeem KAGEZAN for a launch gift
 
 Published 2026-12-02. https://www.synqstudio.cloud/en/kagezan/news/launch Video: https://youtu.be/bAunQHbeBp4

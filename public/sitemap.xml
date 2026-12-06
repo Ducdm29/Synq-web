@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.synqstudio.cloud/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/" />
@@ -24,14 +24,14 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan/news</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
@@ -86,6 +86,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-15-hollow" />
   </url>
   <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-16-uminari</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-16-uminari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
+  </url>
+  <url>
     <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-1</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
@@ -112,6 +119,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/launch" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/launch" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/launch" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/update-101</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/update-101" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/music-check</loc>
@@ -277,7 +291,7 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
@@ -300,7 +314,7 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
@@ -355,6 +369,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-15-hollow" />
   </url>
   <url>
+    <loc>https://www.synqstudio.cloud/kagezan/news/boss-16-uminari</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-16-uminari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
+  </url>
+  <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-1</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
@@ -381,6 +402,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/launch" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/launch" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/launch" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/kagezan/news/update-101</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/update-101" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/music-check</loc>

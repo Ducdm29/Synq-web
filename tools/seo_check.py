@@ -18,7 +18,9 @@ def warn(m): warns.append(m)
 
 # Words that must never appear in markup, meta, sitemap or llms files (rules: kagezan-marketing/references/rules.md).
 BANNED = ['shadow blade', 'shadowblade', 'sekiro', 'elden ring', 'dark souls', 'ghost of tsushima', 'nioh', 'ronin: last samurai', 'hollow knight',
-          'red ribbon means', 'part 3', 'chapter 16', 'release date:', 'releases on', 'launching on']
+          'red ribbon means', 'release date:', 'releases on', 'launching on']
+# 'part 3' / 'chapter 16' were banned until Part 3 shipped; 1.0.1 (chapters 16-20) went live 2026-12-04, so boss/mechanics
+# copy may name them. Part 3 STORY stays out of all pages (review by hand, a word list cannot catch it).
 KNOWN = {'Organization', 'WebSite', 'WebPage', 'BreadcrumbList', 'ListItem', 'ImageObject', 'ContactPoint', 'VideoGame', 'MobileApplication', 'SoftwareApplication',
          'VideoObject', 'Offer', 'BlogPosting', 'Blog', 'FAQPage', 'Question', 'Answer'}
 REQUIRED = {'Organization': ['name', 'url'], 'WebSite': ['name', 'url'], 'BreadcrumbList': ['itemListElement'], 'ListItem': ['position', 'name', 'item'],
