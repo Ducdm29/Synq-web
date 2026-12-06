@@ -93,6 +93,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
   </url>
   <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-17-io</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-17-io" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-17-io" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-17-io" />
+  </url>
+  <url>
     <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-1</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/devlog-1" />
@@ -374,6 +381,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-16-uminari" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-16-uminari" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/kagezan/news/boss-17-io</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-17-io" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-17-io" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-17-io" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-1</loc>

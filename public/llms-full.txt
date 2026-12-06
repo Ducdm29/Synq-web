@@ -96,6 +96,18 @@ Settings → Language . The game is in English, Tiếng Việt, Español, Bahasa
 
 ## Kagezan news (full text)
 
+### Chapter 17 boss: Iō
+
+Published 2026-12-06. https://www.synqstudio.cloud/en/kagezan/news/boss-17-io Video: https://youtu.be/_GQzduxyAZE
+
+Iō is an old monk who moves slowly, but when he lifts the cauldron he freezes for a beat before slamming. A perfect parry throws the fire back at him.
+
+A few tips:
+
+- When he raises his staff, hold for a beat. Do not parry early.
+- Poison bursts at three stacks. Two perfect parries clear one stack.
+- If you see him drink his elixir, attack right away.
+
 ### Kagezan 1.0.1: Part 3 brings five new chapters and five new bosses
 
 Published 2026-12-06. https://www.synqstudio.cloud/en/kagezan/news/update-101
