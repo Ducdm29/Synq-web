@@ -96,6 +96,18 @@ Settings → Language . The game is in English, Tiếng Việt, Español, Bahasa
 
 ## Kagezan news (full text)
 
+### Chapter 18 boss: Kaede
+
+Published 2026-12-07. https://www.synqstudio.cloud/en/kagezan/news/boss-18-kaede Video: https://youtu.be/7lccW2EVWQg
+
+Kaede is the first archer boss in Kagezan: ten arrows in a row, and a perfect parry sends them flying back.
+
+A few tips:
+
+- Ten-arrow volley: hold block and you lose no health; parry perfectly and the arrows fly back.
+- A red line on the ground is Crescent Moon: dash sideways or parry perfectly. A normal block breaks your posture.
+- When a talisman ring lands under you, step out at once or you get bound.
+
 ### Chapter 17 boss: Iō
 
 Published 2026-12-06. https://www.synqstudio.cloud/en/kagezan/news/boss-17-io Video: https://youtu.be/_GQzduxyAZE
