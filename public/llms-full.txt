@@ -96,6 +96,18 @@ Settings → Language . The game is in English, Tiếng Việt, Español, Bahasa
 
 ## Kagezan news (full text)
 
+### Chapter 19 boss: Hayate
+
+Published 2026-12-08. https://www.synqstudio.cloud/en/kagezan/news/boss-19-hayate Video: https://youtu.be/l8tyJ9pmWks
+
+Up close Hayate uses his blade; at range he throws a chained anchor that hits on the way out and on the way back. Late in the fight the whole deck tilts.
+
+A few tips:
+
+- The anchor hits both when thrown and when pulled back. Do not stand on the chain's path.
+- When the chain sweeps low along the ground, jump.
+- When a lantern drifts toward you, cut it before it bursts.
+
 ### Chapter 18 boss: Kaede
 
 Published 2026-12-07. https://www.synqstudio.cloud/en/kagezan/news/boss-18-kaede Video: https://youtu.be/7lccW2EVWQg
