@@ -24,14 +24,14 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan/news</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
@@ -112,6 +112,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-19-hayate" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-19-hayate" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-19-hayate" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/kagezan/news/boss-20-akane</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-20-akane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-20-akane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-20-akane" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan/news/devlog-1</loc>
@@ -312,7 +319,7 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan" />
@@ -335,7 +342,7 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news" />
@@ -416,6 +423,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-19-hayate" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-19-hayate" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-19-hayate" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/kagezan/news/boss-20-akane</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/boss-20-akane" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/boss-20-akane" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/boss-20-akane" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/kagezan/news/devlog-1</loc>
