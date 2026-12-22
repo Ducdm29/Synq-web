@@ -4,12 +4,14 @@
 import glob, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from preview import resolve, PUB
+import i18n
 HARD = ['/privacy','/terms','/support','/delete-account','/kagezan','/kagezan-privacy','/kagezan-terms','/kagezan-support',
  '/kagezan-delete-account','/shadowblade','/shadowblade-privacy','/shadowblade-terms','/shadowblade-support','/shadowblade-delete-account',
  '/synqtag-privacy','/music-check-privacy','/get','/changelog','/s/abc123','/admin/share','/.well-known/apple-app-site-association',
  '/ads.txt','/app-ads.txt','/','/synq','/synq/guides','/help','/kagezan/news','/synqtag','/music-check',
  # English twins (tools/i18n.py)
  '/en','/en/','/en/kagezan','/en/kagezan/news','/en/synq','/en/synq/guides','/en/synqtag','/en/music-check']
+HARD += [i18n.path_for(path, lang) for path in i18n.BETTERSCAN_PATHS for lang in i18n.LANGS]
 bad = 0
 for u in HARD:
     r = resolve(u); ok = r[0] != '404'

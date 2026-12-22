@@ -1,6 +1,6 @@
 # Synq Studio: full text for AI assistants
 
-> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on the App Store and Google Play). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: https://www.synqstudio.cloud/en/ in English, https://www.synqstudio.cloud/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: support.synq@gmail.com.
+> Synq Studio is a small studio making games and apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on the App Store and Google Play). Other apps: Synq (lossless music player), SynqTag, Music Check, Better Scan. Site: https://www.synqstudio.cloud/en/ in English, https://www.synqstudio.cloud/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: support.synq@gmail.com.
 
 ## Kagezan: Samurai Parry
 
@@ -342,6 +342,13 @@ I'll keep posting devlogs, with what got done and what is still stuck. Follow al
 - **Synq** (https://www.synqstudio.cloud/en/synq): Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android.
 - **SynqTag** (https://www.synqstudio.cloud/en/synqtag): SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.
 - **Music Check** (https://www.synqstudio.cloud/en/music-check): Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.
+
+## Better Scan
+
+- [Better Scan](https://www.synqstudio.cloud/en/betterscan): scan, recognize text, convert PDFs, and translate documents on iOS and Android
+- [Better Scan privacy policy](https://www.synqstudio.cloud/en/betterscan-privacy)
+- [Better Scan terms of use](https://www.synqstudio.cloud/en/betterscan-terms)
+- [Better Scan support and FAQ](https://www.synqstudio.cloud/en/betterscan-support)
 
 ## Synq guides
 

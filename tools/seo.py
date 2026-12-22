@@ -46,6 +46,8 @@ CRUMBS = {
     '/support': ('Support', '/synq'), '/privacy': ('Privacy', '/synq'), '/terms': ('Terms', '/synq'), '/delete-account': ('Delete account', '/synq'),
     '/synqtag': ('SynqTag', '/'), '/synqtag-privacy': ('Privacy', '/synqtag'),
     '/music-check': ('Music Check', '/'), '/music-check-privacy': ('Privacy', '/music-check'),
+    '/betterscan': ('Better Scan', '/'), '/betterscan-privacy': ('Privacy', '/betterscan'),
+    '/betterscan-terms': ('Terms', '/betterscan'), '/betterscan-support': ('Support', '/betterscan'),
     '/help': ('Help', '/'),
 }
 

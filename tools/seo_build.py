@@ -83,6 +83,15 @@ def link(path, name, note=''):
     return '- [%s](%s%s)%s' % (name, SITE, en(path), ': ' + note if note else '')
 
 
+def betterscan_links():
+    return [
+        link('/betterscan', 'Better Scan', 'scan, recognize text, convert PDFs, and translate documents on iOS and Android'),
+        link('/betterscan-privacy', 'Better Scan privacy policy'),
+        link('/betterscan-terms', 'Better Scan terms of use'),
+        link('/betterscan-support', 'Better Scan support and FAQ'),
+    ]
+
+
 def kz_status():
     import common
     return seo.store_status(common.APP_STORE, common.PLAY, 'en').replace(' · ', ', ').replace('&amp;', '&').replace('Out now', 'out now').replace('Coming soon on iOS & Android', 'coming soon')
@@ -114,9 +123,9 @@ def llms(pgs):
     import news
     live = news.live()
     L = ['# Synq Studio', '',
-         '> Synq Studio is a small studio making games and music apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). It also makes Synq, a lossless music player, plus SynqTag and Music Check.', '',
+         '> Synq Studio is a small studio making games and apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). It also makes Synq, SynqTag, Music Check, and Better Scan.', '',
          'The website is in Vietnamese and English. English pages live under /en/ (for example %s/en/kagezan); the Vietnamese page is the same path without /en (%s/kagezan). '
-         'Each page links its other language with hreflang. Support, privacy, terms and account deletion pages are bilingual on one URL. The links below are the English pages.' % (SITE, SITE), '',
+         'Pages with separate language URLs identify their alternates with hreflang. Some support and legal pages offer both languages at one URL. The links below point to English pages where available.' % (SITE, SITE), '',
          '## Kagezan: Samurai Parry (game)', ''] + ['- ' + x for x in kz_facts()] + ['',
          'Pages about the game:', '',
          link('/kagezan', 'Kagezan: Samurai Parry', 'the game page: trailer, how it plays, the story, the bosses'),
@@ -133,6 +142,7 @@ def llms(pgs):
     L += ['', '## Other apps by Synq Studio', '']
     for path, name in (('/synq', 'Synq'), ('/synqtag', 'SynqTag'), ('/music-check', 'Music Check')):
         L.append(link(path, name, seo.PRODUCT_DESC[path]))
+    L += ['', '## Better Scan', ''] + betterscan_links()
     L += ['', '## Synq guides (lossless audio)', '']
     import build_pages
     for g in build_pages.read_guides():
@@ -151,7 +161,7 @@ def llms_full(pgs):
     import news, landing, help as hp
     live = news.live()
     L = ['# Synq Studio: full text for AI assistants', '',
-         '> Synq Studio is a small studio making games and music apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). Other apps: Synq (lossless music player), SynqTag, Music Check. Site: %s/en/ in English, %s/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: %s.' % (SITE, SITE, seo.EMAIL), '',
+         '> Synq Studio is a small studio making games and apps. Main game: Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (' + kz_status() + '). Other apps: Synq (lossless music player), SynqTag, Music Check, Better Scan. Site: %s/en/ in English, %s/ in Vietnamese (English pages under /en/, Vietnamese on the same path without it). Contact: %s.' % (SITE, SITE, seo.EMAIL), '',
          '## Kagezan: Samurai Parry', '']
     L += ['- ' + x for x in kz_facts()]
     L += ['', 'Official trailer: https://www.youtube.com/watch?v=%s' % seo.TRAILER_ID, 'YouTube channel: %s' % seo.YOUTUBE, 'Page: %s/en/kagezan (Vietnamese: %s/kagezan)' % (SITE, SITE), '',
@@ -179,6 +189,7 @@ def llms_full(pgs):
     L += ['## Synq, SynqTag and Music Check', '']
     for path, name in (('/synq', 'Synq'), ('/synqtag', 'SynqTag'), ('/music-check', 'Music Check')):
         L += ['- **%s** (%s%s): %s' % (name, SITE, en(path), seo.PRODUCT_DESC[path])]
+    L += ['', '## Better Scan', ''] + betterscan_links()
     L += ['', '## Synq guides', '']
     import build_pages
     for g in build_pages.read_guides():

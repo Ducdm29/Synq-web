@@ -4,7 +4,7 @@
    sitemap (URLs resolve locally, live news only, real lastmod), robots.txt, llms.txt / llms-full.txt, banned words.
    Languages (tools/i18n.py): <html lang> per page, canonical = the page's own URL, hreflang vi/en/x-default reciprocal and
    self-referencing, sitemap xhtml:link = the HTML's hreflang, one language per split page, EN pages link EN pages,
-   the VI/EN switch links = the hreflang pair, the store-linked pages stay bilingual on one URL."""
+   the VI/EN switch links = the hreflang pair, legacy store-linked pages stay bilingual on one URL."""
 import glob, html, json, os, re, sys, datetime, xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'kagezan'))
@@ -80,7 +80,7 @@ def walk(node, where, ctx):
         err('%s: dateModified before datePublished' % where)
 
 
-# Store-linked pages: one URL, both languages, JS toggle. Never split, never hreflang'd.
+# Legacy store-linked and utility pages: one URL, both languages, JS toggle.
 BILINGUAL = ['kagezan-privacy.html', 'kagezan-support.html', 'kagezan-terms.html', 'kagezan-delete-account.html', 'privacy.html', 'support.html',
              'terms.html', 'delete-account.html', 'synqtag-privacy.html', 'music-check-privacy.html', 'help.html', 'get.html', 'changelog.html']
 HREFLANG = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" />')
@@ -253,6 +253,10 @@ def check_sitemap(pages):
                 if os.path.isfile(os.path.join(PUB, d, 'kagezan', 'news', p['slug'] + '.html')): err('GATED post has a built page: %s%s' % (pre, p['slug']))
     for must in ('/', '/kagezan', '/kagezan/news', '/synq', '/synqtag', '/music-check', '/en/', '/en/kagezan', '/en/kagezan/news', '/en/synq', '/en/synqtag', '/en/music-check'):
         if SITE + must not in locs and not (must == '/' and SITE + '/' in locs): err('sitemap: missing ' + must)
+    for path in i18n.BETTERSCAN_PATHS:
+        for lang in i18n.LANGS:
+            route = i18n.path_for(path, lang)
+            if SITE + route not in locs: err('sitemap: missing ' + route)
     for bad in ('/404', '/s', '/admin/share', '/s.html'):
         if SITE + bad in locs: err('sitemap lists non-public page ' + bad)
     return len(locs)

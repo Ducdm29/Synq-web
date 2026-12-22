@@ -7,7 +7,8 @@ def t(vi, en):
 # page file (relative to public/, the Vietnamese file for split pages) -> highlighted nav key. Used by sync_chrome.py and i18n.py.
 ACTIVE = {'help.html': 'support', 'support.html': 'support', 'privacy.html': 'support', 'terms.html': 'support', 'delete-account.html': 'support',
           'synqtag-privacy.html': 'products', 'music-check-privacy.html': 'products', 'synqtag.html': 'products',
-          'music-check.html': 'products'}
+          'music-check.html': 'products', 'betterscan.html': 'products', 'betterscan-privacy.html': 'support',
+          'betterscan-terms.html': 'support', 'betterscan-support.html': 'support'}
 
 
 def active_for(rel):
@@ -70,12 +71,12 @@ def footer(theme="dark"):
   <div class="sq-foot">
     <div class="sq-col sq-about">
       <a class="sq-brand" href="/"><b>SYNQ</b> <span>Studio</span></a>
-      <p>{t("Studio nhỏ làm game và app nghe nhạc.", "A small studio making games and music apps.")}</p>
+      <p>{t("Studio nhỏ làm game và ứng dụng.", "A small studio making games and apps.")}</p>
       <a class="sq-mail" href="mailto:support.synq@gmail.com">support.synq@gmail.com</a>
     </div>
-    {col(("Sản phẩm","Products"), [("/kagezan","Kagezan","Kagezan"),("/kagezan/news","Tin Kagezan","Kagezan news"),("/synq","Synq","Synq"),("/synqtag","SynqTag","SynqTag"),("/music-check","Music Check","Music Check")])}
+    {col(("Sản phẩm","Products"), [("/kagezan","Kagezan","Kagezan"),("/kagezan/news","Tin Kagezan","Kagezan news"),("/synq","Synq","Synq"),("/synqtag","SynqTag","SynqTag"),("/music-check","Music Check","Music Check"),("/betterscan","Better Scan","Better Scan")])}
     {col(("Synq","Synq"), [("/synq/guides","Bài viết &amp; hướng dẫn","Articles &amp; guides"),("/changelog","Có gì mới","What’s new"),("/get","Tải Synq","Get Synq")])}
-    {col(("Hỗ trợ","Support"), [("/help","Trung tâm hỗ trợ","Help center"),("/support","Hỗ trợ Synq","Synq support"),("/kagezan-support","Hỗ trợ Kagezan","Kagezan support"),("/privacy","Quyền riêng tư","Privacy"),("/terms","Điều khoản","Terms"),("/delete-account","Xoá tài khoản","Delete account")])}
+    {col(("Hỗ trợ","Support"), [("/help","Trung tâm hỗ trợ","Help center"),("/support","Hỗ trợ Synq","Synq support"),("/kagezan-support","Hỗ trợ Kagezan","Kagezan support"),("/betterscan-support","Hỗ trợ Better Scan","Better Scan support"),("/privacy","Quyền riêng tư","Privacy"),("/terms","Điều khoản","Terms"),("/delete-account","Xoá tài khoản","Delete account")])}
   </div>
   <p class="sq-legal">© 2026 SYNQ Studio</p>
 </footer>

@@ -1,4 +1,4 @@
-"""Separate language URLs for the marketing pages.
+"""Separate language URLs for localized pages.
 
 Vietnamese stays on the existing URLs (lang="vi"), English lives under /en/... (lang="en"). Every split page carries a self canonical,
 hreflang vi + en + x-default (x-default = the Vietnamese URL), og:locale and og:locale:alternate.
@@ -17,7 +17,8 @@ LANGS = ('vi', 'en')
 OG_LOCALE = {'vi': 'vi_VN', 'en': 'en_US'}
 
 # Vietnamese paths that have an English twin under /en.
-SPLIT = {'/', '/kagezan', '/kagezan/news', '/synq', '/synq/guides', '/synqtag', '/music-check'}
+BETTERSCAN_PATHS = ('/betterscan', '/betterscan-privacy', '/betterscan-terms', '/betterscan-support')
+SPLIT = {'/', '/kagezan', '/kagezan/news', '/synq', '/synq/guides', '/synqtag', '/music-check', *BETTERSCAN_PATHS}
 SPLIT_PREFIX = ('/kagezan/news/', '/synq/guides/')
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 

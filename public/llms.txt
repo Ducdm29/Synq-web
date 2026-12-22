@@ -1,8 +1,8 @@
 # Synq Studio
 
-> Synq Studio is a small studio making games and music apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on the App Store and Google Play). It also makes Synq, a lossless music player, plus SynqTag and Music Check.
+> Synq Studio is a small studio making games and apps. Its main game is Kagezan: Samurai Parry, a free mobile samurai parry action game for iOS and Android (out now on the App Store and Google Play). It also makes Synq, SynqTag, Music Check, and Better Scan.
 
-The website is in Vietnamese and English. English pages live under /en/ (for example https://www.synqstudio.cloud/en/kagezan); the Vietnamese page is the same path without /en (https://www.synqstudio.cloud/kagezan). Each page links its other language with hreflang. Support, privacy, terms and account deletion pages are bilingual on one URL. The links below are the English pages.
+The website is in Vietnamese and English. English pages live under /en/ (for example https://www.synqstudio.cloud/en/kagezan); the Vietnamese page is the same path without /en (https://www.synqstudio.cloud/kagezan). Pages with separate language URLs identify their alternates with hreflang. Some support and legal pages offer both languages at one URL. The links below point to English pages where available.
 
 ## Kagezan: Samurai Parry (game)
 
@@ -53,6 +53,13 @@ Pages about the game:
 - [Synq](https://www.synqstudio.cloud/en/synq): Synq is a music player with true lossless audio, AutoEQ for 6,000+ headphones, synced lyrics and a tidy library. iOS and Android.
 - [SynqTag](https://www.synqstudio.cloud/en/synqtag): SynqTag edits song titles, artists, albums, covers and lyrics and writes them straight into your original music files. Batch editing, online cover and lyrics lookup, fully on-device. iOS and Android.
 - [Music Check](https://www.synqstudio.cloud/en/music-check): Music Check analyses your music files (codec, sample rate, spectrum, cutoff) and tells you whether they are genuine lossless or an MP3 disguised as FLAC. Includes a local music player. iOS and Android.
+
+## Better Scan
+
+- [Better Scan](https://www.synqstudio.cloud/en/betterscan): scan, recognize text, convert PDFs, and translate documents on iOS and Android
+- [Better Scan privacy policy](https://www.synqstudio.cloud/en/betterscan-privacy)
+- [Better Scan terms of use](https://www.synqstudio.cloud/en/betterscan-terms)
+- [Better Scan support and FAQ](https://www.synqstudio.cloud/en/betterscan-support)
 
 ## Synq guides (lossless audio)
 

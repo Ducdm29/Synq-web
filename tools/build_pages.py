@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates the bilingual new-design pages: / , /synq , /synq/guides.
+"""Generates the studio pages, Synq guides and Better Scan pages.
    Edit copy here, then:  python3 tools/build_pages.py && python3 tools/sync_chrome.py"""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -117,6 +117,7 @@ def home(lang=None):
         cell('note', ('Nghe nhạc', 'Music player'), 'Synq', ('Nghe nhạc lossless, tự chỉnh theo tai nghe của bạn.', 'Lossless music, tuned to your headphones.'), '/synq', ('Xem Synq', 'See Synq')),
         cell('tag', ('Công cụ', 'Tool'), 'SynqTag', ('Sửa tên bài, ảnh bìa và lời ngay trong file nhạc.', 'Fix song titles, covers and lyrics right inside the file.'), '/synqtag', ('Xem SynqTag', 'See SynqTag')),
         cell('lens', ('Công cụ', 'Tool'), 'Music Check', ('Xem file nhạc là lossless thật hay MP3 đội lốt.', 'Check if a file is real lossless or a disguised MP3.'), '/music-check', ('Xem Music Check', 'See Music Check')),
+        cell('scan', ('Tài liệu', 'Documents'), 'Better Scan', ('Quét giấy tờ, nhận dạng chữ và chỉnh sửa PDF.', 'Scan paper, recognize text, and edit PDFs.'), '/betterscan', ('Xem Better Scan', 'See Better Scan')),
     ])
     shots = ''.join(f"""<figure data-r style="--d:{i*.08}s">
         <img data-lang-block="vi" src="/store/shadowblade/vi_{f}.jpg" alt="{avi}" width="1280" height="720" loading="lazy" decoding="async" />
@@ -191,7 +192,7 @@ def home(lang=None):
     <p class="about-statement" data-words data-lang-block="en">We are a small studio. We make games and apps, fix what we do not like yet, and mostly have fun.</p>
     <div class="about-cols">
       <div data-r><h3>{t('Liên hệ', 'Contact')}</h3><p><a href="mailto:support.synq@gmail.com">support.synq@gmail.com</a></p></div>
-      <div data-r style="--d:.08s"><h3>{t('Hỗ trợ', 'Support')}</h3><p><a href="/support">{t('Hỗ trợ Synq', 'Synq support')}</a><br /><a href="/kagezan-support">{t('Hỗ trợ Kagezan', 'Kagezan support')}</a></p></div>
+      <div data-r style="--d:.08s"><h3>{t('Hỗ trợ', 'Support')}</h3><p><a href="/support">{t('Hỗ trợ Synq', 'Synq support')}</a><br /><a href="/kagezan-support">{t('Hỗ trợ Kagezan', 'Kagezan support')}</a><br /><a href="/betterscan-support">{t('Hỗ trợ Better Scan', 'Better Scan support')}</a></p></div>
       <div data-r style="--d:.16s"><h3>{t('Đọc thêm', 'Read more')}</h3><p><a href="/synq/guides">{t('Bài viết về nhạc lossless', 'Articles on lossless music')}</a><br /><a href="/changelog">{t('Synq có gì mới', 'What is new in Synq')}</a></p></div>
     </div>
   </section>
@@ -201,8 +202,8 @@ def home(lang=None):
 {footer('light')}
 """
     return head(('SYNQ Studio – Thêm vui mỗi ngày', 'SYNQ Studio - Make Every Day More Playful'),
-                ('SYNQ Studio là studio nhỏ làm game và app. Nhà của Kagezan, game samurai gạt đòn trên điện thoại, và Synq, app nghe nhạc lossless, cùng SynqTag và Music Check.',
-                 'SYNQ Studio is a small team. Home of Kagezan, a samurai parry game, and Synq, a lossless music player, plus SynqTag and Music Check.'),
+                ('SYNQ Studio làm game Kagezan, ứng dụng nghe nhạc lossless Synq và các công cụ SynqTag, Music Check, Better Scan.',
+                 'SYNQ Studio makes the samurai game Kagezan, the lossless music player Synq, and the tools SynqTag, Music Check, and Better Scan.'),
                 '/', 'studio', og='/img/studio-og.jpg', og_alt=('SYNQ Studio: Kagezan, Synq, SynqTag và Music Check', 'SYNQ Studio: Kagezan, Synq, SynqTag and Music Check'),
                 lang=lang) + body + TAIL
 
@@ -228,6 +229,9 @@ def help_page():
             ('/synqtag', 'Hỗ trợ và câu hỏi', 'Support and FAQ'), ('/synqtag-privacy', 'Quyền riêng tư', 'Privacy')]),
         block('lens', 'Music Check', ('Xem file nhạc có phải lossless thật.', 'Check if a file is real lossless.'), [
             ('/music-check', 'Hỗ trợ và thông tin', 'Support and info'), ('/music-check-privacy', 'Quyền riêng tư', 'Privacy')]),
+        block('scan', 'Better Scan', ('Quét, chuyển đổi và chỉnh sửa tài liệu.', 'Scan, convert, and edit documents.'), [
+            ('/betterscan-support', 'Hỗ trợ và câu hỏi', 'Support and FAQ'), ('/betterscan-privacy', 'Quyền riêng tư', 'Privacy'),
+            ('/betterscan-terms', 'Điều khoản', 'Terms')]),
     ])
     body = f"""{header('light', 'support')}
 <main id="main-content">
@@ -245,7 +249,7 @@ def help_page():
 
 {footer('light')}
 """
-    return head('Help - SYNQ Studio', 'Support, privacy, terms and account deletion for Kagezan, Synq, SynqTag and Music Check, plus how to reach SYNQ Studio.', '/help', 'studio') + body + TAIL
+    return head('Help - SYNQ Studio', 'Support and legal information for Kagezan, Synq, SynqTag, Music Check, and Better Scan, plus how to reach SYNQ Studio.', '/help', 'studio') + body + TAIL
 
 # ------------------------------------------------------------ SYNQ HUB
 def guides_index(gs, lang=None):
@@ -285,6 +289,8 @@ if __name__ == '__main__':
     open(os.path.join(PUB, '404.html'), 'w', encoding='utf-8').write(pages.not_found_page())
     import synq_pages
     synq_pages.build(PUB)
+    import betterscan_pages
+    betterscan_pages.build(PUB)
     print('guides', guides.build())
     print('built', len(gs), 'guides')
     import seo_build

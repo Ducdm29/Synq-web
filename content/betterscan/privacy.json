@@ -1,0 +1,140 @@
+{
+  "title": [
+    "Chính sách quyền riêng tư",
+    "Privacy Policy"
+  ],
+  "description": [
+    "Tìm hiểu cách Better Scan xử lý tài liệu trên thiết bị và dữ liệu liên quan đến Gemini, lượt tải mô hình, quảng cáo và giao dịch mua.",
+    "Learn how Better Scan processes documents on your device and handles data for Gemini, model downloads, advertising, and purchases."
+  ],
+  "intro": [
+    "Chính sách này áp dụng cho Better Scan trên iOS và Android (mã ứng dụng <code>{{PACKAGE_ID}}</code>), do Synq Studio phát hành. Ứng dụng không có tài khoản, SDK phân tích hay SDK báo cáo sự cố.",
+    "This policy applies to Better Scan for iOS and Android (app ID <code>{{PACKAGE_ID}}</code>), published by Synq Studio. The app has no accounts and no analytics or crash reporting SDKs."
+  ],
+  "sections": [
+    {
+      "title": [
+        "Tài liệu trên thiết bị",
+        "Documents on your device"
+      ],
+      "paragraphs": [
+        [
+          "Better Scan lưu tệp nhập, bản quét, chỉnh sửa, ảnh thu nhỏ, vị trí đọc, kết quả OCR và dịch, nội dung đang xử lý và cài đặt trong bộ nhớ của ứng dụng. Ứng dụng chỉ dùng camera và thư viện ảnh để quét hoặc nhập tài liệu.",
+          "Better Scan keeps imported files, scans, edits, thumbnails, reading positions, OCR and translation results, work in progress, and settings in app storage. It uses camera and photo access only to scan or import documents."
+        ],
+        [
+          "Nhận dạng chữ qua Apple Vision hoặc Google ML Kit, xử lý PDF, chạy mô hình đã cài và dịch bằng Apple Translation hoặc ML Kit đều chạy trên thiết bị. Gói ngôn ngữ và trình quét Android có thể cần tải lần đầu. Tệp nằm trên điện thoại trừ khi bạn xuất, chia sẻ, sao lưu hoặc chọn một tính năng Gemini như mô tả bên dưới.",
+          "OCR with Apple Vision or Google ML Kit, PDF processing, installed model inference, and translation with Apple Translation or ML Kit run on the device. Translation language packs and the Android scanner may need an initial download. Files stay on your phone unless you export, share, or back them up, or choose a Gemini feature as described below."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Google Gemini tùy chọn",
+        "Optional Google Gemini"
+      ],
+      "paragraphs": [
+        [
+          "Để dùng Gemini, bạn nhập khóa API của mình. Ứng dụng chỉ gửi yêu cầu trực tiếp đến Google khi bạn dùng một tính năng Gemini. Tùy tính năng, yêu cầu có thể gồm văn bản cần dịch, câu hỏi, đoạn bạn chọn hoặc đoạn trích liên quan, các lượt hỏi đáp gần đây, khối chữ OCR và tọa độ, ảnh trang tài liệu, ảnh chữ viết tay hoặc vùng đã đánh dấu, và hướng dẫn cho tác vụ. Gemini có thể dùng Google Search nếu bạn chọn tra web.",
+          "To use Gemini, you enter your own API key. The app sends requests directly to Google only when you use a Gemini feature. Depending on the feature, a request can include text to translate, your question, selected text or relevant document excerpts, recent conversation turns, OCR blocks and their positions, rendered page images, handwriting images or a marked region, and instructions for the task. Gemini can use Google Search when you choose a web-assisted answer."
+        ],
+        [
+          "Khóa được lưu bằng Keychain trên iOS hoặc bộ nhớ mã hóa dùng Android Keystore. Ứng dụng gửi khóa đến Google để xác thực yêu cầu, kiểm tra khóa và lấy danh sách mô hình khả dụng. Hãy dùng tính năng trên thiết bị cho tài liệu mật. Bạn có thể xóa khóa hoặc chuyển sang dịch trên thiết bị trong Cài đặt.",
+          "The key is stored using Keychain on iOS or encrypted storage backed by Android Keystore. The app sends the key to Google to authenticate requests, check the key, and list available models. Use on-device features for confidential documents. You can remove the key or switch to on-device translation in Settings."
+        ],
+        [
+          "Google xử lý yêu cầu theo <a href=\"https://ai.google.dev/gemini-api/terms\">Điều khoản Gemini API</a>. Tùy gói và khu vực, Google có thể lưu yêu cầu hoặc dùng nội dung để cải thiện dịch vụ.",
+          "Google handles requests under the <a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API terms</a>. Depending on your service tier and region, Google may retain requests or use content to improve its services."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Tải tệp và chẩn đoán Google ML Kit trên Android",
+        "Downloads and Android ML Kit diagnostics"
+      ],
+      "paragraphs": [
+        [
+          "Khi tải mô hình hoặc phông chữ, nguồn tải nhận thông tin kết nối thông thường như địa chỉ IP và tên tệp được yêu cầu. Nguồn chính là <code>models.synqstudio.cloud</code> của Synq Studio, chạy trên Cloudflare R2. Một số tệp có thể tải từ ModelScope, Hugging Face hoặc GitHub. Yêu cầu tải không kèm nội dung tài liệu hay dữ liệu cá nhân từ ứng dụng.",
+          "Model and font downloads send ordinary connection information, such as your IP address and the requested file, to the source. The main source is Synq Studio’s <code>models.synqstudio.cloud</code>, hosted on Cloudflare R2. Some files may come from ModelScope, Hugging Face, or GitHub. Download requests carry no document contents or personal data from the app."
+        ],
+        [
+          "Trên Android, Google ML Kit và các dịch vụ hỗ trợ có thể gửi đến Google thông tin thiết bị và ứng dụng, mức sử dụng và hiệu năng của SDK, mã nhận dạng của một số dịch vụ, và mã ngôn ngữ nhận dạng hoặc đã chọn. Xem <a href=\"https://developers.google.com/ml-kit/terms\">điều khoản ML Kit</a>.",
+          "On Android, Google ML Kit and supporting Google services can send device and app details, SDK usage and performance, identifiers for some services, and detected or configured language codes to Google. See the <a href=\"https://developers.google.com/ml-kit/terms\">ML Kit terms</a>."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Quảng cáo và sự đồng ý",
+        "Advertising and consent"
+      ],
+      "paragraphs": [
+        [
+          "Bản miễn phí dùng Google AdMob cho quảng cáo biểu ngữ, xen kẽ và quảng cáo nhận thưởng do bạn chọn xem. Ứng dụng yêu cầu quảng cáo không cá nhân hóa. Google Mobile Ads và User Messaging Platform có thể xử lý vị trí gần đúng suy ra từ IP, mã nhận dạng của thiết bị hoặc SDK, lựa chọn và thao tác đồng ý, lượt xem và chạm quảng cáo, dữ liệu chẩn đoán và hiệu năng để phân phối, đo lường quảng cáo, quản lý đồng ý và chống gian lận. Trên Android, dữ liệu có thể gồm mã quảng cáo. Trên iOS, ứng dụng không xin quyền truy cập IDFA.",
+          "The free version uses Google AdMob for banner, interstitial, and optional rewarded ads. The app requests non-personalized ads. Google Mobile Ads and the User Messaging Platform can process IP-based approximate location, device or SDK identifiers, consent choices and interactions, ad views and taps, and diagnostic and performance data to serve and measure ads, manage consent, and prevent fraud. On Android this may include the advertising ID. On iOS the app does not request permission to access the IDFA."
+        ],
+        [
+          "Nội dung tài liệu không đi kèm yêu cầu quảng cáo. Ứng dụng hỏi ý kiến đồng ý khi pháp luật yêu cầu, và khi Google cung cấp lựa chọn riêng tư quảng cáo, bạn mở được mục đó trong Cài đặt. Pro bỏ quảng cáo khi gói còn hiệu lực. Xem <a href=\"https://policies.google.com/privacy\">Chính sách quyền riêng tư của Google</a> và <a href=\"https://policies.google.com/technologies/partner-sites\">cách Google dùng thông tin từ ứng dụng sử dụng dịch vụ của họ</a>.",
+          "Document contents are kept out of ad requests. The app asks for consent where the law requires it, and when Google makes ad privacy options available, you can open them in Settings. Pro removes ads while active. See <a href=\"https://policies.google.com/privacy\">Google’s Privacy Policy</a> and <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses information from apps that use its services</a>."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Giao dịch mua",
+        "Purchases"
+      ],
+      "paragraphs": [
+        [
+          "Apple hoặc Google xử lý thuê bao theo tháng, giao dịch mua trọn đời và việc khôi phục qua tài khoản cửa hàng của bạn. Better Scan nhận thông tin gói và trạng thái giao dịch để bật Pro trên thiết bị. Synq Studio không nhận thông tin thẻ thanh toán. Xem <a href=\"/betterscan-terms\">Điều khoản sử dụng</a> để biết cách hủy, khôi phục hoặc yêu cầu hoàn tiền.",
+          "Apple or Google processes monthly subscriptions, lifetime purchases, and restoration through your store account. Better Scan receives plan and transaction status to enable Pro on your device. Synq Studio does not receive payment card details. See the <a href=\"/betterscan-terms\">Terms of Use</a> for cancellation, restoration, and refunds."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Sao lưu, chia sẻ và xóa dữ liệu",
+        "Backups, sharing, and deletion"
+      ],
+      "paragraphs": [
+        [
+          "Khi bạn chọn thư mục sao lưu, xuất bản sao, in hoặc chia sẻ tệp, ứng dụng chuyển nội dung đã chọn đến nhà cung cấp hoặc ứng dụng bạn chọn. Thư mục có thể nằm trên iCloud Drive hoặc một dịch vụ lưu trữ khác. Sao lưu tự động đã cấu hình có thể cập nhật thư mục sau khi thư viện thay đổi. Bản sao trong thư mục giữ tệp đã xóa trong 30 ngày rồi có thể dọn ở lần sao lưu tiếp theo. Tệp sao lưu chứa tài liệu và thông tin thư viện, hãy bảo vệ nó như tài liệu gốc.",
+          "When you choose a backup folder, export a backup, print, or share a file, the app transfers the selected content to the provider or app you choose. A backup folder may be in iCloud Drive or another storage provider. Configured automatic backups can update that folder after library changes. Folder backups can keep deleted files for 30 days, with cleanup on the next successful backup after that period. The portable backup contains library files and metadata; protect it as you would the original documents."
+        ],
+        [
+          "Bạn có thể xóa tài liệu khỏi thư viện, dọn tệp tạm và xóa khóa Gemini trong Cài đặt. Hãy xóa bản xuất hoặc bản sao lưu tại nơi đã lưu. Các bên nhận dữ liệu áp dụng chính sách lưu giữ của họ.",
+          "You can delete documents from the library, clear temporary files, and remove the Gemini key in Settings. Delete exported or backed-up copies at their destination. Services that receive data apply their own retention policies."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Trẻ em",
+        "Children"
+      ],
+      "paragraphs": [
+        [
+          "Better Scan không hướng đến trẻ em dưới 13 tuổi.",
+          "Better Scan is not directed at children under 13."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Liên hệ",
+        "Contact"
+      ],
+      "paragraphs": [
+        [
+          "Để hỏi về quyền riêng tư hoặc thực hiện quyền của bạn theo pháp luật, hãy liên hệ <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>.",
+          "For privacy questions or to exercise your applicable privacy rights, email <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>."
+        ],
+        [
+          "{{PUBLISHER_ADDRESS}}",
+          "{{PUBLISHER_ADDRESS}}"
+        ]
+      ]
+    }
+  ]
+}

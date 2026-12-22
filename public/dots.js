@@ -213,6 +213,15 @@
       ctx.moveTo(18, 30); ctx.lineTo(18, 20); ctx.lineTo(48, 20); ctx.lineTo(86, 58); ctx.lineTo(60, 84); ctx.lineTo(18, 42); ctx.lineTo(18, 30);
       ctx.closePath(); ctx.stroke();
       ctx.beginPath(); ctx.arc(34, 36, 5, 0, 7); ctx.stroke();
+    } else if (name === 'scan') {
+      ctx.lineWidth = 5.5; ctx.beginPath();
+      ctx.moveTo(30, 16); ctx.lineTo(16, 16); ctx.lineTo(16, 30);
+      ctx.moveTo(70, 16); ctx.lineTo(84, 16); ctx.lineTo(84, 30);
+      ctx.moveTo(84, 70); ctx.lineTo(84, 84); ctx.lineTo(70, 84);
+      ctx.moveTo(30, 84); ctx.lineTo(16, 84); ctx.lineTo(16, 70);
+      ctx.moveTo(32, 38); ctx.lineTo(68, 38);
+      ctx.moveTo(32, 50); ctx.lineTo(68, 50);
+      ctx.moveTo(32, 62); ctx.lineTo(56, 62); ctx.stroke();
     } else {
       ctx.lineWidth = 6.5; ctx.beginPath(); ctx.arc(40, 40, 26, 0, 7); ctx.stroke();
       ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(59, 59); ctx.lineTo(82, 82); ctx.stroke();

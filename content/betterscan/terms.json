@@ -1,0 +1,144 @@
+{
+  "title": [
+    "Điều khoản sử dụng",
+    "Terms of Use"
+  ],
+  "description": [
+    "Điều khoản Better Scan, gồm thuê bao Pro theo tháng, mua Pro trọn đời, hủy, khôi phục và hoàn tiền.",
+    "Better Scan terms, including monthly Pro subscriptions, lifetime purchases, cancellation, restoration, and refunds."
+  ],
+  "intro": [
+    "Điều khoản này áp dụng cho Better Scan trên iOS và Android (mã ứng dụng <code>{{PACKAGE_ID}}</code>), do Synq Studio phát hành. Bạn giữ các quyền của mình đối với tài liệu đưa vào ứng dụng. Chỉ sử dụng và chia sẻ nội dung khi bạn có quyền làm việc đó.",
+    "These terms apply to Better Scan for iOS and Android (app ID <code>{{PACKAGE_ID}}</code>), published by Synq Studio. You retain your rights in the documents you bring into the app. Only use and share content you have permission to use."
+  ],
+  "sections": [
+    {
+      "title": [
+        "Bản miễn phí và gói Pro",
+        "Free features and Pro"
+      ],
+      "paragraphs": [
+        [
+          "Bản miễn phí có quảng cáo và dấu mờ trên các tệp xuất có áp dụng. Khi có ưu đãi xem quảng cáo nhận thưởng, bạn có thể chọn xem để bỏ dấu mờ cho lượt xuất đó. Better Scan Pro bỏ quảng cáo và dấu mờ. Một số tính năng phụ thuộc vào thiết bị, hệ điều hành và gói ngôn ngữ hoặc mô hình đã tải.",
+          "The free version shows ads and adds a watermark to eligible exports. You can choose to watch a rewarded ad to remove the watermark for that export when the offer is available. Better Scan Pro removes ads and the watermark. Some features depend on your device, operating system, and downloaded language packs or models."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Các gói và giá",
+        "Plans and pricing"
+      ],
+      "paragraphs": [
+        [
+          "<strong>Better Scan Pro Monthly</strong> là thuê bao tự gia hạn hằng tháng. Giá ví dụ tại Hoa Kỳ là 1 USD mỗi tháng.",
+          "<strong>Better Scan Pro Monthly</strong> is an auto-renewing monthly subscription. An example US price is USD 1 per month."
+        ],
+        [
+          "<strong>Better Scan Pro Lifetime</strong> là gói mua một lần để dùng Pro trọn đời. Giá ví dụ tại Hoa Kỳ là 12 USD.",
+          "<strong>Better Scan Pro Lifetime</strong> is a one-time purchase for lifetime Pro access. An example US price is USD 12."
+        ],
+        [
+          "App Store hoặc Google Play đặt giá theo khu vực. Giá áp dụng và chu kỳ thanh toán của thuê bao được hiển thị trước khi bạn xác nhận mua. Khi xác nhận, khoản thanh toán được tính vào Apple ID hoặc tài khoản Google dùng để mua.",
+          "The App Store or Google Play sets local prices. You’ll see the applicable price and, for subscriptions, the billing period before confirming. Payment is charged to the Apple ID or Google account used to make the purchase."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Gia hạn và hủy thuê bao",
+        "Renewal and cancellation"
+      ],
+      "paragraphs": [
+        [
+          "Thuê bao tháng tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Bạn có thể quản lý hoặc hủy thuê bao trong phần cài đặt tài khoản trên App Store hoặc Google Play. Việc gỡ ứng dụng không hủy thuê bao.",
+          "The monthly subscription renews automatically unless you cancel at least 24 hours before the current period ends. Manage or cancel it in your App Store or Google Play account settings. Uninstalling the app does not cancel your subscription."
+        ],
+        [
+          "Nếu mua Pro trọn đời trong khi đang dùng thuê bao tháng, bạn cần quản lý hoặc hủy thuê bao tháng riêng trong tài khoản cửa hàng.",
+          "If you buy Lifetime Pro while subscribed, manage or cancel the monthly subscription separately in your store account."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Khôi phục giao dịch và hoàn tiền",
+        "Restoring purchases and refunds"
+      ],
+      "paragraphs": [
+        [
+          "Chọn <strong>Khôi phục giao dịch mua</strong> trong Cài đặt Better Scan và dùng cùng tài khoản cửa hàng đã mua. Apple hoặc Google xử lý yêu cầu hoàn tiền qua cửa hàng đã thanh toán.",
+          "Choose <strong>Restore Purchases</strong> in Better Scan Settings and use the same store account that made the purchase. Apple or Google handles refund requests through the store where you paid."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Giấy phép App Store",
+        "App Store license"
+      ],
+      "paragraphs": [
+        [
+          "Với bản Better Scan tải từ App Store, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Thỏa thuận cấp phép ứng dụng tiêu chuẩn (EULA) của Apple</a> cũng áp dụng cùng với các điều khoản này.",
+          "For Better Scan downloaded from the App Store, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple’s standard Licensed Application End User License Agreement (EULA)</a> also applies."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Google Gemini và chia sẻ tệp",
+        "Google Gemini and file sharing"
+      ],
+      "paragraphs": [
+        [
+          "Better Scan xử lý tài liệu trên thiết bị. Tệp nằm trên điện thoại trừ khi bạn xuất hoặc chia sẻ. Gemini là tùy chọn và dùng khóa API do bạn nhập. Khóa được lưu trên thiết bị. Văn bản hoặc ảnh trang chỉ được gửi cho Google khi bạn chọn một tính năng Gemini, theo <a href=\"https://ai.google.dev/gemini-api/terms\">Điều khoản Gemini API</a>.",
+          "Better Scan processes documents on your device. Files stay on your phone unless you export or share them. Gemini is optional and uses an API key you enter. The key is stored on your device. Text or page images are sent to Google only when you choose a Gemini feature, under the <a href=\"https://ai.google.dev/gemini-api/terms\">Gemini API terms</a>."
+        ],
+        [
+          "Bạn quản lý khóa, hạn mức và các khoản phí do Google tính. Bản sao lưu và tệp chia sẻ do nhà cung cấp bạn chọn tiếp nhận. Xem <a href=\"/betterscan-privacy\">Chính sách quyền riêng tư</a> để biết cách Better Scan xử lý dữ liệu.",
+          "You manage your key, quota, and any charges from Google. The providers you choose receive backed-up or shared copies. See the <a href=\"/betterscan-privacy\">Privacy Policy</a> for how Better Scan handles data."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Kiểm tra kết quả và giữ bản gốc",
+        "Review results and keep originals"
+      ],
+      "paragraphs": [
+        [
+          "Kết quả OCR, dịch, chuyển đổi và câu trả lời của AI có thể sai hoặc làm thay đổi bố cục. Hãy kiểm tra trước khi sử dụng hoặc chia sẻ và giữ bản gốc quan trọng. Các quyền của bạn theo pháp luật bảo vệ người tiêu dùng vẫn áp dụng.",
+          "OCR, translation, conversion, and AI answers can contain errors or change the layout. Review results before relying on or sharing them, and keep copies of important originals. Your rights under applicable consumer law still apply."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Trẻ em",
+        "Children"
+      ],
+      "paragraphs": [
+        [
+          "Better Scan không hướng đến trẻ em dưới 13 tuổi.",
+          "Better Scan is not directed at children under 13."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Liên hệ",
+        "Contact"
+      ],
+      "paragraphs": [
+        [
+          "Bạn có thể gửi câu hỏi về các điều khoản này đến <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>.",
+          "Send questions about these terms to <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>."
+        ],
+        [
+          "{{PUBLISHER_ADDRESS}}",
+          "{{PUBLISHER_ADDRESS}}"
+        ]
+      ]
+    }
+  ]
+}

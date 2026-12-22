@@ -1,0 +1,44 @@
+{
+  "title": ["Better Scan – Quét tài liệu, OCR và chuyển PDF sang Word", "Better Scan – Document Scanner, OCR and PDF to Word"],
+  "description": ["Better Scan quét và làm rõ tài liệu, nhận dạng chữ, chuyển PDF sang Word và dịch giữ bố cục trên iOS và Android.", "Scan and clean up documents, recognize text, convert PDFs to Word, and translate while preserving layout with Better Scan for iOS and Android."],
+  "headline": ["Quét tài liệu. Chỉnh sửa ngay trên điện thoại.", "Scan and edit documents on your phone."],
+  "intro": ["Dùng camera để quét giấy tờ hoặc mở tệp có sẵn. Làm rõ bản quét, sao chép chữ và chuyển tài liệu sang định dạng bạn cần.", "Scan paper with your camera or open an existing file. Clean up scans, copy text, and convert documents to the format you need."],
+  "galleryTitle": ["Từ bản quét đến tài liệu có thể chỉnh sửa", "From scan to editable document"],
+  "screenshots": {
+    "scan": ["Màn hình quét tài liệu bằng camera trong Better Scan", "Better Scan’s camera document scanner"],
+    "word": ["Chuyển PDF sang Word có thể chỉnh sửa", "Convert a PDF to an editable Word document"],
+    "translate": ["Dịch nội dung ngay trên bố cục gốc của trang", "Translate content in the original page layout"],
+    "ask": ["Đặt câu hỏi về nội dung tài liệu", "Ask a question about a document"]
+  },
+  "featuresTitle": ["Công cụ cho tài liệu của bạn", "Tools for your documents"],
+  "features": [
+    {
+      "title": ["Quét, làm rõ và nhận dạng chữ", "Scan, enhance, and recognize text"],
+      "text": ["Quét bằng camera hoặc nhập ảnh. Làm rõ bản quét và dùng OCR trên thiết bị để tìm hoặc sao chép chữ.", "Scan with the camera or import an image. Clean up the scan and use on-device OCR to find or copy the text."]
+    },
+    {
+      "title": ["Chuyển đổi định dạng", "Convert between formats"],
+      "text": ["Chuyển PDF sang Word có thể chỉnh sửa, chuyển bảng sang Excel hoặc xuất trang sang PowerPoint.", "Convert PDFs to editable Word files, extract tables to Excel, or export pages to PowerPoint."]
+    },
+    {
+      "title": ["Chỉnh sửa PDF", "Edit PDFs"],
+      "text": ["Xoay, sắp xếp, ghép, tách hoặc nén trang. Thêm chữ, hình, chữ ký hoặc con dấu.", "Rotate, reorder, merge, split, or compress pages. Add text, images, signatures, or stamps."]
+    },
+    {
+      "title": ["Dịch giữ bố cục", "Translate and keep the layout"],
+      "text": ["Dịch PDF, Word và văn bản. Một số ngôn ngữ cần tải gói dịch trước khi dùng trên thiết bị.", "Translate PDFs, Word documents, and text. Some languages need a download before on-device translation."]
+    },
+    {
+      "title": ["Hỏi về tài liệu", "Ask about a document"],
+      "text": ["Dùng khóa API Gemini của bạn để đặt câu hỏi về nội dung tài liệu khi cần.", "Use your own Gemini API key to ask questions about a document when you need to."]
+    },
+    {
+      "title": ["Nhận dạng chữ viết tay", "Recognize handwriting"],
+      "text": ["Chuyển ghi chú viết tay thành văn bản để sao chép và chỉnh sửa.", "Turn handwritten notes into text you can copy and edit."]
+    }
+  ],
+  "localTitle": ["Tệp nằm trên thiết bị", "Files stay on your device"],
+  "localText": ["Better Scan xử lý tài liệu trên thiết bị. Bạn quyết định khi nào xuất, chia sẻ hoặc gửi nội dung đến Google bằng tính năng Gemini tùy chọn.", "Better Scan processes documents on your device. You decide when to export, share, or send content to Google through an optional Gemini feature."],
+  "proTitle": ["Better Scan Pro", "Better Scan Pro"],
+  "proText": ["Bản miễn phí có quảng cáo và dấu mờ trên các tệp xuất có áp dụng. Pro bỏ quảng cáo và dấu mờ, với thuê bao tháng hoặc gói trọn đời trả một lần.", "The free version shows ads and watermarks on eligible exports. Pro removes both with a monthly subscription or a one-time lifetime purchase."]
+}

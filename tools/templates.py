@@ -18,6 +18,7 @@ BRANDS = {
     'synq': dict(name='Synq', href='/synq', og='/store/Synq_play_feature_1024x500.png', icon='/logo-mark.svg'),
     'synqtag': dict(name='SynqTag', href='/synqtag', og='/store/Synq_play_feature_1024x500.png', icon='/store/synqtag_icon.png'),
     'music-check': dict(name='Music Check', href='/music-check', og='/store/Synq_play_feature_1024x500.png', icon='/img/icon-musiccheck.webp'),
+    'betterscan': dict(name='Better Scan', href='/betterscan', og='/img/betterscan-og.jpg', icon='/img/betterscan-icon.png'),
 }
 ANCHOR_SECTION = 'Liên kết tới mục này / Link to this section'
 ANCHOR_QUESTION = 'Liên kết tới câu hỏi này / Link to this question'
@@ -88,7 +89,7 @@ def _h2_parts(h2):
     return (num.group(1) if num else ''), rest, rest          # single-language heading
 
 
-def legal_page(slug, title_en, desc_en, body, brand='kagezan', steps=False, cta=None, steps_section=0):
+def legal_page(slug, title_en, desc_en, body, brand='kagezan', steps=False, cta=None, steps_section=0, lang=None):
     """body: normalised legacy markup (page-hero, last-updated, policy-section*, optional contact-card)."""
     B = BRANDS[brand]
     hero_m = re.search(r'<section class="page-hero">\s*<span class="eyebrow">(.*?)</span>\s*(<h1.*?</h1>)\s*(<h1.*?</h1>)\s*(<p class="subtitle".*?</p>)\s*(<p class="subtitle".*?</p>)\s*</section>', body, re.S)
@@ -103,7 +104,8 @@ def legal_page(slug, title_en, desc_en, body, brand='kagezan', steps=False, cta=
         sid = slugify(en); k = 2
         while sid in seen: sid = '%s-%d' % (slugify(en), k); k += 1
         seen.add(sid)
-        toc += '<li><a href="#%s" data-toc="%s"><span class="lg-n">%s</span><span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></a></li>' % (sid, sid, num, vi, en)
+        toc_num = '<span class="lg-n">%s</span>' % num if num else ''
+        toc += '<li><a href="#%s" data-toc="%s">%s<span data-lang-block="vi">%s</span><span data-lang-block="en">%s</span></a></li>' % (sid, sid, toc_num, vi, en)
         inner = inner.strip(); extra = ""
         if steps and i == steps_section:
             inner = re.sub(r'<ul( data-lang-block="(?:vi|en)")', r'<ol class="lg-steps"\1', inner).replace('</ul>', '</ol>')
@@ -144,7 +146,7 @@ def legal_page(slug, title_en, desc_en, body, brand='kagezan', steps=False, cta=
 </main>""" % dict(eyebrow=eb, h1v=_pre(h1v.replace('<h1', '<h1 class="display"'), B['name']), h1e=_pre(h1e.replace('<h1', '<h1 class="display"'), B['name']),
                   sv=sv.replace('class="subtitle"', 'class="lg-sub"'), se=se.replace('class="subtitle"', 'class="lg-sub"'), upd=upd_m.group(1),
                   toclabel=t("Mục lục", "Contents"), toc=toc, secs=secs, contact=contact_html, top=t("Lên đầu trang", "Back to top"))
-    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js',))
+    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js',), lang=lang)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL
 
 
@@ -155,7 +157,7 @@ def _ans(lang, content):
     return '<p data-lang-block="%s">%s</p>' % (lang, content)
 
 
-def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact, links, back, mail_subject):
+def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact, links, back, mail_subject, lang=None):
     """h1, intro: (vi, en).  groups: [(id, vi, en, [(qid, qv, qe, av, ae), ...])].
     contact: dict(email, heading=(vi,en), hint=(vi,en)).  links: [(href, vi, en)].  back: (href, vi, en)."""
     B = BRANDS[brand]
@@ -169,6 +171,16 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
                       '<a class="lg-anchor" href="#%s" aria-label="%s">#</a><i class="fq-chev" aria-hidden="true"></i></summary>'
                       '<div class="fq-a"><div class="fq-a-in">%s%s</div></div></details>\n') % (qid, qv, qe, qid, ANCHOR_QUESTION, _ans('vi', av), _ans('en', ae))
         body += '<section class="lg-sec fq-group" id="%s" aria-labelledby="%s-h"><h2 id="%s-h">%s</h2>\n%s</section>\n' % (gid, gid, gid, t(gv, ge), items)
+    toc_markup = ''
+    if len(groups) > 1:
+        toc_markup = """      <aside class="lg-toc">
+        <details class="lg-toc-d" open>
+          <summary>%s</summary>
+          <nav aria-label="Mục lục / Contents"><ol>%s</ol></nav>
+        </details>
+      </aside>
+      <script>if(window.matchMedia&&matchMedia('(max-width:1023px)').matches)document.querySelector('.lg-toc-d').open=false;</script>
+""" % (t("Mục lục", "Contents"), toc)
     mailto = 'mailto:%s?subject=%s' % (email, mail_subject)
     main = """<main id="main-content">
   <div class="lg wrap">
@@ -183,15 +195,8 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
         <input id="fq-q" class="fq-input" type="search" autocomplete="off" data-ph-vi="Tìm câu hỏi…" data-ph-en="Search questions…" placeholder="Search questions…" />
       </div>
     </header>
-    <div class="lg-grid">
-      <aside class="lg-toc">
-        <details class="lg-toc-d" open>
-          <summary>%(toclabel)s</summary>
-          <nav aria-label="Mục lục / Contents"><ol>%(toc)s</ol></nav>
-        </details>
-      </aside>
-      <script>if(window.matchMedia&&matchMedia('(max-width:1023px)').matches)document.querySelector('.lg-toc-d').open=false;</script>
-      <article class="lg-body">
+    <div%(layout)s>
+%(toc)s      <article class="lg-body">
         <div class="fq-empty" role="status" hidden>%(empty)s</div>
 %(body)s
         <div class="lg-contact">
@@ -205,13 +210,14 @@ def faq_page(slug, title_en, desc_en, brand, eyebrow, h1, intro, groups, contact
       </article>
     </div>
   </div>
-</main>""" % dict(eyebrow=eyebrow, h1v=h1[0], h1e=h1[1], iv=intro[0], ie=intro[1], faq=t("Câu hỏi thường gặp", "Frequently asked questions"),
-                  toclabel=t("Mục lục", "Contents"), toc=toc, body=body, email=email, mailto=mailto,
+</main>""" % dict(eyebrow=eyebrow, h1v=h1[0], h1e=h1[1], iv=intro[0], ie=intro[1],
+                  faq=t("Câu hỏi thường gặp", "Frequently asked questions") if toc_markup else t("Tìm trong câu hỏi thường gặp", "Search the FAQ"),
+                  layout=' class="lg-grid"' if toc_markup else '', toc=toc_markup, body=body, email=email, mailto=mailto,
                   empty=t('Chưa có câu hỏi nào khớp. Gửi email cho chúng tôi: <a href="%s">%s</a>' % (mailto, email), 'No question matches yet. Email us: <a href="%s">%s</a>' % (mailto, email), 'p'),
                   need=t(*contact.get('label', ("Cần giúp?", "Need help?"))), reply=t(*contact['heading']), hint=t(*contact['hint']),
                   links=''.join('<li><a href="%s">%s</a></li>' % (h, t(v, e)) for h, v, e in links),
                   bh=back[0], bt=t(back[1], back[2]), top=t("Lên đầu trang", "Back to top"))
-    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js', 'faq.js'), ld=[seo.faq_nodes(main)])
+    page = head(title_en, desc_en, '/' + slug, 'studio legal', og=B['og'], icon=B['icon'], scripts=('legal.js', 'faq.js'), ld=[seo.faq_nodes(main, lang)], lang=lang)
     return page + header('light') + '\n' + main + '\n' + footer('light') + TAIL
 
 
