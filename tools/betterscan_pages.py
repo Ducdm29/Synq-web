@@ -60,7 +60,7 @@ def product(content, lang):
     page = head(
         content['title'], content['description'], PATH, 'studio betterscan', og=BRAND['og'],
         icon=BRAND['icon'], scripts=(), ld=[app], lang=lang,
-        og_alt=('Biểu tượng Better Scan với máy ảnh và trang tài liệu', 'Better Scan icon with a camera and a document'),
+        og_alt=('Biểu tượng Better Scan với điện thoại đang quét trang tài liệu', 'Better Scan icon with a phone scanning a document'),
         extra_head='  <link rel="stylesheet" href="/betterscan.css" />\n'
                    '  <meta property="og:image:width" content="1200" />\n'
                    '  <meta property="og:image:height" content="630" />\n',
