@@ -16,8 +16,8 @@ PACKAGE_ID = 'cloud.synqstudio.betterscan'
 EFFECTIVE_DATE = ('22 tháng 12 năm 2026', '22 December 2026')
 PUBLISHER_ADDRESS = ('Synq Studio, Việt Nam', 'Synq Studio, Vietnam')
 # Add the approved URLs here to enable official badges and schema links.
-APP_STORE = ''
-PLAY = ''
+APP_STORE = 'https://apps.apple.com/app/better-scan-pdf-to-word-ocr/id6850554715'
+PLAY = 'https://play.google.com/store/apps/details?id=cloud.synqstudio.betterscan.app'
 
 SUPPORT = (PATH + '-support', 'Hỗ trợ', 'Support')
 PRIVACY = (PATH + '-privacy', 'Chính sách quyền riêng tư', 'Privacy Policy')
