@@ -55,8 +55,8 @@
       ],
       "paragraphs": [
         [
-          "Khi tải mô hình hoặc phông chữ, nguồn tải nhận thông tin kết nối thông thường như địa chỉ IP và tên tệp được yêu cầu. Nguồn chính là <code>models.synqstudio.cloud</code> của Synq Studio, chạy trên Cloudflare R2. Một số tệp có thể tải từ ModelScope, Hugging Face hoặc GitHub. Yêu cầu tải không kèm nội dung tài liệu hay dữ liệu cá nhân từ ứng dụng.",
-          "Model and font downloads send ordinary connection information, such as your IP address and the requested file, to the source. The main source is Synq Studio’s <code>models.synqstudio.cloud</code>, hosted on Cloudflare R2. Some files may come from ModelScope, Hugging Face, or GitHub. Download requests carry no document contents or personal data from the app."
+          "Khi tải mô hình hoặc phông chữ, nguồn tải nhận thông tin kết nối thông thường như địa chỉ IP và tên tệp được yêu cầu. Nguồn chính là <code>models.synqstudio.cloud</code> của Synq Studio, chạy trên Cloudflare R2. Một số tệp có thể tải từ ModelScope, Hugging Face hoặc GitHub. Khi mở, ứng dụng cũng tải một tệp cấu hình nhỏ từ trang synqstudio.cloud, ví dụ để biết phiên bản nào cần cập nhật. Các yêu cầu tải không kèm nội dung tài liệu hay dữ liệu cá nhân từ ứng dụng.",
+          "Model and font downloads send ordinary connection information, such as your IP address and the requested file, to the source. The main source is Synq Studio’s <code>models.synqstudio.cloud</code>, hosted on Cloudflare R2. Some files may come from ModelScope, Hugging Face, or GitHub. When it opens, the app also downloads a small settings file from synqstudio.cloud, for example to learn which versions must be updated. Download requests carry no document contents or personal data from the app."
         ],
         [
           "Trên Android, Google ML Kit và các dịch vụ hỗ trợ có thể gửi đến Google thông tin thiết bị và ứng dụng, mức sử dụng và hiệu năng của SDK, mã nhận dạng của một số dịch vụ, và mã ngôn ngữ nhận dạng hoặc đã chọn. Xem <a href=\"https://developers.google.com/ml-kit/terms\">điều khoản ML Kit</a>.",

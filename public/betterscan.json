@@ -1,0 +1,9 @@
+{
+  "ads_on": true,
+  "banner_on": true,
+  "interstitial_gap_minutes": 3,
+  "interstitial_per_day": 6,
+  "interstitial_skip_jobs": 2,
+  "min_build_ios": 0,
+  "min_build_android": 0
+}
