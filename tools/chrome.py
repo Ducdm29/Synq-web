@@ -9,6 +9,7 @@ ACTIVE = {'help.html': 'support', 'support.html': 'support', 'privacy.html': 'su
           'synqtag-privacy.html': 'products', 'music-check-privacy.html': 'products', 'synqtag.html': 'products',
           'music-check.html': 'products', 'betterscan.html': 'products', 'betterscan-privacy.html': 'support',
           'betterscan-terms.html': 'support', 'betterscan-support.html': 'support',
+          'betterstorage.html': 'products', 'betterstorage-privacy.html': 'support', 'betterstorage-terms.html': 'support', 'betterstorage-support.html': 'support',
           'khactinh.html': 'products', 'khactinh-privacy.html': 'support', 'khactinh-support.html': 'support', 'khactinh-delete-account.html': 'support'}
 
 

@@ -43,6 +43,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan-terms" />
   </url>
   <url>
+    <loc>https://www.synqstudio.cloud/betterstorage</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/betterstorage-privacy</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-privacy" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/betterstorage-support</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-support" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-support" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/betterstorage-terms</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-terms" />
+  </url>
+  <url>
     <loc>https://www.synqstudio.cloud/changelog</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -77,6 +105,34 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterscan-terms" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterscan-terms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan-terms" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/betterstorage</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/betterstorage-privacy</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-privacy" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/betterstorage-support</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-support" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-support" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/betterstorage-terms</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterstorage-terms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterstorage-terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterstorage-terms" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/kagezan</loc>

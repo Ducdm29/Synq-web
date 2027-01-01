@@ -19,6 +19,7 @@ BRANDS = {
     'synqtag': dict(name='SynqTag', href='/synqtag', og='/store/Synq_play_feature_1024x500.png', icon='/store/synqtag_icon.png'),
     'music-check': dict(name='Music Check', href='/music-check', og='/store/Synq_play_feature_1024x500.png', icon='/img/icon-musiccheck.webp'),
     'betterscan': dict(name='Better Scan', href='/betterscan', og='/img/betterscan-og.jpg', icon='/img/betterscan-icon.png'),
+    'betterstorage': dict(name='Better Storage', href='/betterstorage', og='/img/betterstorage-og.jpg', icon='/img/betterstorage-icon.png'),
     'khactinh': dict(name='Khắc Tinh: Xâm Lấn', href='/khactinh', og='/img/khactinh-og.jpg', icon='/img/khactinh-icon.png'),
 }
 ANCHOR_SECTION = 'Liên kết tới mục này / Link to this section'

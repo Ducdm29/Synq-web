@@ -1,0 +1,62 @@
+{
+  "title": [
+    "Hỗ trợ Better Storage",
+    "Better Storage Support"
+  ],
+  "description": [
+    "Liên hệ Synq Studio để được hỗ trợ Better Storage. Câu hỏi thường gặp về xoá ảnh, lấy lại ảnh, quảng cáo, khôi phục Pro và hủy thuê bao.",
+    "Contact Synq Studio for Better Storage support. Answers about deleting photos, getting them back, ads, restoring Pro, and cancelling a subscription."
+  ],
+  "intro": [
+    "Câu trả lời nhanh cho Better Storage. Không thấy điều bạn cần thì gửi email đến <a href=\"mailto:{{CONTACT_EMAIL}}?subject=Better%20Storage%20support\">{{CONTACT_EMAIL}}</a>.",
+    "Quick answers for Better Storage. If yours is missing, email <a href=\"mailto:{{CONTACT_EMAIL}}?subject=Better%20Storage%20support\">{{CONTACT_EMAIL}}</a>."
+  ],
+  "hint": [
+    "Hãy ghi mẫu điện thoại, phiên bản hệ điều hành, phiên bản Better Storage và các bước dẫn đến lỗi.",
+    "Include your phone model, OS version, Better Storage version, and the steps that led to the problem."
+  ],
+  "questions": [
+    [
+      "restore-photo",
+      "Tôi lỡ xoá nhầm ảnh, lấy lại thế nào?",
+      "I deleted a photo by mistake. How do I get it back?",
+      "Ảnh và video đã xoá nằm trong mục Đã xóa gần đây của app Ảnh (iPhone) hoặc thùng rác của thư viện ảnh (Android) khoảng 30 ngày. Mở mục đó rồi chọn Khôi phục.",
+      "Deleted photos and videos stay in Recently Deleted in the Photos app (iPhone) or in your gallery’s trash (Android) for about 30 days. Open it and choose Recover or Restore."
+    ],
+    [
+      "space",
+      "Sao xoá rồi mà máy chưa trống thêm?",
+      "Why is there no extra space after deleting?",
+      "Trong khoảng 30 ngày đó ảnh vẫn chiếm chỗ. Muốn trống ngay, hãy xoá hẳn ảnh trong Đã xóa gần đây hoặc thùng rác. Ảnh chỉ nằm trên iCloud thì vốn không chiếm nhiều chỗ trên máy.",
+      "Photos still take up space during those 30 days. To free it now, empty Recently Deleted or the trash. Photos kept only in iCloud take little space on the phone to begin with."
+    ],
+    [
+      "batch",
+      "Sao app chỉ xoá 50 ảnh mỗi lần?",
+      "Why does the app delete 50 photos at a time?",
+      "Bản miễn phí xoá ảnh và video theo từng phần 50 mục. Xem một quảng cáo để xoá phần tiếp theo, hoặc dừng lại và bấm Xoá lần nữa sau. Gói Pro xoá hết trong một lần.",
+      "The free version deletes photos and videos in parts of 50. Watch an ad to delete the next part, or stop and press Delete again later. Pro deletes everything at once."
+    ],
+    [
+      "upload",
+      "Ảnh của tôi có bị tải lên đâu không?",
+      "Are my photos uploaded anywhere?",
+      "Không. Việc so ảnh diễn ra trên máy bạn.",
+      "No. Photos are compared on your device."
+    ],
+    [
+      "restore",
+      "Làm sao khôi phục gói Pro?",
+      "How do I restore Pro?",
+      "Đăng nhập cửa hàng bằng tài khoản đã mua, rồi trong Cài đặt của Better Storage mở Better Storage Pro và chọn <strong>Khôi phục</strong>.",
+      "Sign in to the store with the account you paid with. In Better Storage, open Settings, then Better Storage Pro, and choose <strong>Restore</strong>."
+    ],
+    [
+      "cancel",
+      "Làm sao hủy thuê bao hoặc xin hoàn tiền?",
+      "How do I cancel or request a refund?",
+      "Hủy trong phần quản lý gói của App Store hoặc Google Play, ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Gỡ ứng dụng không hủy thuê bao. Yêu cầu hoàn tiền gửi cho Apple hoặc Google qua cửa hàng bạn đã mua.",
+      "Cancel in your App Store or Google Play subscription settings at least 24 hours before the current period ends. Removing the app does not cancel. Refund requests go to Apple or Google through the store where you paid."
+    ]
+  ]
+}

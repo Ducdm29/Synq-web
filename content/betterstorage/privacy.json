@@ -1,0 +1,132 @@
+{
+ "title": [
+  "Chính sách quyền riêng tư",
+  "Privacy Policy"
+ ],
+ "description": [
+  "Better Storage xem ảnh và tài liệu ngay trên máy. Trang này nói rõ dữ liệu nào rời khỏi máy.",
+  "Better Storage checks photos and documents on your device. This page says what leaves it."
+ ],
+ "intro": [
+  "Chính sách này áp dụng cho Better Storage trên iOS và Android (mã ứng dụng <code>cloud.synqstudio.betterstorage</code>), do Synq Studio phát hành. Ứng dụng không có tài khoản, SDK phân tích hay SDK báo cáo sự cố.",
+  "This policy applies to Better Storage for iOS and Android (app ID <code>cloud.synqstudio.betterstorage</code>), published by Synq Studio. The app has no accounts and no analytics or crash reporting SDKs."
+ ],
+ "sections": [
+  {
+   "title": [
+    "Ảnh và video",
+    "Photos and videos"
+   ],
+   "paragraphs": [
+    [
+     "Ứng dụng xin quyền đọc thư viện để tìm ảnh trùng, ảnh gần giống, ảnh mờ, ảnh chụp màn hình và video nặng. Việc so sánh chạy trên máy. Ảnh và video không được tải lên máy chủ nào.",
+     "The app asks for library access to find duplicates, similar shots, blurry photos, screenshots, and large videos. The comparison runs on the device. Photos and videos are not uploaded to any server."
+    ],
+    [
+     "Để lần sau quét nhanh hơn, ứng dụng lưu trong bộ nhớ riêng một bảng số đo của từng ảnh (dấu vân ảnh, màu, độ nét, dung lượng). Bảng này không chứa ảnh và mất khi bạn gỡ ứng dụng.",
+     "To make the next scan faster, the app keeps measurements of each photo (a fingerprint, colors, sharpness, size) in its private storage. They contain no pictures and are removed when you uninstall the app."
+    ],
+    [
+     "Ứng dụng chỉ xoá những mục bạn chọn, sau khi bạn xác nhận với hệ điều hành. Ảnh đã xoá nằm trong Đã xóa gần đây (iPhone) hoặc thùng rác (Android) khoảng 30 ngày.",
+     "The app deletes only what you select, after you confirm with the operating system. Deleted photos stay in Recently Deleted (iPhone) or the trash (Android) for about 30 days."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Tài liệu",
+    "Documents"
+   ],
+   "paragraphs": [
+    [
+     "Ứng dụng chỉ thấy những thư mục bạn tự chọn, và đọc tên, dung lượng, ngày của tệp. Khi có các tệp cùng dung lượng, ứng dụng đọc nội dung ngay trên máy để biết chúng có giống hệt nhau không. Nội dung không được lưu lại hay gửi đi đâu. Khi bạn chạm vào một tệp, trình xem của máy sẽ mở tệp đó. Bạn bỏ thư mục khỏi danh sách bất cứ lúc nào.",
+     "The app sees only the folders you pick, and reads file names, sizes, and dates. When files have the same size, the app reads their contents on the device to tell whether they are identical. The contents are not stored or sent anywhere. When you tap a file, your device's viewer opens it. You can remove a folder from the list at any time."
+    ],
+    [
+     "Trên Android, và ở những thư mục iPhone không có thùng rác, tệp bị xoá hẳn. Ứng dụng báo rõ trước khi xoá.",
+     "On Android, and in iPhone folders without a trash, files are deleted permanently. The app says so before deleting."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Quảng cáo và sự đồng ý",
+    "Advertising and consent"
+   ],
+   "paragraphs": [
+    [
+     "Bản miễn phí dùng Google AdMob cho quảng cáo biểu ngữ, quảng cáo toàn màn hình giữa hai việc và quảng cáo có tặng thưởng mà bạn tự chọn xem để xoá phần tiếp theo. Google Mobile Ads và User Messaging Platform có thể xử lý vị trí gần đúng suy ra từ IP, mã nhận dạng của thiết bị hoặc SDK, lựa chọn đồng ý, lượt xem và chạm quảng cáo, dữ liệu chẩn đoán và hiệu năng để phân phối, đo lường quảng cáo và chống gian lận. Trên Android, dữ liệu có thể gồm mã quảng cáo. Trên iPhone, dữ liệu chỉ gồm IDFA khi bạn cho phép theo dõi.",
+     "The free version uses Google AdMob for banner ads, full-screen ads shown between tasks, and rewarded ads you choose to watch to delete the next part. Google Mobile Ads and the User Messaging Platform can process IP-based approximate location, device or SDK identifiers, consent choices, ad views and taps, and diagnostic and performance data to serve and measure ads and prevent fraud. On Android this may include the advertising ID. On iPhone it includes the IDFA only if you allow tracking."
+    ],
+    [
+     "Ảnh, video, tài liệu và kết quả quét không đi kèm yêu cầu quảng cáo. Nếu bạn từ chối theo dõi, ứng dụng vẫn hoạt động như cũ. Ở nơi pháp luật yêu cầu, bạn đổi lựa chọn trong Cài đặt của ứng dụng, mục Quyền riêng tư quảng cáo. Bản Pro không tải quảng cáo. Xem <a href=\"https://policies.google.com/technologies/partner-sites\">cách Google dùng dữ liệu</a>.",
+     "Photos, videos, documents, and scan results are never part of an ad request. If you decline tracking, the app works the same. Where the law requires it, you can change your choice in the app's Settings under Ad privacy choices. Pro loads no ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses data</a>."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Giao dịch mua",
+    "Purchases"
+   ],
+   "paragraphs": [
+    [
+     "Apple hoặc Google xử lý thanh toán. Ứng dụng chỉ nhận trạng thái gói của bạn để mở Pro, và lưu trạng thái đó trên máy. Chúng tôi không nhận thông tin thẻ.",
+     "Apple or Google processes payments. The app receives only the status of your plan to unlock Pro, and stores it on the device. We receive no card details."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Kết nối khác",
+    "Other connections"
+   ],
+   "paragraphs": [
+    [
+     "Ứng dụng tải một tệp cấu hình nhỏ từ <code>www.synqstudio.cloud</code> (ví dụ khoảng cách giữa hai quảng cáo). Máy chủ nhận thông tin kết nối thông thường như địa chỉ IP. Yêu cầu không kèm dữ liệu nào của bạn.",
+     "The app downloads a small configuration file from <code>www.synqstudio.cloud</code> (for example the time between two ads). The server receives ordinary connection information such as your IP address. The request carries none of your data."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Lưu giữ và xoá",
+    "Retention and deletion"
+   ],
+   "paragraphs": [
+    [
+     "Dữ liệu của ứng dụng nằm trên máy và mất khi bạn gỡ ứng dụng. Riêng trên iPhone, trạng thái Pro nằm trong Keychain nên có thể vẫn còn sau khi gỡ. Chúng tôi không giữ bản sao nào.",
+     "App data stays on the device and is removed when you uninstall the app. On iPhone, Pro status is kept in the Keychain and may remain after uninstalling. We keep no copies."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Trẻ em",
+    "Children"
+   ],
+   "paragraphs": [
+    [
+     "Better Storage không hướng đến trẻ em dưới 13 tuổi.",
+     "Better Storage is not directed at children under 13."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Liên hệ",
+    "Contact"
+   ],
+   "paragraphs": [
+    [
+     "Câu hỏi về chính sách này: <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>.",
+     "Questions about this policy: <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>."
+    ],
+    [
+     "{{PUBLISHER_ADDRESS}}",
+     "{{PUBLISHER_ADDRESS}}"
+    ]
+   ]
+  }
+ ]
+}

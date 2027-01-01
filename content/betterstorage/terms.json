@@ -1,0 +1,104 @@
+{
+ "title": [
+  "Điều khoản sử dụng",
+  "Terms of Use"
+ ],
+ "description": [
+  "Điều khoản Better Storage, gồm gói Pro theo tháng, mua Pro trọn đời, hủy, khôi phục và hoàn tiền.",
+  "Better Storage terms, including monthly Pro, lifetime purchases, cancellation, restoration, and refunds."
+ ],
+ "intro": [
+  "Điều khoản này áp dụng cho Better Storage trên iOS và Android (mã ứng dụng <code>cloud.synqstudio.betterstorage</code>), do Synq Studio phát hành.",
+  "These terms apply to Better Storage for iOS and Android (app ID <code>cloud.synqstudio.betterstorage</code>), published by Synq Studio."
+ ],
+ "sections": [
+  {
+   "title": [
+    "Bạn quyết định xoá gì",
+    "You decide what is deleted"
+   ],
+   "paragraphs": [
+    [
+     "Ứng dụng gợi ý ảnh trùng, ảnh gần giống và tệp lâu không dùng. Gợi ý có thể sai, nên hãy xem lại trước khi xoá. Ảnh đã xoá lấy lại được từ Đã xóa gần đây hoặc thùng rác trong khoảng 30 ngày. Tài liệu có thể mất hẳn, và ứng dụng báo rõ khi đó là trường hợp này. Hãy sao lưu những gì quan trọng.",
+     "The app suggests duplicates, similar shots, and files you have not used for a long time. Suggestions can be wrong, so review them before deleting. Deleted photos can be restored from Recently Deleted or the trash for about 30 days. Documents may be deleted permanently, and the app says so when that is the case. Keep a backup of anything important."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Bản miễn phí và gói Pro",
+    "Free version and Pro"
+   ],
+   "paragraphs": [
+    [
+     "Mọi chức năng đều dùng được miễn phí. Bản miễn phí có quảng cáo biểu ngữ và quảng cáo toàn màn hình, và xoá ảnh, video theo từng phần (hiện là 50 mục); bạn có thể xem một quảng cáo để xoá phần tiếp theo. Better Storage Pro bỏ toàn bộ quảng cáo và xoá mọi mục đã chọn trong một lần.",
+     "Every feature is free to use. The free version shows banner ads and full-screen ads, and deletes photos and videos in parts (currently 50 items); you can watch an ad to delete the next part. Better Storage Pro removes all ads and deletes everything you selected at once."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Các gói và giá",
+    "Plans and pricing"
+   ],
+   "paragraphs": [
+    [
+     "<strong>Better Storage Pro theo tháng</strong> là thuê bao tự gia hạn hằng tháng. <strong>Better Storage Pro trọn đời</strong> là gói mua một lần. App Store hoặc Google Play đặt giá theo khu vực và hiển thị giá trước khi bạn xác nhận. Khoản thanh toán được tính vào tài khoản cửa hàng dùng để mua.",
+     "<strong>Better Storage Pro Monthly</strong> is an auto-renewing monthly subscription. <strong>Better Storage Pro Lifetime</strong> is a one-time purchase. The App Store or Google Play sets local prices and shows them before you confirm. Payment is charged to the store account used to buy."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Gia hạn và hủy",
+    "Renewal and cancellation"
+   ],
+   "paragraphs": [
+    [
+     "Thuê bao tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Bạn hủy trong phần cài đặt tài khoản của App Store hoặc Google Play. Gỡ ứng dụng không hủy thuê bao. Nếu mua Pro trọn đời khi đang có thuê bao, bạn cần tự hủy thuê bao.",
+     "The subscription renews automatically unless you cancel at least 24 hours before the current period ends. Cancel in your App Store or Google Play account settings. Uninstalling the app does not cancel it. If you buy Lifetime while subscribed, cancel the subscription yourself."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Khôi phục và hoàn tiền",
+    "Restoring and refunds"
+   ],
+   "paragraphs": [
+    [
+     "Chọn <strong>Khôi phục</strong> ở màn mua gói, bằng đúng tài khoản cửa hàng đã mua. Apple hoặc Google xử lý yêu cầu hoàn tiền.",
+     "Choose <strong>Restore</strong> on the purchase screen, using the store account that made the purchase. Apple or Google handles refund requests."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Giấy phép App Store",
+    "App Store license"
+   ],
+   "paragraphs": [
+    [
+     "Với bản tải từ App Store, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Thỏa thuận cấp phép tiêu chuẩn (EULA) của Apple</a> cũng áp dụng.",
+     "For the App Store version, <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Apple's standard End User License Agreement (EULA)</a> also applies."
+    ]
+   ]
+  },
+  {
+   "title": [
+    "Liên hệ",
+    "Contact"
+   ],
+   "paragraphs": [
+    [
+     "Câu hỏi về điều khoản: <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>. Các quyền của bạn theo luật bảo vệ người tiêu dùng vẫn áp dụng.",
+     "Questions about these terms: <a href=\"mailto:{{CONTACT_EMAIL}}\">{{CONTACT_EMAIL}}</a>. Your rights under consumer law still apply."
+    ],
+    [
+     "{{PUBLISHER_ADDRESS}}",
+     "{{PUBLISHER_ADDRESS}}"
+    ]
+   ]
+  }
+ ]
+}

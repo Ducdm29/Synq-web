@@ -1,0 +1,10 @@
+{
+  "ads_on": true,
+  "banner_on": true,
+  "break_gap_seconds": 60,
+  "break_per_day": 30,
+  "break_skip_first": 1,
+  "delete_batch": 50,
+  "min_build_ios": 0,
+  "min_build_android": 0
+}

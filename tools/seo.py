@@ -48,6 +48,8 @@ CRUMBS = {
     '/music-check': ('Music Check', '/'), '/music-check-privacy': ('Privacy', '/music-check'),
     '/betterscan': ('Better Scan', '/'), '/betterscan-privacy': ('Privacy', '/betterscan'),
     '/betterscan-terms': ('Terms', '/betterscan'), '/betterscan-support': ('Support', '/betterscan'),
+    '/betterstorage': ('Better Storage', '/'), '/betterstorage-privacy': ('Privacy', '/betterstorage'),
+    '/betterstorage-terms': ('Terms', '/betterstorage'), '/betterstorage-support': ('Support', '/betterstorage'),
     '/khactinh': ('Khắc Tinh', '/'), '/khactinh-privacy': ('Privacy', '/khactinh'),
     '/khactinh-support': ('Support', '/khactinh'), '/khactinh-delete-account': ('Delete account', '/khactinh'),
     '/help': ('Help', '/'),
