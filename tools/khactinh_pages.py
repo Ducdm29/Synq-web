@@ -59,25 +59,34 @@ def privacy():
             ('Dữ liệu lưu trên máy chủ', 'What we store on our server', items(
                 ['<strong>Tài khoản khách:</strong> một mã và khoá tài khoản ngẫu nhiên, tên và ảnh bạn chọn, số cúp, hạng và kết quả mùa, số trận đã đánh, đã thắng và bỏ ngang, lần dùng tài khoản gần nhất.',
                  '<strong>Nếu bạn liên kết Google hoặc Apple:</strong> chỉ mã người dùng mà Google hoặc Apple cấp riêng cho game, để tìm lại tài khoản trên máy khác, cùng bản chép tiến trình như thẻ, xu và cài đặt. Với Apple, chúng tôi giữ thêm một mã chỉ dùng để huỷ đăng nhập khi bạn xoá tài khoản. Chúng tôi không xin và không lưu email, tên thật, ảnh hay mật khẩu.',
-                 '<strong>Báo cáo tên:</strong> nếu bạn báo cáo tên của người khác, hoặc người khác báo cáo tên bạn, chúng tôi giữ tên đó và mã tài khoản của hai bên tối đa 90 ngày để xem lại. Tên nào bị gỡ thì được nhớ tới khi tài khoản bị xoá, để tài khoản đó không đặt lại được.'],
+                 '<strong>Báo cáo tên:</strong> nếu bạn báo cáo tên của người khác, hoặc người khác báo cáo tên bạn, chúng tôi giữ tên đó và mã tài khoản của hai bên tối đa 90 ngày để xem lại. Tên nào bị gỡ thì được nhớ tới khi tài khoản bị xoá, để tài khoản đó không đặt lại được.',
+                  '<strong>Khi bạn mua gói:</strong> App Store hoặc Google Play lo việc thanh toán. Game gửi biên lai lên máy chủ để kiểm tra, máy chủ giữ mã đơn hàng để một đơn không được giao hai lần. Chúng tôi không thấy số thẻ hay thông tin thanh toán của bạn.'],
                 ['<strong>Your guest account:</strong> a random account code and key, the name and picture you choose, your trophies, rank and season results, battles played, won and left early, and when the account was last used.',
                  '<strong>If you link Google or Apple:</strong> only the user code that Google or Apple gives us for this game, so we can find your account on another device, plus a copy of your progress such as cards, coins and settings. For Apple we also keep a code used only to disconnect the sign-in when you delete your account. We do not ask for or store your email address, real name, photo or password.',
-                 '<strong>Name reports:</strong> if you report a player\'s name, or others report yours, we keep the name and the account codes of both players for up to 90 days so we can review it. If a name is removed, we remember it until the account is deleted so it cannot be used again there.'])),
+                 '<strong>Name reports:</strong> if you report a player\'s name, or others report yours, we keep the name and the account codes of both players for up to 90 days so we can review it. If a name is removed, we remember it until the account is deleted so it cannot be used again there.',
+                  '<strong>If you buy a pack:</strong> the App Store or Google Play handles the payment. The game sends the receipt to our server to check it, and the server keeps the order code so an order cannot be delivered twice. We never see your card number or payment details.'])),
             ('Dữ liệu nằm trên máy của bạn', 'What stays on your device', para(
-                'Tiến trình, cài đặt và khoá của tài khoản khách nằm trong bộ nhớ của app hoặc trình duyệt. Game không đặt cookie quảng cáo hay theo dõi.',
-                'Your progress, settings and guest account key are kept in the storage of your app or browser. The game does not set advertising or tracking cookies.')),
+                'Tiến trình, cài đặt và khoá của tài khoản khách nằm trong bộ nhớ của app hoặc trình duyệt. Bản web không có quảng cáo của bên thứ ba và không đặt cookie quảng cáo.',
+                'Your progress, settings and guest account key are kept in the storage of your app or browser. The web version has no third-party ads and sets no advertising cookies.')),
+            ('Quảng cáo trong app iPhone và Android', 'Ads in the iPhone and Android apps', para(
+                'App dùng Google AdMob để hiện video có thưởng (chỉ khi bạn bấm xem) và quảng cáo toàn màn hình sau một số màn chiến dịch. Để chọn quảng cáo, đo lường và chống gian lận, Google có thể thu thập mã quảng cáo hoặc mã thiết bị, địa chỉ IP và vị trí gần đúng suy ra từ đó, tương tác với quảng cáo và dữ liệu chẩn đoán. Xem thêm <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google dùng dữ liệu</a>.',
+                'The apps use Google AdMob to show reward videos, which play only when you choose one, and full-screen ads after some campaign stages. To choose ads, measure them and prevent fraud, Google may collect your advertising ID or device ID, your IP address and the approximate location it suggests, how you interact with ads, and diagnostic data. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data</a>.')
+             + para('Trên iPhone, app hỏi trước khi cho phép theo dõi. Bạn từ chối thì vẫn chơi bình thường, quảng cáo chỉ không dựa trên việc theo dõi. Ở những vùng luật yêu cầu, app hỏi bạn đồng ý trước khi hiện quảng cáo, và bạn đổi lại được trong Cài đặt của game. Trên Android, bạn có thể xoá mã quảng cáo trong cài đặt của máy.',
+                    'On iPhone, the app asks before any tracking. If you say no, you can still play and ads are not based on tracking. Where the law requires it, the app asks for your consent before showing ads, and you can change your choice in the game settings. On Android, you can delete your advertising ID in the phone settings.')),
             ('Người chơi khác thấy gì', 'What other players see', para(
                 'Người khác thấy tên, ảnh, số cúp và nước đi của bạn trong trận và trên bảng xếp hạng. Nếu không muốn lộ tên thật thì bạn đừng đặt tên thật.',
                 'Other players see your name, picture, trophies and moves in battle and on the leaderboard. Please do not use your real name if you do not want others to see it.')),
             ('Dịch vụ chúng tôi dùng', 'Services we rely on', items(
                 ['<strong>Cloudflare</strong> chạy máy chủ và bản web của game. Cloudflare xử lý địa chỉ IP để đưa game tới bạn và chặn phá hoại. Chúng tôi không lưu địa chỉ IP kèm tài khoản.',
-                 '<strong>Đăng nhập Google hoặc Apple</strong> chỉ dùng khi bạn chọn.'],
+                 '<strong>Đăng nhập Google hoặc Apple</strong> chỉ dùng khi bạn chọn.',
+                  '<strong>App Store và Google Play</strong> lo việc thanh toán khi bạn mua gói.', '<strong>Google AdMob</strong> hiện quảng cáo trong app iPhone và Android.'],
                 ['<strong>Cloudflare</strong> hosts our server and the web version of the game. It processes your IP address to deliver the game and block abuse. We do not save your IP address with your account.',
-                 '<strong>Google or Apple sign-in</strong> is used only if you choose it.'])
-             + para('Chúng tôi không bán dữ liệu cá nhân của bạn.', 'We do not sell your personal data.')),
+                 '<strong>Google or Apple sign-in</strong> is used only if you choose it.',
+                  '<strong>The App Store and Google Play</strong> handle payment when you buy a pack.', '<strong>Google AdMob</strong> shows ads in the iPhone and Android apps.'])
+             + para('Chúng tôi không bán dữ liệu cá nhân của bạn lấy tiền.', 'We do not sell your personal data for money.')),
             ('Lưu bao lâu và cách xoá', 'How long we keep it, and how to delete it', para(
-                f'Tài khoản được giữ tới khi bạn xoá. Muốn xoá, mở Hồ sơ trong game rồi chọn <strong>Xoá tài khoản</strong>, hoặc dùng <a href="{DELETE[0]}">trang xoá tài khoản</a>. Tài khoản, tên, cúp, tiến trình và liên kết Google, Apple được xoá khỏi kho dữ liệu của game ngay, và khỏi bản sao lưu tự động của Cloudflare trong vòng 30 ngày.',
-                f'We keep your account until you delete it. To delete it, open your profile in the game and choose <strong>Delete account</strong>, or use the <a href="{DELETE[0]}">account deletion page</a>. The account, name, trophies, saved progress and Google or Apple links are removed from our game database right away, and from Cloudflare\'s automatic backups within 30 days.')
+                f'Tài khoản được giữ tới khi bạn xoá. Muốn xoá, mở Hồ sơ trong game rồi chọn <strong>Xoá tài khoản</strong>, hoặc dùng <a href="{DELETE[0]}">trang xoá tài khoản</a>. Tài khoản, tên, cúp, tiến trình và liên kết Google, Apple được xoá khỏi kho dữ liệu của game ngay, và khỏi bản sao lưu tự động của Cloudflare trong vòng 30 ngày. Nếu bạn từng mua gói, máy chủ vẫn giữ mã đơn hàng nhưng gỡ mã tài khoản khỏi đó.',
+                f'We keep your account until you delete it. To delete it, open your profile in the game and choose <strong>Delete account</strong>, or use the <a href="{DELETE[0]}">account deletion page</a>. The account, name, trophies, saved progress and Google or Apple links are removed from our game database right away, and from Cloudflare\'s automatic backups within 30 days. If you bought a pack, the order code stays on the server with your account code removed.')
              + para(f'Nếu không mở được game hoặc muốn xin bản sao dữ liệu, hãy gửi email tới {MAIL} kèm tên trong game. Chúng tôi có thể hỏi thêm một chi tiết để biết đúng là tài khoản của bạn.',
                     f'If you cannot open the game, or want a copy of your data, email {MAIL} with your in-game name. We may ask for a detail that shows the account is yours.')),
             ('Trẻ em', 'Children', para(
@@ -112,8 +121,8 @@ def delete():
                 'Tài khoản, tên, ảnh, cúp, hạng, số trận, tiến trình đã lưu (thẻ, xu, tinh thể), liên kết Google hoặc Apple, và các báo cáo tên do bạn gửi hoặc về bạn. Xoá ngay và không lấy lại được.',
                 'Your account, name, picture, trophies, rank, battle counts, saved progress (cards, coins, crystals), Google or Apple link, and any name reports about you or sent by you. This happens right away and cannot be undone.')),
             ('Những gì còn lại một thời gian', 'What stays for a while', para(
-                'Cloudflare, nơi đặt máy chủ, có bản sao lưu tự động của kho dữ liệu. Dữ liệu cũ ở đó tự mất trong vòng 30 ngày. Phần dữ liệu game nằm trên máy của bạn vẫn còn tới khi bạn gỡ app hoặc xoá dữ liệu trình duyệt.',
-                'Our host Cloudflare keeps automatic backups of the database, where old data disappears within 30 days. The copy of the game data on your own device stays until you uninstall the app or clear the browser data.')),
+                'Cloudflare, nơi đặt máy chủ, có bản sao lưu tự động của kho dữ liệu. Dữ liệu cũ ở đó tự mất trong vòng 30 ngày. Phần dữ liệu game nằm trên máy của bạn vẫn còn tới khi bạn gỡ app hoặc xoá dữ liệu trình duyệt. Mã đơn hàng đã mua được giữ lại nhưng không còn gắn với tài khoản nào.',
+                'Our host Cloudflare keeps automatic backups of the database, where old data disappears within 30 days. The copy of the game data on your own device stays until you uninstall the app or clear the browser data. Order codes of past purchases are kept, no longer tied to any account.')),
         ], steps=True, steps_section=1)
 
 
@@ -136,6 +145,12 @@ QUESTIONS = [
     ('offline', 'Mất mạng giữa trận thì sao?', 'What if I lose connection during a battle?',
      'Game tự nối lại. Có mạng lại sớm thì bạn đánh tiếp trận đó, trận đã xong thì game báo kết quả và tính cúp.',
      'The game reconnects by itself. If you are back in time you continue the battle. If it has ended, the game shows the result and counts the trophies.'),
+    ('purchase', 'Mua gói rồi mà chưa thấy đồ?', 'I bought a pack but it has not arrived',
+     f'Đóng hẳn game rồi mở lại khi có mạng, game sẽ tự kiểm lại đơn đang chờ. Nếu vẫn chưa có, gửi email tới {MAIL} kèm tên trong game và mã đơn hàng trong thư của App Store hoặc Google Play.',
+     f'Close the game fully and open it again while online. It checks waiting orders by itself. If the pack is still missing, email {MAIL} with your in-game name and the order number from your App Store or Google Play receipt.'),
+    ('refund', 'Muốn hoàn tiền thì làm sao?', 'How do I get a refund?',
+     'App Store và Google Play nhận tiền và xử lý hoàn tiền. Với iPhone, vào <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Với Android, mở lịch sử đơn hàng trong Google Play.',
+     'The App Store and Google Play take the payment and handle refunds. On iPhone, go to <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. On Android, open your order history in Google Play.'),
     ('delete', 'Xoá tài khoản thế nào?', 'How do I delete my account?',
      f'Mở Hồ sơ trong game rồi chọn Xoá tài khoản, hoặc dùng <a href="{DELETE[0]}">trang xoá tài khoản</a>.',
      f'Open your profile in the game and choose Delete account, or use the <a href="{DELETE[0]}">account deletion page</a>.'),
@@ -145,7 +160,7 @@ QUESTIONS = [
 def support():
     return faq_page(
         'khactinh-support', 'Support - Incursion: Two Earths (Khắc Tinh)',
-        'Help for Incursion: Two Earths: moving your account to a new phone, names, reports, lost connections and account deletion.', 'khactinh',
+        'Help for Incursion: Two Earths: moving your account to a new phone, names, reports, lost connections, purchases and account deletion.', 'khactinh',
         EYEBROW, ('Hỗ trợ Khắc Tinh', 'Incursion: Two Earths support'),
         ('Câu trả lời nhanh cho game Khắc Tinh: Xâm Lấn. Không thấy câu bạn cần thì gửi email cho chúng tôi.',
          'Quick answers for Incursion: Two Earths (Khắc Tinh: Xâm Lấn). If yours is missing, send us an email.'),
