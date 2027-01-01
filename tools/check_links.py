@@ -11,6 +11,7 @@ HARD = ['/privacy','/terms','/support','/delete-account','/kagezan','/kagezan-pr
  '/ads.txt','/app-ads.txt','/','/synq','/synq/guides','/help','/kagezan/news','/synqtag','/music-check',
  # English twins (tools/i18n.py)
  '/en','/en/','/en/kagezan','/en/kagezan/news','/en/synq','/en/synq/guides','/en/synqtag','/en/music-check']
+HARD += ['/khactinh', '/en/khactinh', '/khactinh-privacy', '/khactinh-support', '/khactinh-delete-account']
 HARD += [i18n.path_for(path, lang) for path in i18n.BETTERSCAN_PATHS for lang in i18n.LANGS]
 bad = 0
 for u in HARD:

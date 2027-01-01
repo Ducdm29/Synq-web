@@ -69,6 +69,11 @@
     {"source": "/kagezan-terms", "destination": "/kagezan-terms.html"},
     {"source": "/kagezan-support", "destination": "/kagezan-support.html"},
     {"source": "/kagezan-delete-account", "destination": "/kagezan-delete-account.html"},
+    {"source": "/khactinh", "destination": "/khactinh.html"},
+    {"source": "/khactinh-privacy", "destination": "/khactinh-privacy.html"},
+    {"source": "/khactinh-support", "destination": "/khactinh-support.html"},
+    {"source": "/khactinh-delete-account", "destination": "/khactinh-delete-account.html"},
+    {"source": "/en/khactinh", "destination": "/en/khactinh.html"},
     {"source": "/admin/share", "destination": "/admin/share.html"},
     {"source": "/s/:code", "destination": "/s.html"}
   ],

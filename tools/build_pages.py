@@ -291,6 +291,8 @@ if __name__ == '__main__':
     synq_pages.build(PUB)
     import betterscan_pages
     betterscan_pages.build(PUB)
+    import khactinh_pages
+    khactinh_pages.build(PUB)
     print('guides', guides.build())
     print('built', len(gs), 'guides')
     import seo_build

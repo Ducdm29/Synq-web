@@ -9,7 +9,7 @@ and, on English pages, points internal links at the English URLs.
 
 NOT split (store-linked or utility pages keep their URL, their bilingual toggle and their text):
   /kagezan-privacy /kagezan-support /kagezan-terms /kagezan-delete-account /privacy /support /terms /delete-account
-  /synqtag-privacy /music-check-privacy /help /get /changelog /s /admin /404
+  /khactinh-privacy /khactinh-support /khactinh-delete-account /synqtag-privacy /music-check-privacy /help /get /changelog /s /admin /404
 """
 import os, re
 
@@ -18,7 +18,7 @@ OG_LOCALE = {'vi': 'vi_VN', 'en': 'en_US'}
 
 # Vietnamese paths that have an English twin under /en.
 BETTERSCAN_PATHS = ('/betterscan', '/betterscan-privacy', '/betterscan-terms', '/betterscan-support')
-SPLIT = {'/', '/kagezan', '/kagezan/news', '/synq', '/synq/guides', '/synqtag', '/music-check', *BETTERSCAN_PATHS}
+SPLIT = {'/', '/kagezan', '/kagezan/news', '/synq', '/synq/guides', '/synqtag', '/music-check', '/khactinh', *BETTERSCAN_PATHS}
 SPLIT_PREFIX = ('/kagezan/news/', '/synq/guides/')
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 

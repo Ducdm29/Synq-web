@@ -82,7 +82,8 @@ def walk(node, where, ctx):
 
 # Legacy store-linked and utility pages: one URL, both languages, JS toggle.
 BILINGUAL = ['kagezan-privacy.html', 'kagezan-support.html', 'kagezan-terms.html', 'kagezan-delete-account.html', 'privacy.html', 'support.html',
-             'terms.html', 'delete-account.html', 'synqtag-privacy.html', 'music-check-privacy.html', 'help.html', 'get.html', 'changelog.html']
+             'terms.html', 'delete-account.html', 'synqtag-privacy.html', 'music-check-privacy.html', 'help.html', 'get.html', 'changelog.html',
+             'khactinh-privacy.html', 'khactinh-support.html', 'khactinh-delete-account.html']
 HREFLANG = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" />')
 
 

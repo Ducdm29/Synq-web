@@ -16,14 +16,14 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/betterscan</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterscan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterscan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/betterscan-privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterscan-privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterscan-privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan-privacy" />
@@ -48,18 +48,18 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/delete-account</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/betterscan</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterscan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterscan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/betterscan-privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/betterscan-privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/betterscan-privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/betterscan-privacy" />
@@ -210,6 +210,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/kagezan/news/update-101" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/en/khactinh</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/khactinh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/khactinh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/khactinh" />
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/en/music-check</loc>
@@ -523,6 +530,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/kagezan/news/update-101" />
   </url>
   <url>
+    <loc>https://www.synqstudio.cloud/khactinh</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/khactinh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synqstudio.cloud/en/khactinh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.synqstudio.cloud/khactinh" />
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/khactinh-delete-account</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/khactinh-privacy</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.synqstudio.cloud/khactinh-support</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.synqstudio.cloud/music-check</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.synqstudio.cloud/music-check" />
@@ -531,15 +557,15 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/music-check-privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/support</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synq</loc>
@@ -694,10 +720,10 @@
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/synqtag-privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.synqstudio.cloud/terms</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>

@@ -8,7 +8,8 @@ def t(vi, en):
 ACTIVE = {'help.html': 'support', 'support.html': 'support', 'privacy.html': 'support', 'terms.html': 'support', 'delete-account.html': 'support',
           'synqtag-privacy.html': 'products', 'music-check-privacy.html': 'products', 'synqtag.html': 'products',
           'music-check.html': 'products', 'betterscan.html': 'products', 'betterscan-privacy.html': 'support',
-          'betterscan-terms.html': 'support', 'betterscan-support.html': 'support'}
+          'betterscan-terms.html': 'support', 'betterscan-support.html': 'support',
+          'khactinh.html': 'products', 'khactinh-privacy.html': 'support', 'khactinh-support.html': 'support', 'khactinh-delete-account.html': 'support'}
 
 
 def active_for(rel):
